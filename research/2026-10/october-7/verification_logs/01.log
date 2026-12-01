@@ -1,0 +1,4 @@
+{"N": 5, "torus_order": 17, "metrics": [{"metric": 1, "degrees": [0, 2, 2, 1, 0, 0], "total": 5}, {"metric": 2, "degrees": [1, 0, 0, 0, 2, 2], "total": 5}], "seconds": 0.0041866302490234375}
+{"N": 7, "torus_order": 63, "metrics": [{"metric": 1, "degrees": [2, 0, 0, 2, 0, 0], "total": 4}, {"metric": 3, "degrees": [2, 0, 0, 2, 0, 0], "total": 4}], "seconds": 0.01977396011352539}
+{"N": 11, "torus_order": 1025, "metrics": [{"metric": 1, "degrees": [0, 2, 2, 0, 2, 2], "total": 8}, {"metric": 2, "degrees": [0, 2, 2, 0, 2, 2], "total": 8}], "seconds": 1.8917169570922852}
+{"N": 13, "torus_order": 4097, "metrics": [{"metric": 1, "degrees": [4, 0, 0, 4, 0, 0], "total": 8}, {"metric": 2, "degrees": [4, 0, 0, 4, 0, 0], "total": 8}], "seconds": 16.83993911743164}

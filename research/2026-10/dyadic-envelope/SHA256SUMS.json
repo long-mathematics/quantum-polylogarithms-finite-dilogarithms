@@ -1,0 +1,17 @@
+{
+  "README.md": "a5ee939499fe434d3c6496f015aecd9033beae4c25e87a744da6d7e7eb206af1",
+  "requirements.txt": "a9029fbebed80d5530d9a770340843cfd032aac6af297d237cc24b758537ea81",
+  "all_odd_progress.tex": "6fff88b8a76cc3d18a8d659e87fbab212f870f1ef0e384705ea9beb21b65eedb",
+  "all_odd_progress.pdf": "59b11d91824131583ca42db5aadc246e99d0facfcd58eaabc7198455baa0848f",
+  "fast_census.cpp": "3484cd74f08ce30aae38b3ec3239d45b48b84eed6daa1030591537d6c4df72e8",
+  "fast_census.py": "723c3cccbd01dd31de2c78be800ce4cca9d8c1daef593e305d42ab18728bfee4",
+  "run_censuses.py": "77b9e640598df9b4a571a89648b0072546a40a79f36b3bb835e80fcb0dfd6e58",
+  "check_mod4.py": "4d9ddca079c50257c11d56434f6a37f6d2fecf4e6e3302c9b5d14e515489f39f",
+  "check_new_orbits.py": "c8abf7c8cc94af724ebb86ffbeffc0d8ed8425527e458214bb98494be890847c",
+  "certificates/census_3x3.json": "0d83a7423bca18f1ea613d0c10bda609578bf44aa3a74ab6f37dc296084d427c",
+  "certificates/census_5_7_9.json": "bc005033a489c288c9a3c319b13ca2cc97b23e37b90b06cd95a9158a24f429ec",
+  "certificates/full_census_3x3x3.json": "afcc4ead4f297620c7dc17384e4e0d641cb6be86b8c304607fa6ee58b6a9f73a",
+  "certificates/full_census_5x5.json": "3938025efab8b1d4fadc161cd6463c35a89b15882c782ba98b699bb0553cf8f9",
+  "certificates/mod4_obstruction_checks.json": "db3ad907e9198cd57bcd1b3f3338e178bd983dcb9dd5c58a1c135613ebbfe768",
+  "certificates/new_orbit_checks.json": "cd06d2e445aa9d9fc028a56bf72526d6f2e21ec71c7619538e243f732d8e764d"
+}

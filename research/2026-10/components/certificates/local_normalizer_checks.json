@@ -1,0 +1,130 @@
+[
+  {
+    "type": "unramified",
+    "p": 3,
+    "a": 1,
+    "pi_squared": 1,
+    "similitudes": 8,
+    "exact_match": true
+  },
+  {
+    "type": "unramified",
+    "p": 3,
+    "a": 1,
+    "pi_squared": 2,
+    "similitudes": 16,
+    "exact_match": true
+  },
+  {
+    "type": "unramified",
+    "p": 5,
+    "a": 1,
+    "pi_squared": 1,
+    "similitudes": 32,
+    "exact_match": true
+  },
+  {
+    "type": "unramified",
+    "p": 5,
+    "a": 1,
+    "pi_squared": 2,
+    "similitudes": 48,
+    "exact_match": true
+  },
+  {
+    "type": "unramified",
+    "p": 3,
+    "a": 2,
+    "pi_squared": 1,
+    "similitudes": 72,
+    "exact_match": true
+  },
+  {
+    "type": "unramified",
+    "p": 3,
+    "a": 2,
+    "pi_squared": 2,
+    "similitudes": 144,
+    "exact_match": true
+  },
+  {
+    "type": "unramified",
+    "p": 5,
+    "a": 2,
+    "pi_squared": 1,
+    "similitudes": 800,
+    "exact_match": true
+  },
+  {
+    "type": "unramified",
+    "p": 5,
+    "a": 2,
+    "pi_squared": 2,
+    "similitudes": 1200,
+    "exact_match": true
+  },
+  {
+    "type": "ramified",
+    "p": 3,
+    "a": 0,
+    "pi_squared": 3,
+    "similitudes": 2,
+    "exact_match": true
+  },
+  {
+    "type": "ramified",
+    "p": 3,
+    "a": 1,
+    "pi_squared": 3,
+    "similitudes": 36,
+    "exact_match": true
+  },
+  {
+    "type": "ramified",
+    "p": 3,
+    "a": 1,
+    "pi_squared": 6,
+    "similitudes": 36,
+    "exact_match": true
+  },
+  {
+    "type": "ramified",
+    "p": 3,
+    "a": 2,
+    "pi_squared": 3,
+    "similitudes": 324,
+    "exact_match": true
+  },
+  {
+    "type": "ramified",
+    "p": 3,
+    "a": 2,
+    "pi_squared": 6,
+    "similitudes": 324,
+    "exact_match": true
+  },
+  {
+    "type": "ramified",
+    "p": 5,
+    "a": 1,
+    "pi_squared": 5,
+    "similitudes": 200,
+    "exact_match": true
+  },
+  {
+    "type": "ramified",
+    "p": 5,
+    "a": 1,
+    "pi_squared": 10,
+    "similitudes": 200,
+    "exact_match": true
+  },
+  {
+    "type": "ramified",
+    "p": 7,
+    "a": 1,
+    "pi_squared": 7,
+    "similitudes": 588,
+    "exact_match": true
+  }
+]

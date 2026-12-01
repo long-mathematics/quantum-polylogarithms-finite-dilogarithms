@@ -1,0 +1,511 @@
+{
+  "field_polynomial": "T^4+T+1",
+  "omega": 6,
+  "coefficient_tables": [
+    {
+      "a": 1,
+      "nonzero_coefficients": {
+        "(0, 0)": 1,
+        "(1, 0)": 1,
+        "(0, 1)": 1,
+        "(1, 1)": 1,
+        "(2, 0)": 7,
+        "(0, 2)": 7
+      }
+    },
+    {
+      "a": 2,
+      "nonzero_coefficients": {
+        "(0, 0)": 1,
+        "(1, 0)": 1,
+        "(0, 1)": 1,
+        "(1, 1)": 1,
+        "(2, 0)": 6,
+        "(0, 2)": 6
+      }
+    }
+  ],
+  "witnesses": [
+    {
+      "rank": 3,
+      "diag": [
+        1,
+        1,
+        1
+      ],
+      "z": 8,
+      "e": 6,
+      "active_indices": [
+        0,
+        1
+      ],
+      "defect": 1
+    },
+    {
+      "rank": 3,
+      "diag": [
+        1,
+        1,
+        1
+      ],
+      "z": 15,
+      "e": 6,
+      "active_indices": [
+        0,
+        1
+      ],
+      "defect": 1
+    },
+    {
+      "rank": 3,
+      "diag": [
+        1,
+        1,
+        1
+      ],
+      "z": 12,
+      "e": 7,
+      "active_indices": [
+        0,
+        1
+      ],
+      "defect": 7
+    },
+    {
+      "rank": 3,
+      "diag": [
+        1,
+        1,
+        1
+      ],
+      "z": 10,
+      "e": 7,
+      "active_indices": [
+        0,
+        1
+      ],
+      "defect": 7
+    },
+    {
+      "rank": 3,
+      "diag": [
+        2,
+        2,
+        2
+      ],
+      "z": 8,
+      "e": 6,
+      "active_indices": [
+        0,
+        1
+      ],
+      "defect": 6
+    },
+    {
+      "rank": 3,
+      "diag": [
+        2,
+        2,
+        2
+      ],
+      "z": 15,
+      "e": 6,
+      "active_indices": [
+        0,
+        1
+      ],
+      "defect": 6
+    },
+    {
+      "rank": 3,
+      "diag": [
+        2,
+        2,
+        2
+      ],
+      "z": 12,
+      "e": 7,
+      "active_indices": [
+        0,
+        1
+      ],
+      "defect": 1
+    },
+    {
+      "rank": 3,
+      "diag": [
+        2,
+        2,
+        2
+      ],
+      "z": 10,
+      "e": 7,
+      "active_indices": [
+        0,
+        1
+      ],
+      "defect": 1
+    },
+    {
+      "rank": 4,
+      "diag": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "z": 8,
+      "e": 6,
+      "active_indices": [
+        0,
+        1
+      ],
+      "defect": 1
+    },
+    {
+      "rank": 4,
+      "diag": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "z": 15,
+      "e": 6,
+      "active_indices": [
+        0,
+        1
+      ],
+      "defect": 1
+    },
+    {
+      "rank": 4,
+      "diag": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "z": 12,
+      "e": 7,
+      "active_indices": [
+        0,
+        1
+      ],
+      "defect": 7
+    },
+    {
+      "rank": 4,
+      "diag": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "z": 10,
+      "e": 7,
+      "active_indices": [
+        0,
+        1
+      ],
+      "defect": 7
+    },
+    {
+      "rank": 5,
+      "diag": [
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "z": 8,
+      "e": 6,
+      "active_indices": [
+        0,
+        1
+      ],
+      "defect": 1
+    },
+    {
+      "rank": 5,
+      "diag": [
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "z": 15,
+      "e": 6,
+      "active_indices": [
+        0,
+        1
+      ],
+      "defect": 1
+    },
+    {
+      "rank": 5,
+      "diag": [
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "z": 12,
+      "e": 7,
+      "active_indices": [
+        0,
+        1
+      ],
+      "defect": 7
+    },
+    {
+      "rank": 5,
+      "diag": [
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "z": 10,
+      "e": 7,
+      "active_indices": [
+        0,
+        1
+      ],
+      "defect": 7
+    },
+    {
+      "rank": 5,
+      "diag": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "z": 8,
+      "e": 6,
+      "active_indices": [
+        1,
+        2
+      ],
+      "defect": 6
+    },
+    {
+      "rank": 5,
+      "diag": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "z": 15,
+      "e": 6,
+      "active_indices": [
+        1,
+        2
+      ],
+      "defect": 6
+    },
+    {
+      "rank": 5,
+      "diag": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "z": 12,
+      "e": 7,
+      "active_indices": [
+        1,
+        2
+      ],
+      "defect": 1
+    },
+    {
+      "rank": 5,
+      "diag": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "z": 10,
+      "e": 7,
+      "active_indices": [
+        1,
+        2
+      ],
+      "defect": 1
+    },
+    {
+      "rank": 6,
+      "diag": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "z": 8,
+      "e": 6,
+      "active_indices": [
+        0,
+        1
+      ],
+      "defect": 1
+    },
+    {
+      "rank": 6,
+      "diag": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "z": 15,
+      "e": 6,
+      "active_indices": [
+        0,
+        1
+      ],
+      "defect": 1
+    },
+    {
+      "rank": 6,
+      "diag": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "z": 12,
+      "e": 7,
+      "active_indices": [
+        0,
+        1
+      ],
+      "defect": 7
+    },
+    {
+      "rank": 6,
+      "diag": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "z": 10,
+      "e": 7,
+      "active_indices": [
+        0,
+        1
+      ],
+      "defect": 7
+    },
+    {
+      "rank": 200,
+      "diag": "100 copies of (1,2)",
+      "z": 8,
+      "e": 6,
+      "active_indices": [
+        0,
+        2
+      ],
+      "defect": 1
+    },
+    {
+      "rank": 200,
+      "diag": "100 copies of (1,2)",
+      "z": 15,
+      "e": 6,
+      "active_indices": [
+        0,
+        2
+      ],
+      "defect": 1
+    },
+    {
+      "rank": 200,
+      "diag": "100 copies of (1,2)",
+      "z": 12,
+      "e": 7,
+      "active_indices": [
+        0,
+        2
+      ],
+      "defect": 7
+    },
+    {
+      "rank": 200,
+      "diag": "100 copies of (1,2)",
+      "z": 10,
+      "e": 7,
+      "active_indices": [
+        0,
+        2
+      ],
+      "defect": 7
+    }
+  ],
+  "split_rank_two_pair_checks": 2592,
+  "reflection_obstruction_count_checks": 1592,
+  "rank_one_box_fourier_failures": [
+    {
+      "a": 1,
+      "z": 8,
+      "fourier_sectors": []
+    },
+    {
+      "a": 1,
+      "z": 15,
+      "fourier_sectors": []
+    },
+    {
+      "a": 1,
+      "z": 12,
+      "fourier_sectors": []
+    },
+    {
+      "a": 1,
+      "z": 10,
+      "fourier_sectors": []
+    },
+    {
+      "a": 2,
+      "z": 8,
+      "fourier_sectors": []
+    },
+    {
+      "a": 2,
+      "z": 15,
+      "fourier_sectors": []
+    },
+    {
+      "a": 2,
+      "z": 12,
+      "fourier_sectors": []
+    },
+    {
+      "a": 2,
+      "z": 10,
+      "fourier_sectors": []
+    }
+  ],
+  "status": "all exact checks passed; no arbitrary-point classification"
+}

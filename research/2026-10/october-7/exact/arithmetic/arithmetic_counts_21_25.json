@@ -1,0 +1,268 @@
+{
+  "checks_passed": true,
+  "arithmetic": [
+    {
+      "N": 21,
+      "field_discriminant": 21,
+      "smallest_unit_above_one_in_1_omega_basis": [
+        2,
+        1
+      ],
+      "smallest_unit_norm": 1,
+      "epsilon_in_1_omega_basis": [
+        9,
+        5
+      ],
+      "delta_in_1_omega_basis": [
+        8,
+        5
+      ],
+      "omega_roots_mod_5": [
+        0,
+        1
+      ],
+      "unit_images_at_split_primes_over_5": [
+        2,
+        3
+      ],
+      "unit_image_order_mod_diagonal_scalars": 2,
+      "orders": [
+        {
+          "conductor": 1,
+          "order_discriminant": 21,
+          "ordinary_class_number": 1,
+          "narrow_class_number": 2,
+          "has_norm_minus_one_unit": false,
+          "all_unit_index_in_maximal_order": 1,
+          "positive_unit_index_in_maximal_order": 1,
+          "positive_generator_in_1_omega_basis": [
+            2,
+            1
+          ],
+          "epsilon_exponent_t": 2,
+          "positive_unit_reduction_order": 2,
+          "delta_multiplication_matrix_in_1_c_omega_basis": [
+            [
+              8,
+              25
+            ],
+            [
+              5,
+              13
+            ]
+          ],
+          "smith_invariants": [
+            1,
+            21
+          ],
+          "primitive_reduced_ideal_cycles": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                3
+              ]
+            ]
+          ]
+        },
+        {
+          "conductor": 5,
+          "order_discriminant": 525,
+          "ordinary_class_number": 2,
+          "narrow_class_number": 4,
+          "has_norm_minus_one_unit": false,
+          "all_unit_index_in_maximal_order": 2,
+          "positive_unit_index_in_maximal_order": 2,
+          "positive_generator_in_1_omega_basis": [
+            9,
+            5
+          ],
+          "epsilon_exponent_t": 1,
+          "positive_unit_reduction_order": 1,
+          "delta_multiplication_matrix_in_1_c_omega_basis": [
+            [
+              8,
+              125
+            ],
+            [
+              1,
+              13
+            ]
+          ],
+          "smith_invariants": [
+            1,
+            21
+          ],
+          "primitive_reduced_ideal_cycles": [
+            [
+              [
+                1,
+                21
+              ],
+              [
+                21,
+                21
+              ]
+            ],
+            [
+              [
+                3,
+                21
+              ],
+              [
+                7,
+                21
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "N": 25,
+      "field_discriminant": 29,
+      "smallest_unit_above_one_in_1_omega_basis": [
+        2,
+        1
+      ],
+      "smallest_unit_norm": -1,
+      "epsilon_in_1_omega_basis": [
+        11,
+        5
+      ],
+      "delta_in_1_omega_basis": [
+        10,
+        5
+      ],
+      "omega_roots_mod_5": [
+        2,
+        4
+      ],
+      "unit_images_at_split_primes_over_5": [
+        4,
+        1
+      ],
+      "unit_image_order_mod_diagonal_scalars": 2,
+      "orders": [
+        {
+          "conductor": 1,
+          "order_discriminant": 29,
+          "ordinary_class_number": 1,
+          "narrow_class_number": 1,
+          "has_norm_minus_one_unit": true,
+          "all_unit_index_in_maximal_order": 1,
+          "positive_unit_index_in_maximal_order": 1,
+          "positive_generator_in_1_omega_basis": [
+            11,
+            5
+          ],
+          "epsilon_exponent_t": 1,
+          "positive_unit_reduction_order": 1,
+          "delta_multiplication_matrix_in_1_c_omega_basis": [
+            [
+              10,
+              35
+            ],
+            [
+              5,
+              15
+            ]
+          ],
+          "smith_invariants": [
+            5,
+            5
+          ],
+          "primitive_reduced_ideal_cycles": [
+            [
+              [
+                1,
+                5
+              ]
+            ]
+          ]
+        },
+        {
+          "conductor": 5,
+          "order_discriminant": 725,
+          "ordinary_class_number": 2,
+          "narrow_class_number": 4,
+          "has_norm_minus_one_unit": false,
+          "all_unit_index_in_maximal_order": 2,
+          "positive_unit_index_in_maximal_order": 1,
+          "positive_generator_in_1_omega_basis": [
+            11,
+            5
+          ],
+          "epsilon_exponent_t": 1,
+          "positive_unit_reduction_order": 1,
+          "delta_multiplication_matrix_in_1_c_omega_basis": [
+            [
+              10,
+              175
+            ],
+            [
+              1,
+              15
+            ]
+          ],
+          "smith_invariants": [
+            1,
+            25
+          ],
+          "primitive_reduced_ideal_cycles": [
+            [
+              [
+                1,
+                25
+              ],
+              [
+                25,
+                25
+              ]
+            ],
+            [
+              [
+                7,
+                19
+              ],
+              [
+                7,
+                23
+              ],
+              [
+                13,
+                19
+              ],
+              [
+                13,
+                7
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "conditional_arithmetic_lower_counts": {
+    "N21_cyclic": {
+      "positive_unmarked_classes": 6,
+      "both_zero_roots_unmarked_classes": 12,
+      "metric_automorphism_order": 4,
+      "labelled_points_aggregated_over_all_metrics_and_both_roots": 40
+    },
+    "N25_elementary": {
+      "positive_unmarked_classes": 1,
+      "both_zero_roots_unmarked_classes": 2
+    },
+    "N25_cyclic": {
+      "positive_unmarked_classes": 4,
+      "both_zero_roots_unmarked_classes": 8,
+      "metric_automorphism_order": 2,
+      "labelled_points_aggregated_over_all_metrics_and_both_roots": 16
+    }
+  },
+  "count_scope": "Counts use the arithmetic existence and separation inputs. Both-root labelled totals aggregate all metric isometry types. No equal splitting by zero root at a fixed metric is asserted."
+}

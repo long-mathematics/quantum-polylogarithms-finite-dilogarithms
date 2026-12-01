@@ -1,0 +1,241 @@
+\section{Exact certificates and two nonmaximal completeness cases}
+\label{sec:certificates}
+\subsection{Small prime orders and the lifting test}
+The univariate group-algebra calculations above give exact geometric
+residual degrees. A separate binary-linear census was used at
+$17,19,23$. It constructs every doubling/Frobenius vector over
+$\F_{4^r}$, solves the Fourier and zero-coordinate equations by exact
+elimination, enumerates every vector in every resulting affine sector,
+and evaluates reflection, the full pentagon, and $\Psi$.
+All metric types and all scalar sectors are included.
+
+\begin{center}
+\begin{tabular}{rccp{0.39\linewidth}}\toprule
+$N$ & Metric types & Points per metric & Exact method\\\midrule
+5 & 2 & 5 & One-variable polynomial gcd\\
+7 & 2 & 4 & One-variable polynomial gcd\\
+11 & 2 & 8 & One-variable polynomial gcd\\
+13 & 2 & 8 & One-variable polynomial gcd\\
+17 & 2 & 8 & Complete affine-sector enumeration\\
+19 & 2 & 4 & Complete affine-sector enumeration\\
+23 & 2 & 16 & Complete affine-sector enumeration\\\bottomrule
+\end{tabular}
+\end{center}
+Counts are labelled points for a fixed metric, summed over both zero
+roots and all Fourier sectors. They are not unmarked class numbers.
+The gcd divides $z^M-1$ with odd $M$, so its degree counts distinct
+geometric points even when the coefficient field does not split it.
+Every saved final gcd is checked to divide all defining Fourier and
+pentagon polynomials.
+
+At $17,19,23$, every Fourier/reflection survivor also passes both the
+full pentagon and $\Psi$. The largest affine sector in this targeted
+experiment has $16{,}384$ vectors. Thus these tests reveal no full-residual
+false lift. They do not prove a universal lifting theorem. The order-five
+counterexample in Section~2 is only a reflection point, and must not be
+reported as a counterexample for the full residual pentagon scheme.
+
+\subsection{Exact arithmetic counts at 21 and 25}
+For $N=21$, one has $N(N+4)=5^2\cdot21$; the possible multiplier
+orders are $S_1=\OO_{\Q(\sqrt{21})}$ and $S_5=\Z+5\OO$.
+For $N=25$, similarly $N(N+4)=5^2\cdot29$.
+The complete arithmetic data are
+\begin{center}
+\begin{tabular}{rrrrrcl}\toprule
+$N$ & $D_K$ & $c$ & $h(S_c)$ & $h^+(S_c)$ & $t$ & $S_c/(\epsilon-1)S_c$\\\midrule
+21 & 21 & 1 & 1 & 2 & 2 & $\Z/21$\\
+21 & 21 & 5 & 2 & 4 & 1 & $\Z/21$\\
+25 & 29 & 1 & 1 & 1 & 1 & $(\Z/5)^2$\\
+25 & 29 & 5 & 2 & 4 & 1 & $\Z/25$\\\bottomrule
+\end{tabular}
+\end{center}
+Here $t$ is the exponent in $\epsilon=\eta_{S_c,+}^{t}$ and therefore
+the arithmetic automorphism order.
+
+These small class-number computations can be proved without numerical
+$L$-values. For $D_K=21,29$, the real quadratic Minkowski bound is
+$\sqrt{D_K}/2<3$. The prime two is inert because $D_K\equiv5\pmod8$;
+there is no ideal of norm two. Every ideal class consequently contains
+the unit ideal, giving $h(\OO)=1$ in both fields.
+
+For $K=\Q(\sqrt{21})$, the positive fundamental unit is
+$\eta=(5+\sqrt{21})/2$. A norm-minus-one unit would give
+$a^2-21b^2=-4$, impossible modulo three. The smallest positive solution
+of the norm-one Pell equation has $a=5,b=1$, and
+\[
+ \eta^2=(23+5\sqrt{21})/2=\epsilon_{21}.
+\]
+For $K=\Q(\sqrt{29})$, the fundamental unit of either norm is
+$\eta_0=(5+\sqrt{29})/2$, of norm $-1$, and
+\[
+ \eta_0^2=(27+5\sqrt{29})/2=\epsilon_{25}.
+\]
+Minimality in each case follows from $b\ge1$ in
+$a^2-D_Kb^2=\pm4$ and the monotonicity of
+$(a+b\sqrt{D_K})/2$. The finitely many smaller integer $a$ give
+no additional unit.
+
+In both fields five splits. Extension and contraction of ideals prime
+to five give the familiar conductor exact sequence
+\[
+ \OO^\times\longrightarrow
+ \frac{(\OO/5\OO)^\times}{(\Z/5\Z)^\times}
+ \longrightarrow\Cl(S_5)\longrightarrow\Cl(\OO)\longrightarrow1.
+\]
+This is the change-of-order ray-class sequence specialized to trivial
+modulus; see \cite{KL}. The middle group has order four because
+$\OO/5\OO\simeq\F_5\times\F_5$. In both cases the image of the
+fundamental unit has order two in this quotient: its first power is
+not scalar, and its square is scalar modulo five. Thus
+$h(S_5)=4/2=2$. The units of $S_5$ are exactly the even powers of the
+indicated fundamental unit, up to sign. Neither order $S_5$ has a
+norm-minus-one unit, so $h^+(S_5)=2h(S_5)=4$.
+The local group formula in Section~\ref{ar-sec:separation} gives the
+last column of the table.
+
+\subsection{Full residual counts and the matching argument}
+For $G=\Z/N$, put $q_a(x)=\zeta_N^{a x^2}$.
+The new exact censuses give
+\begin{center}
+\begin{tabular}{rlrrl}\toprule
+$N$ & Metric representatives $a$ & Points per metric & Orbits per metric & Orbit sizes\\\midrule
+21 & $1,2,5,10$ & 10 & 3 & $2,4,4$\\
+25 & $1,2$ & 8 & 4 & $2,2,2,2$\\\bottomrule
+\end{tabular}
+\end{center}
+All six scalar sectors for every metric completed without a skipped
+sector; the largest has $2^{16}$ vectors. Every saved point is checked
+against the original full pentagon, and the metric automorphism action
+is enumerated exactly.
+
+At $N=21$, the metric automorphism group has order four. Its orbit
+stabilizers have orders $2,1,1$, matching the nonprimitive maximal-order
+period and the primitive nonmaximal period. With the recorded field
+polynomial $X^{12}+X^3+1$, the two zero roots are encoded as $72$ and
+$73$. The metrics $a=1,5$ have all their points at the first root;
+$a=2,10$ have all theirs at the second. Thus there are six coarse
+classes per root across all metrics, and twelve in total. One must not
+divide each fixed-metric count by two: the zero-root distribution is
+not uniform within a metric.
+
+At cyclic $N=25$, the metric automorphism group has order two and
+every point has trivial stabilizer. Each metric has two orbits at each
+zero root. There are four coarse classes per root across the two metrics.
+For $(\Z/5)^2$, the previously completed exact census has sixteen
+points on the split metric and none on the anisotropic metric. Each
+zero root is one orbit of size eight under the split orthogonal group
+\cite{Earlier}. That part already proves weak completeness without
+the October reciprocity input.
+
+\begin{theorem}[Completeness at orders 21 and 25]\label{thm:21-25}
+Assume the arithmetic reciprocity and homothety input of
+Section~\ref{ar-sec:separation}. Normalized weak completeness holds for
+every finite quantum dilogarithm of order $21$ or $25$.
+At these orders the positive arithmetic parametrization is bijective
+on the totally positive homothety classes of period-stable lattices.
+The unsaturated normalized full-pentagon quotient inside each relevant
+quartic envelope is finite \'etale at two.
+\end{theorem}
+\begin{proof}
+All-order arithmetic separation gives six distinct positive arithmetic
+classes on $\Z/21$. A Galois automorphism exchanging the roots of the
+zero-coordinate equation gives six distinct classes on the other root.
+The residual census has exactly these twelve possible coarse classes.
+Reduction on genuine classes is injective, so all inequalities are
+equalities. In particular every residual coarse class has a genuine
+arithmetic or arithmetic-Galois lift.
+
+For $\Z/25$, the order $S_5$ gives four distinct positive arithmetic
+classes and four at the other root, matching all eight residual classes.
+For $(\Z/5)^2$, the maximal order contributes the one positive class,
+and the earlier census supplies the corresponding two-root matching.
+These are the only abelian groups of order $25$.
+
+Relabelling a lift gives lifts of every labelled point in its residual
+orbit. Therefore no factor with finite positive $2$-adic obstruction
+valuation remains in the component decomposition of $B/J$.
+All surviving factors are entire unramified DVRs, proving the final
+finite-\'etale assertion.
+\end{proof}
+
+\subsection{Reproducibility and the scope of verification}
+The companion bundle contains the complete LaTeX source, dependency-free
+Python arithmetic, C++ enumeration engines where used, exact finite-field
+polynomials, every scalar-sector size, full saved point lists, explicit
+orbit stabilizers, and checksummed certificates. The README supplies
+commands that run from the bundle itself.
+The verifiers cover the order-five failure modulo four; the $27$-term
+box identity; tensor witnesses through rank $200$; all rank-two split-box
+pentagon pairs; the affine-line and inflation identities; local
+normalizer examples; the order-$77$ metric coincidence; and the finite
+censuses just reported.
+The large-rank box statement is established by its symbolic proof, not
+by the maximum rank reached in those supplementary checks.
+
+\section{The exact remaining global theorem}
+\label{sec:remaining}
+For an odd $N\ge7$, write
+\[
+ N(N+4)=f_N^2D_K,\qquad
+ \epsilon=(N+2+f_N\sqrt{D_K})/2,
+\]
+and, for an abstract group $G$ of order $N$, define the explicit
+arithmetic count
+\begin{equation}\label{eq:arithmetic-count-target}
+ h_G^{\rm arith}=
+ \sum_{\substack{c\mid f_N\\
+ (\Z+c\OO_K)/(\epsilon-1)(\Z+c\OO_K)\simeq G}}
+ h^+(\Z+c\OO_K).
+\end{equation}
+The sum is empty for groups requiring more than two generators.
+Under the stated arithmetic input, the separation theorem now proves
+\[
+ c_G\ge h_G^{\rm arith}.
+\]
+The desired remaining assertion is the reverse inequality
+\begin{equation}\label{eq:remaining-upper}
+ \boxed{c_G\le h_G^{\rm arith}\quad\text{for every }G\text{ of odd order }N\ge7.}
+\end{equation}
+It would identify every positive component with exactly one arithmetic
+lattice and every other component with a Galois conjugate. For a group
+requiring more than two generators, it would prove emptiness.
+Equation~\eqref{eq:remaining-upper} is a target, not a theorem established
+in this note.
+
+For a fixed labelled metric and a fixed zero root, the corresponding
+arithmetic lower bound must be weighted by stabilizers. A lattice whose
+metric is isomorphic to $q$ contributes
+\[
+ \frac{|\Aut(G,q)|}
+ {|\Aut(G,q,E_I)|}
+ =\frac{|\Aut(G,q)|}{[S^{\times,+}:\langle\epsilon\rangle]}
+\]
+labelled points. Thus neither a ray class number nor an unweighted narrow
+class number can be inserted as a fixed-metric labelled degree.
+
+The global annihilator from Section~3 is the appropriate equation
+lattice for a Deligne--Drinfeld-style squeeze:
+\[
+ L=\Ann_B(J),\qquad
+ \rk_R L=\rk_R A,\qquad
+ L/2L\hookrightarrow\ker(\overline T_J).
+\]
+After fixing the zero root, the new reflection normal form replaces
+its ambient special fibre by the tame group algebra $k[H]$, and $\Psi$ gives the first explicitly
+divided relation that every genuine factor must satisfy. These are
+concrete inputs for constructing a filtration or a spanning certificate
+with the arithmetic dimension in
+\eqref{eq:arithmetic-count-target}. No class-number-sized leading
+projection is constructed here.
+
+Three tempting shortcuts are now ruled out precisely. A prounipotent
+action cannot move a finite set of isolated characteristic-zero points.
+Residual reflection does not imply integral reflection, as the explicit
+order-five example shows. Finally, even reflection together with every
+first divided obstruction allows nonconstant colorings in arbitrarily
+large even ternary rank. A successful upper bound must use more of the
+interaction between Fourier and the full pentagon.
+
+The work therefore closes the nonmaximal arithmetic-separation gap and
+two concrete completeness cases, while preserving the global component
+bound as the remaining uniform problem.

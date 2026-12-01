@@ -1,0 +1,12 @@
+{"check": "one-variable gcd", "returncode": 0, "seconds": 11.56}
+{"check": "reflection mod 4", "returncode": 0, "seconds": 0.055}
+{"check": "ternary box identities", "returncode": 0, "seconds": 1.178}
+{"check": "affine-line identities", "returncode": 0, "seconds": 0.227}
+{"check": "local arithmetic checks", "returncode": 0, "seconds": 0.03}
+{"check": "class counts 21 and 25", "returncode": 0, "seconds": 0.021}
+{"check": "cyclic prime census", "returncode": 0, "seconds": 1.333}
+{"check": "nonmaximal cyclic census", "returncode": 0, "seconds": 1.032}
+{"check": "first divided obstruction", "returncode": 0, "seconds": 5.076}
+{"check": "elementary order-25 census", "returncode": 0, "seconds": 0.535}
+{"check": "rank-three exhaustive census", "returncode": 0, "seconds": 1.274}
+All requested exact checks passed.

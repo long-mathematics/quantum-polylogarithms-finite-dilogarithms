@@ -1,0 +1,44 @@
+mkdir -p verification
+/home/clong/miniforge3/envs/sage/bin/python scripts/verify_rw_extensions.py > verification/finite_exact.txt
+/home/clong/miniforge3/envs/sage/bin/python scripts/check_manuscript_integrity.py --output verification/manuscript_integrity.json
+{
+  "papers": [
+    {
+      "bibliography_entries": 12,
+      "cited_keys": 12,
+      "file": "papers/finite_quantum_dilogarithms.tex",
+      "labels": 41,
+      "status": "passed",
+      "unused_bibliography_keys": []
+    },
+    {
+      "bibliography_entries": 18,
+      "cited_keys": 18,
+      "file": "papers/quantum_polylogarithms.tex",
+      "labels": 116,
+      "status": "passed",
+      "unused_bibliography_keys": []
+    }
+  ],
+  "scope": "Citation and label bookkeeping, not mathematical or external-source verification.",
+  "status": "passed"
+}
+/home/clong/miniforge3/envs/sage/bin/python scripts/verify_rigidity_identities.py > verification/rigidity_exact.txt
+/home/clong/miniforge3/envs/sage/bin/python scripts/checks_absolute.py --mode exact --output verification/quantum_exact.json
+{
+  "disclaimer": "Supplementary checks, not independence proofs or interval enclosures.",
+  "mode": "exact",
+  "sympy": "1.14.0",
+  "mpmath": "1.4.1",
+  "exact": {
+    "axis_and_increment_polynomials": "exact for b=1,...,7",
+    "highest_pole_coefficient": "exact for derivative orders j=0,...,5",
+    "first_index_reduction": "exact symbolic elimination",
+    "orbit_endpoint_example": "two uncancelled endpoints verified exactly",
+    "scope_guardrails": {
+      "rational_h": "h=1 gives identical mixed and one-frequency kernels L_11=L_20",
+      "duplicate_rho": "rho and rho+2*pi*i have the same q-orbit and differ by an elementary increment",
+      "constants": "proof uses sigma-constants C(U), not differential constants C"
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{"N": 17, "metric": 1, "tau": 1, "zero": 1843, "affine_dimension": 8, "fourier_vectors": 256, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 17, "metric": 1, "tau": 1, "zero": 1843, "affine_dimension": 8, "fourier_vectors": 256, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true, "point_indices": []}
+{"N": 17, "metric": 1, "tau": 1, "zero": 1842, "affine_dimension": 8, "fourier_vectors": 256, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 17, "metric": 1, "tau": 1, "zero": 1842, "affine_dimension": 8, "fourier_vectors": 256, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true, "point_indices": []}
+{"N": 17, "metric": 1, "tau": 1843, "zero": 1843, "affine_dimension": 10, "fourier_vectors": 1024, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 17, "metric": 1, "tau": 1843, "zero": 1843, "affine_dimension": 10, "fourier_vectors": 1024, "reflection_points": 2, "pentagon_points": 2, "exhaustive": true, "point_indices": [0, 1]}
+{"N": 17, "metric": 1, "tau": 1843, "zero": 1842, "affine_dimension": 10, "fourier_vectors": 1024, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 17, "metric": 1, "tau": 1843, "zero": 1842, "affine_dimension": 10, "fourier_vectors": 1024, "reflection_points": 2, "pentagon_points": 2, "exhaustive": true, "point_indices": [2, 3]}
+{"N": 17, "metric": 1, "tau": 1842, "zero": 1843, "affine_dimension": 10, "fourier_vectors": 1024, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 17, "metric": 1, "tau": 1842, "zero": 1843, "affine_dimension": 10, "fourier_vectors": 1024, "reflection_points": 2, "pentagon_points": 2, "exhaustive": true, "point_indices": [4, 5]}
+{"N": 17, "metric": 1, "tau": 1842, "zero": 1842, "affine_dimension": 10, "fourier_vectors": 1024, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 17, "metric": 1, "tau": 1842, "zero": 1842, "affine_dimension": 10, "fourier_vectors": 1024, "reflection_points": 2, "pentagon_points": 2, "exhaustive": true, "point_indices": [6, 7]}
+{"N": 17, "metric_representative": 1, "point_count": 8, "orbit_count": 4, "by_zero": [{"zero": 1843, "points": 4, "orbits": 2, "orbit_stabilizer_histogram": {"1": 2}}, {"zero": 1842, "points": 4, "orbits": 2, "orbit_stabilizer_histogram": {"1": 2}}], "seconds": 0.0939588069995807}
+{"N": 17, "metric": 3, "tau": 1, "zero": 1843, "affine_dimension": 8, "fourier_vectors": 256, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 17, "metric": 3, "tau": 1, "zero": 1843, "affine_dimension": 8, "fourier_vectors": 256, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true, "point_indices": []}
+{"N": 17, "metric": 3, "tau": 1, "zero": 1842, "affine_dimension": 8, "fourier_vectors": 256, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 17, "metric": 3, "tau": 1, "zero": 1842, "affine_dimension": 8, "fourier_vectors": 256, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true, "point_indices": []}
+{"N": 17, "metric": 3, "tau": 1843, "zero": 1843, "affine_dimension": 10, "fourier_vectors": 1024, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 17, "metric": 3, "tau": 1843, "zero": 1843, "affine_dimension": 10, "fourier_vectors": 1024, "reflection_points": 2, "pentagon_points": 2, "exhaustive": true, "point_indices": [0, 1]}
+{"N": 17, "metric": 3, "tau": 1843, "zero": 1842, "affine_dimension": 10, "fourier_vectors": 1024, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 17, "metric": 3, "tau": 1843, "zero": 1842, "affine_dimension": 10, "fourier_vectors": 1024, "reflection_points": 2, "pentagon_points": 2, "exhaustive": true, "point_indices": [2, 3]}
+{"N": 17, "metric": 3, "tau": 1842, "zero": 1843, "affine_dimension": 10, "fourier_vectors": 1024, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 17, "metric": 3, "tau": 1842, "zero": 1843, "affine_dimension": 10, "fourier_vectors": 1024, "reflection_points": 2, "pentagon_points": 2, "exhaustive": true, "point_indices": [4, 5]}
+{"N": 17, "metric": 3, "tau": 1842, "zero": 1842, "affine_dimension": 10, "fourier_vectors": 1024, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 17, "metric": 3, "tau": 1842, "zero": 1842, "affine_dimension": 10, "fourier_vectors": 1024, "reflection_points": 2, "pentagon_points": 2, "exhaustive": true, "point_indices": [6, 7]}
+{"N": 17, "metric_representative": 3, "point_count": 8, "orbit_count": 4, "by_zero": [{"zero": 1843, "points": 4, "orbits": 2, "orbit_stabilizer_histogram": {"1": 2}}, {"zero": 1842, "points": 4, "orbits": 2, "orbit_stabilizer_histogram": {"1": 2}}], "seconds": 0.08260854399941309}
+{"N": 19, "metric": 1, "tau": 1, "zero": 17179935003, "affine_dimension": 12, "fourier_vectors": 4096, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 19, "metric": 1, "tau": 1, "zero": 17179935003, "affine_dimension": 12, "fourier_vectors": 4096, "reflection_points": 2, "pentagon_points": 2, "exhaustive": true, "point_indices": [0, 1]}
+{"N": 19, "metric": 1, "tau": 1, "zero": 17179935002, "affine_dimension": 12, "fourier_vectors": 4096, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 19, "metric": 1, "tau": 1, "zero": 17179935002, "affine_dimension": 12, "fourier_vectors": 4096, "reflection_points": 2, "pentagon_points": 2, "exhaustive": true, "point_indices": [2, 3]}
+{"N": 19, "metric": 1, "tau": 17179935003, "zero": 17179935003, "affine_dimension": 10, "fourier_vectors": 1024, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 19, "metric": 1, "tau": 17179935003, "zero": 17179935003, "affine_dimension": 10, "fourier_vectors": 1024, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true, "point_indices": []}
+{"N": 19, "metric": 1, "tau": 17179935003, "zero": 17179935002, "affine_dimension": 10, "fourier_vectors": 1024, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 19, "metric": 1, "tau": 17179935003, "zero": 17179935002, "affine_dimension": 10, "fourier_vectors": 1024, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true, "point_indices": []}
+{"N": 19, "metric": 1, "tau": 17179935002, "zero": 17179935003, "affine_dimension": 10, "fourier_vectors": 1024, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 19, "metric": 1, "tau": 17179935002, "zero": 17179935003, "affine_dimension": 10, "fourier_vectors": 1024, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true, "point_indices": []}
+{"N": 19, "metric": 1, "tau": 17179935002, "zero": 17179935002, "affine_dimension": 10, "fourier_vectors": 1024, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 19, "metric": 1, "tau": 17179935002, "zero": 17179935002, "affine_dimension": 10, "fourier_vectors": 1024, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true, "point_indices": []}
+{"N": 19, "metric_representative": 1, "point_count": 4, "orbit_count": 2, "by_zero": [{"zero": 17179935003, "points": 2, "orbits": 1, "orbit_stabilizer_histogram": {"1": 1}}, {"zero": 17179935002, "points": 2, "orbits": 1, "orbit_stabilizer_histogram": {"1": 1}}], "seconds": 0.24133976199937024}
+{"N": 19, "metric": 2, "tau": 1, "zero": 17179935003, "affine_dimension": 12, "fourier_vectors": 4096, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 19, "metric": 2, "tau": 1, "zero": 17179935003, "affine_dimension": 12, "fourier_vectors": 4096, "reflection_points": 2, "pentagon_points": 2, "exhaustive": true, "point_indices": [0, 1]}
+{"N": 19, "metric": 2, "tau": 1, "zero": 17179935002, "affine_dimension": 12, "fourier_vectors": 4096, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 19, "metric": 2, "tau": 1, "zero": 17179935002, "affine_dimension": 12, "fourier_vectors": 4096, "reflection_points": 2, "pentagon_points": 2, "exhaustive": true, "point_indices": [2, 3]}
+{"N": 19, "metric": 2, "tau": 17179935003, "zero": 17179935003, "affine_dimension": 10, "fourier_vectors": 1024, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 19, "metric": 2, "tau": 17179935003, "zero": 17179935003, "affine_dimension": 10, "fourier_vectors": 1024, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true, "point_indices": []}
+{"N": 19, "metric": 2, "tau": 17179935003, "zero": 17179935002, "affine_dimension": 10, "fourier_vectors": 1024, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 19, "metric": 2, "tau": 17179935003, "zero": 17179935002, "affine_dimension": 10, "fourier_vectors": 1024, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true, "point_indices": []}
+{"N": 19, "metric": 2, "tau": 17179935002, "zero": 17179935003, "affine_dimension": 10, "fourier_vectors": 1024, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 19, "metric": 2, "tau": 17179935002, "zero": 17179935003, "affine_dimension": 10, "fourier_vectors": 1024, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true, "point_indices": []}
+{"N": 19, "metric": 2, "tau": 17179935002, "zero": 17179935002, "affine_dimension": 10, "fourier_vectors": 1024, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 19, "metric": 2, "tau": 17179935002, "zero": 17179935002, "affine_dimension": 10, "fourier_vectors": 1024, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true, "point_indices": []}
+{"N": 19, "metric_representative": 2, "point_count": 4, "orbit_count": 2, "by_zero": [{"zero": 17179935003, "points": 2, "orbits": 1, "orbit_stabilizer_histogram": {"1": 1}}, {"zero": 17179935002, "points": 2, "orbits": 1, "orbit_stabilizer_histogram": {"1": 1}}], "seconds": 0.2902246929998}
+{"N": 23, "metric": 1, "tau": 1, "zero": 2166039, "affine_dimension": 12, "fourier_vectors": 4096, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 23, "metric": 1, "tau": 1, "zero": 2166039, "affine_dimension": 12, "fourier_vectors": 4096, "reflection_points": 2, "pentagon_points": 2, "exhaustive": true, "point_indices": [0, 1]}
+{"N": 23, "metric": 1, "tau": 1, "zero": 2166038, "affine_dimension": 12, "fourier_vectors": 4096, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 23, "metric": 1, "tau": 1, "zero": 2166038, "affine_dimension": 12, "fourier_vectors": 4096, "reflection_points": 2, "pentagon_points": 2, "exhaustive": true, "point_indices": [2, 3]}
+{"N": 23, "metric": 1, "tau": 2166039, "zero": 2166039, "affine_dimension": 14, "fourier_vectors": 16384, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 23, "metric": 1, "tau": 2166039, "zero": 2166039, "affine_dimension": 14, "fourier_vectors": 16384, "reflection_points": 6, "pentagon_points": 6, "exhaustive": true, "point_indices": [4, 5, 6, 7, 8, 9]}
+{"N": 23, "metric": 1, "tau": 2166039, "zero": 2166038, "affine_dimension": 14, "fourier_vectors": 16384, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 23, "metric": 1, "tau": 2166039, "zero": 2166038, "affine_dimension": 14, "fourier_vectors": 16384, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true, "point_indices": []}
+{"N": 23, "metric": 1, "tau": 2166038, "zero": 2166039, "affine_dimension": 14, "fourier_vectors": 16384, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 23, "metric": 1, "tau": 2166038, "zero": 2166039, "affine_dimension": 14, "fourier_vectors": 16384, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true, "point_indices": []}
+{"N": 23, "metric": 1, "tau": 2166038, "zero": 2166038, "affine_dimension": 14, "fourier_vectors": 16384, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 23, "metric": 1, "tau": 2166038, "zero": 2166038, "affine_dimension": 14, "fourier_vectors": 16384, "reflection_points": 6, "pentagon_points": 6, "exhaustive": true, "point_indices": [10, 11, 12, 13, 14, 15]}
+{"N": 23, "metric_representative": 1, "point_count": 16, "orbit_count": 8, "by_zero": [{"zero": 2166039, "points": 8, "orbits": 4, "orbit_stabilizer_histogram": {"1": 4}}, {"zero": 2166038, "points": 8, "orbits": 4, "orbit_stabilizer_histogram": {"1": 4}}], "seconds": 0.18483020099938585}
+{"N": 23, "metric": 5, "tau": 1, "zero": 2166039, "affine_dimension": 12, "fourier_vectors": 4096, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 23, "metric": 5, "tau": 1, "zero": 2166039, "affine_dimension": 12, "fourier_vectors": 4096, "reflection_points": 2, "pentagon_points": 2, "exhaustive": true, "point_indices": [0, 1]}
+{"N": 23, "metric": 5, "tau": 1, "zero": 2166038, "affine_dimension": 12, "fourier_vectors": 4096, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 23, "metric": 5, "tau": 1, "zero": 2166038, "affine_dimension": 12, "fourier_vectors": 4096, "reflection_points": 2, "pentagon_points": 2, "exhaustive": true, "point_indices": [2, 3]}
+{"N": 23, "metric": 5, "tau": 2166039, "zero": 2166039, "affine_dimension": 14, "fourier_vectors": 16384, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 23, "metric": 5, "tau": 2166039, "zero": 2166039, "affine_dimension": 14, "fourier_vectors": 16384, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true, "point_indices": []}
+{"N": 23, "metric": 5, "tau": 2166039, "zero": 2166038, "affine_dimension": 14, "fourier_vectors": 16384, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 23, "metric": 5, "tau": 2166039, "zero": 2166038, "affine_dimension": 14, "fourier_vectors": 16384, "reflection_points": 6, "pentagon_points": 6, "exhaustive": true, "point_indices": [4, 5, 6, 7, 8, 9]}
+{"N": 23, "metric": 5, "tau": 2166038, "zero": 2166039, "affine_dimension": 14, "fourier_vectors": 16384, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 23, "metric": 5, "tau": 2166038, "zero": 2166039, "affine_dimension": 14, "fourier_vectors": 16384, "reflection_points": 6, "pentagon_points": 6, "exhaustive": true, "point_indices": [10, 11, 12, 13, 14, 15]}
+{"N": 23, "metric": 5, "tau": 2166038, "zero": 2166038, "affine_dimension": 14, "fourier_vectors": 16384, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true}
+{"N": 23, "metric": 5, "tau": 2166038, "zero": 2166038, "affine_dimension": 14, "fourier_vectors": 16384, "reflection_points": 0, "pentagon_points": 0, "exhaustive": true, "point_indices": []}
+{"N": 23, "metric_representative": 5, "point_count": 16, "orbit_count": 8, "by_zero": [{"zero": 2166039, "points": 8, "orbits": 4, "orbit_stabilizer_histogram": {"1": 4}}, {"zero": 2166038, "points": 8, "orbits": 4, "orbit_stabilizer_histogram": {"1": 4}}], "seconds": 0.19212752199928218}
+/workspace/scratch/f5ce6ec862f0/output/quantum_completeness_bundle/exact/cyclic/census_17_19_23.json

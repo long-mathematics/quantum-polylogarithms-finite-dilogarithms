@@ -2,6 +2,10 @@
 
 **Date:** October 1, 2026. This is a claim/dependency ledger, not an independent referee report or a certificate of literature-wide novelty.
 
+## November 30 addendum
+
+The recovered October 7 note gives a draft separation argument for every multiplier order at odd group order $N\ge7$ and uses exact counts to obtain normalized weak completeness at 21 and 25. The October 10 deposit supplies the three external reciprocity, period and homothety assertions cited in that argument. The general upper bound on components and the functional specialization problem remain open. See the [dependency audit, counts and reproduced checks](audits/2026-11-30-completeness-recovery.md). The October 1 entries below describe the scope of the original manuscripts.
+
 ## Functional manuscript
 
 | Claim | Scope and dependencies |
@@ -34,7 +38,7 @@ The historical `v0.1.0` release stated the general theorem conditionally. The cu
 
 ## Outstanding interfaces
 
-The initial finite-paper realization obligation is discharged in the revised draft. A functional-to-arithmetic specialization functor with an independently identified kernel remains a different, unresolved problem, as do Stark/Artin reciprocity and the required unitary Galois conjugates. None is inferred from functional independence, finiteness of a complex solution set, or the existence of a Galois action on algebraic points.
+The October 1 finite paper discharged its realization obligation. At that date the manuscripts left arithmetic reciprocity and unitary Galois conjugates to external work. The November 30 addendum records the subsequent reciprocity deposit. Constructing a functional-to-arithmetic specialization functor and identifying its kernel remain open.
 
 The unitarity reduction discussed during research exploration is not included as a theorem or as a certified numerical result in this release.
 

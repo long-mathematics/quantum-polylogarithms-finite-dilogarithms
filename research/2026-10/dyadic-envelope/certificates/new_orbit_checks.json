@@ -1,0 +1,43 @@
+[
+  {
+    "mods": [
+      5,
+      5
+    ],
+    "diag": [
+      1,
+      1
+    ],
+    "aut_order": 8,
+    "sectors": [
+      {
+        "zero": 188,
+        "lambda": 1,
+        "orbit_sizes": [
+          8
+        ],
+        "points": 8
+      },
+      {
+        "zero": 189,
+        "lambda": 1,
+        "orbit_sizes": [
+          8
+        ],
+        "points": 8
+      }
+    ]
+  },
+  {
+    "mods": [
+      5,
+      5
+    ],
+    "diag": [
+      1,
+      2
+    ],
+    "aut_order": 12,
+    "sectors": []
+  }
+]

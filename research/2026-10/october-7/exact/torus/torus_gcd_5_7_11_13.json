@@ -1,0 +1,1416 @@
+[
+  {
+    "N": 5,
+    "coefficient_degree": 4,
+    "field_polynomial": 19,
+    "field_generator": 2,
+    "omega": 6,
+    "torus_order": 17,
+    "exponents": [
+      null,
+      1,
+      4,
+      13,
+      16
+    ],
+    "metrics": [
+      {
+        "metric": 1,
+        "sectors": [
+          {
+            "zero": 6,
+            "tau": 1,
+            "degree": 0,
+            "polynomial": [
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 17,
+                "new_degree": 5
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 5,
+                "new_degree": 0
+              }
+            ]
+          },
+          {
+            "zero": 6,
+            "tau": 6,
+            "degree": 2,
+            "polynomial": [
+              1,
+              4,
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 17,
+                "new_degree": 2
+              }
+            ]
+          },
+          {
+            "zero": 6,
+            "tau": 7,
+            "degree": 2,
+            "polynomial": [
+              1,
+              5,
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 17,
+                "new_degree": 6
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 6,
+                "new_degree": 2
+              }
+            ]
+          },
+          {
+            "zero": 7,
+            "tau": 1,
+            "degree": 1,
+            "polynomial": [
+              1,
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 17,
+                "new_degree": 5
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 5,
+                "new_degree": 1
+              }
+            ]
+          },
+          {
+            "zero": 7,
+            "tau": 6,
+            "degree": 0,
+            "polynomial": [
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 17,
+                "new_degree": 4
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 4,
+                "new_degree": 0
+              }
+            ]
+          },
+          {
+            "zero": 7,
+            "tau": 7,
+            "degree": 0,
+            "polynomial": [
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 17,
+                "new_degree": 2
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 2,
+                "new_degree": 0
+              }
+            ]
+          }
+        ],
+        "total_degree": 5
+      },
+      {
+        "metric": 2,
+        "sectors": [
+          {
+            "zero": 6,
+            "tau": 1,
+            "degree": 1,
+            "polynomial": [
+              1,
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 17,
+                "new_degree": 5
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 5,
+                "new_degree": 1
+              }
+            ]
+          },
+          {
+            "zero": 6,
+            "tau": 6,
+            "degree": 0,
+            "polynomial": [
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 17,
+                "new_degree": 2
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 2,
+                "new_degree": 0
+              }
+            ]
+          },
+          {
+            "zero": 6,
+            "tau": 7,
+            "degree": 0,
+            "polynomial": [
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 17,
+                "new_degree": 4
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 4,
+                "new_degree": 0
+              }
+            ]
+          },
+          {
+            "zero": 7,
+            "tau": 1,
+            "degree": 0,
+            "polynomial": [
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 17,
+                "new_degree": 5
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 5,
+                "new_degree": 0
+              }
+            ]
+          },
+          {
+            "zero": 7,
+            "tau": 6,
+            "degree": 2,
+            "polynomial": [
+              1,
+              2,
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 17,
+                "new_degree": 6
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 6,
+                "new_degree": 2
+              }
+            ]
+          },
+          {
+            "zero": 7,
+            "tau": 7,
+            "degree": 2,
+            "polynomial": [
+              1,
+              3,
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 17,
+                "new_degree": 2
+              }
+            ]
+          }
+        ],
+        "total_degree": 5
+      }
+    ]
+  },
+  {
+    "N": 7,
+    "coefficient_degree": 6,
+    "field_polynomial": 67,
+    "field_generator": 2,
+    "omega": 59,
+    "torus_order": 63,
+    "exponents": [
+      null,
+      1,
+      4,
+      47,
+      16,
+      59,
+      62
+    ],
+    "metrics": [
+      {
+        "metric": 1,
+        "sectors": [
+          {
+            "zero": 59,
+            "tau": 1,
+            "degree": 2,
+            "polynomial": [
+              1,
+              57,
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 63,
+                "new_degree": 15
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 15,
+                "new_degree": 2
+              }
+            ]
+          },
+          {
+            "zero": 59,
+            "tau": 59,
+            "degree": 0,
+            "polynomial": [
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 63,
+                "new_degree": 24
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 24,
+                "new_degree": 0
+              }
+            ]
+          },
+          {
+            "zero": 59,
+            "tau": 58,
+            "degree": 0,
+            "polynomial": [
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 63,
+                "new_degree": 12
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 12,
+                "new_degree": 0
+              }
+            ]
+          },
+          {
+            "zero": 58,
+            "tau": 1,
+            "degree": 2,
+            "polynomial": [
+              1,
+              54,
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 63,
+                "new_degree": 15
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 15,
+                "new_degree": 2
+              }
+            ]
+          },
+          {
+            "zero": 58,
+            "tau": 59,
+            "degree": 0,
+            "polynomial": [
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 63,
+                "new_degree": 12
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 12,
+                "new_degree": 0
+              }
+            ]
+          },
+          {
+            "zero": 58,
+            "tau": 58,
+            "degree": 0,
+            "polynomial": [
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 63,
+                "new_degree": 24
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 24,
+                "new_degree": 0
+              }
+            ]
+          }
+        ],
+        "total_degree": 4
+      },
+      {
+        "metric": 3,
+        "sectors": [
+          {
+            "zero": 59,
+            "tau": 1,
+            "degree": 2,
+            "polynomial": [
+              1,
+              43,
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 63,
+                "new_degree": 19
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 19,
+                "new_degree": 2
+              }
+            ]
+          },
+          {
+            "zero": 59,
+            "tau": 59,
+            "degree": 0,
+            "polynomial": [
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 63,
+                "new_degree": 16
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 16,
+                "new_degree": 0
+              }
+            ]
+          },
+          {
+            "zero": 59,
+            "tau": 58,
+            "degree": 0,
+            "polynomial": [
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 63,
+                "new_degree": 14
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 14,
+                "new_degree": 0
+              }
+            ]
+          },
+          {
+            "zero": 58,
+            "tau": 1,
+            "degree": 2,
+            "polynomial": [
+              1,
+              51,
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 63,
+                "new_degree": 19
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 19,
+                "new_degree": 2
+              }
+            ]
+          },
+          {
+            "zero": 58,
+            "tau": 59,
+            "degree": 0,
+            "polynomial": [
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 63,
+                "new_degree": 14
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 14,
+                "new_degree": 0
+              }
+            ]
+          },
+          {
+            "zero": 58,
+            "tau": 58,
+            "degree": 0,
+            "polynomial": [
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 63,
+                "new_degree": 16
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 16,
+                "new_degree": 0
+              }
+            ]
+          }
+        ],
+        "total_degree": 4
+      }
+    ]
+  },
+  {
+    "N": 11,
+    "coefficient_degree": 10,
+    "field_polynomial": 1033,
+    "field_generator": 2,
+    "omega": 237,
+    "torus_order": 1025,
+    "exponents": [
+      null,
+      1,
+      4,
+      961,
+      16,
+      256,
+      769,
+      1009,
+      64,
+      1021,
+      1024
+    ],
+    "metrics": [
+      {
+        "metric": 1,
+        "sectors": [
+          {
+            "zero": 237,
+            "tau": 1,
+            "degree": 0,
+            "polynomial": [
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 1025,
+                "new_degree": 261
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 261,
+                "new_degree": 0
+              }
+            ]
+          },
+          {
+            "zero": 237,
+            "tau": 237,
+            "degree": 2,
+            "polynomial": [
+              1,
+              379,
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 1025,
+                "new_degree": 274
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 274,
+                "new_degree": 2
+              }
+            ]
+          },
+          {
+            "zero": 237,
+            "tau": 236,
+            "degree": 2,
+            "polynomial": [
+              1,
+              519,
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 1025,
+                "new_degree": 236
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 236,
+                "new_degree": 2
+              }
+            ]
+          },
+          {
+            "zero": 236,
+            "tau": 1,
+            "degree": 0,
+            "polynomial": [
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 1025,
+                "new_degree": 261
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 261,
+                "new_degree": 0
+              }
+            ]
+          },
+          {
+            "zero": 236,
+            "tau": 237,
+            "degree": 2,
+            "polynomial": [
+              1,
+              21,
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 1025,
+                "new_degree": 254
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 254,
+                "new_degree": 2
+              }
+            ]
+          },
+          {
+            "zero": 236,
+            "tau": 236,
+            "degree": 2,
+            "polynomial": [
+              1,
+              336,
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 1025,
+                "new_degree": 274
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 274,
+                "new_degree": 2
+              }
+            ]
+          }
+        ],
+        "total_degree": 8
+      },
+      {
+        "metric": 2,
+        "sectors": [
+          {
+            "zero": 237,
+            "tau": 1,
+            "degree": 0,
+            "polynomial": [
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 1025,
+                "new_degree": 261
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 261,
+                "new_degree": 0
+              }
+            ]
+          },
+          {
+            "zero": 237,
+            "tau": 237,
+            "degree": 2,
+            "polynomial": [
+              1,
+              868,
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 1025,
+                "new_degree": 274
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 274,
+                "new_degree": 2
+              }
+            ]
+          },
+          {
+            "zero": 237,
+            "tau": 236,
+            "degree": 2,
+            "polynomial": [
+              1,
+              273,
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 1025,
+                "new_degree": 254
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 254,
+                "new_degree": 2
+              }
+            ]
+          },
+          {
+            "zero": 236,
+            "tau": 1,
+            "degree": 0,
+            "polynomial": [
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 1025,
+                "new_degree": 261
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 261,
+                "new_degree": 0
+              }
+            ]
+          },
+          {
+            "zero": 236,
+            "tau": 237,
+            "degree": 2,
+            "polynomial": [
+              1,
+              263,
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 1025,
+                "new_degree": 236
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 236,
+                "new_degree": 2
+              }
+            ]
+          },
+          {
+            "zero": 236,
+            "tau": 236,
+            "degree": 2,
+            "polynomial": [
+              1,
+              808,
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 1025,
+                "new_degree": 274
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 274,
+                "new_degree": 2
+              }
+            ]
+          }
+        ],
+        "total_degree": 8
+      }
+    ]
+  },
+  {
+    "N": 13,
+    "coefficient_degree": 12,
+    "field_polynomial": 4105,
+    "field_generator": 3,
+    "omega": 72,
+    "torus_order": 4097,
+    "exponents": [
+      null,
+      1,
+      4,
+      256,
+      16,
+      4033,
+      1024,
+      3073,
+      64,
+      4081,
+      3841,
+      4093,
+      4096
+    ],
+    "metrics": [
+      {
+        "metric": 1,
+        "sectors": [
+          {
+            "zero": 72,
+            "tau": 1,
+            "degree": 4,
+            "polynomial": [
+              1,
+              2538,
+              162,
+              2538,
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 4097,
+                "new_degree": 1037
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 1037,
+                "new_degree": 4
+              }
+            ]
+          },
+          {
+            "zero": 72,
+            "tau": 72,
+            "degree": 0,
+            "polynomial": [
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 4097,
+                "new_degree": 1034
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 1034,
+                "new_degree": 0
+              }
+            ]
+          },
+          {
+            "zero": 72,
+            "tau": 73,
+            "degree": 0,
+            "polynomial": [
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 4097,
+                "new_degree": 1064
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 1064,
+                "new_degree": 0
+              }
+            ]
+          },
+          {
+            "zero": 73,
+            "tau": 1,
+            "degree": 4,
+            "polynomial": [
+              1,
+              1259,
+              3360,
+              1259,
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 4097,
+                "new_degree": 1037
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 1037,
+                "new_degree": 4
+              }
+            ]
+          },
+          {
+            "zero": 73,
+            "tau": 72,
+            "degree": 0,
+            "polynomial": [
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 4097,
+                "new_degree": 962
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 962,
+                "new_degree": 0
+              }
+            ]
+          },
+          {
+            "zero": 73,
+            "tau": 73,
+            "degree": 0,
+            "polynomial": [
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 4097,
+                "new_degree": 1034
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 1034,
+                "new_degree": 0
+              }
+            ]
+          }
+        ],
+        "total_degree": 8
+      },
+      {
+        "metric": 2,
+        "sectors": [
+          {
+            "zero": 72,
+            "tau": 1,
+            "degree": 4,
+            "polynomial": [
+              1,
+              3432,
+              2434,
+              3432,
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 4097,
+                "new_degree": 1037
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 1037,
+                "new_degree": 4
+              }
+            ]
+          },
+          {
+            "zero": 72,
+            "tau": 72,
+            "degree": 0,
+            "polynomial": [
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 4097,
+                "new_degree": 1034
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 1034,
+                "new_degree": 0
+              }
+            ]
+          },
+          {
+            "zero": 72,
+            "tau": 73,
+            "degree": 0,
+            "polynomial": [
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 4097,
+                "new_degree": 962
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 962,
+                "new_degree": 0
+              }
+            ]
+          },
+          {
+            "zero": 73,
+            "tau": 1,
+            "degree": 4,
+            "polynomial": [
+              1,
+              235,
+              1056,
+              235,
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 4097,
+                "new_degree": 1037
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 1037,
+                "new_degree": 4
+              }
+            ]
+          },
+          {
+            "zero": 73,
+            "tau": 72,
+            "degree": 0,
+            "polynomial": [
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 4097,
+                "new_degree": 1064
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 1064,
+                "new_degree": 0
+              }
+            ]
+          },
+          {
+            "zero": 73,
+            "tau": 73,
+            "degree": 0,
+            "polynomial": [
+              1
+            ],
+            "dimension_drops": [
+              {
+                "equation": [
+                  "fourier",
+                  0
+                ],
+                "old_degree": 4097,
+                "new_degree": 1034
+              },
+              {
+                "equation": [
+                  "fourier",
+                  1
+                ],
+                "old_degree": 1034,
+                "new_degree": 0
+              }
+            ]
+          }
+        ],
+        "total_degree": 8
+      }
+    ]
+  }
+]

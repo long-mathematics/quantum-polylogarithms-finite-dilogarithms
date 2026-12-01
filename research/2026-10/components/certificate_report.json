@@ -1,0 +1,16 @@
+{
+  "new_metrics": 16,
+  "skipped_sectors": 0,
+  "total_affine_candidates": 134627328,
+  "labelled_points": 208,
+  "independently_rechecked_pentagon_equations": 211920,
+  "local_normalizer_tests": 16,
+  "baseline_metric_regressions": 8,
+  "python": "3.13.5",
+  "sympy": "1.14.0",
+  "formal_verification": false,
+  "independent_mathematical_refereeing": false,
+  "universal_odd_completeness_proved": false,
+  "arithmetic_separation_scope": "All maximal-order arithmetic lattices; odd N >= 7; conditional on October 4 reciprocity preprint.",
+  "integral_scope": "Saturated normalized locus uniformly; unsaturated normalized locus only in the completed coverage cases."
+}

@@ -1,0 +1,268 @@
+[
+  {
+    "mods": [
+      5
+    ],
+    "diag": [
+      1
+    ],
+    "count": 5,
+    "obstructions": [
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      }
+    ]
+  },
+  {
+    "mods": [
+      5
+    ],
+    "diag": [
+      2
+    ],
+    "count": 5,
+    "obstructions": [
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      }
+    ]
+  },
+  {
+    "mods": [
+      7
+    ],
+    "diag": [
+      1
+    ],
+    "count": 4,
+    "obstructions": [
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      }
+    ]
+  },
+  {
+    "mods": [
+      7
+    ],
+    "diag": [
+      3
+    ],
+    "count": 4,
+    "obstructions": [
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      }
+    ]
+  },
+  {
+    "mods": [
+      9
+    ],
+    "diag": [
+      1
+    ],
+    "count": 4,
+    "obstructions": [
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      }
+    ]
+  },
+  {
+    "mods": [
+      9
+    ],
+    "diag": [
+      2
+    ],
+    "count": 4,
+    "obstructions": [
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      }
+    ]
+  },
+  {
+    "mods": [
+      3,
+      3
+    ],
+    "diag": [
+      1,
+      1
+    ],
+    "count": 0,
+    "obstructions": []
+  },
+  {
+    "mods": [
+      3,
+      3
+    ],
+    "diag": [
+      1,
+      2
+    ],
+    "count": 8,
+    "obstructions": [
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      }
+    ]
+  },
+  {
+    "mods": [
+      5,
+      5
+    ],
+    "diag": [
+      1,
+      1
+    ],
+    "count": 16,
+    "obstructions": [
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      },
+      {
+        "lifts_mod4": true
+      }
+    ]
+  },
+  {
+    "mods": [
+      5,
+      5
+    ],
+    "diag": [
+      1,
+      2
+    ],
+    "count": 0,
+    "obstructions": []
+  }
+]

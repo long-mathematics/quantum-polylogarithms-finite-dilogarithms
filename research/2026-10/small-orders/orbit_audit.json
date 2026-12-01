@@ -1,0 +1,697 @@
+[
+  {
+    "mods": [
+      5
+    ],
+    "diag": [
+      1
+    ],
+    "aut_order": 2,
+    "sectors": [
+      {
+        "e": 188,
+        "lambda": 1,
+        "points": 1,
+        "aut_orbit_sizes": [
+          1
+        ]
+      },
+      {
+        "e": 189,
+        "lambda": 189,
+        "points": 2,
+        "aut_orbit_sizes": [
+          2
+        ]
+      },
+      {
+        "e": 189,
+        "lambda": 188,
+        "points": 2,
+        "aut_orbit_sizes": [
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "mods": [
+      5
+    ],
+    "diag": [
+      2
+    ],
+    "aut_order": 2,
+    "sectors": [
+      {
+        "e": 189,
+        "lambda": 1,
+        "points": 1,
+        "aut_orbit_sizes": [
+          1
+        ]
+      },
+      {
+        "e": 188,
+        "lambda": 189,
+        "points": 2,
+        "aut_orbit_sizes": [
+          2
+        ]
+      },
+      {
+        "e": 188,
+        "lambda": 188,
+        "points": 2,
+        "aut_orbit_sizes": [
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "mods": [
+      7
+    ],
+    "diag": [
+      1
+    ],
+    "aut_order": 2,
+    "sectors": [
+      {
+        "e": 59,
+        "lambda": 1,
+        "points": 2,
+        "aut_orbit_sizes": [
+          2
+        ]
+      },
+      {
+        "e": 58,
+        "lambda": 1,
+        "points": 2,
+        "aut_orbit_sizes": [
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "mods": [
+      7
+    ],
+    "diag": [
+      3
+    ],
+    "aut_order": 2,
+    "sectors": [
+      {
+        "e": 59,
+        "lambda": 1,
+        "points": 2,
+        "aut_orbit_sizes": [
+          2
+        ]
+      },
+      {
+        "e": 58,
+        "lambda": 1,
+        "points": 2,
+        "aut_orbit_sizes": [
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "mods": [
+      9
+    ],
+    "diag": [
+      1
+    ],
+    "aut_order": 2,
+    "sectors": [
+      {
+        "e": 72,
+        "lambda": 73,
+        "points": 2,
+        "aut_orbit_sizes": [
+          2
+        ]
+      },
+      {
+        "e": 73,
+        "lambda": 73,
+        "points": 2,
+        "aut_orbit_sizes": [
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "mods": [
+      9
+    ],
+    "diag": [
+      2
+    ],
+    "aut_order": 2,
+    "sectors": [
+      {
+        "e": 72,
+        "lambda": 72,
+        "points": 2,
+        "aut_orbit_sizes": [
+          2
+        ]
+      },
+      {
+        "e": 73,
+        "lambda": 72,
+        "points": 2,
+        "aut_orbit_sizes": [
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "mods": [
+      3,
+      3
+    ],
+    "diag": [
+      1,
+      1
+    ],
+    "aut_order": 8,
+    "sectors": []
+  },
+  {
+    "mods": [
+      3,
+      3
+    ],
+    "diag": [
+      1,
+      2
+    ],
+    "aut_order": 4,
+    "sectors": [
+      {
+        "e": 6,
+        "lambda": 1,
+        "points": 4,
+        "aut_orbit_sizes": [
+          4
+        ]
+      },
+      {
+        "e": 7,
+        "lambda": 1,
+        "points": 4,
+        "aut_orbit_sizes": [
+          4
+        ]
+      }
+    ]
+  },
+  {
+    "mods": [
+      11
+    ],
+    "diag": [
+      1
+    ],
+    "aut_order": 2,
+    "sectors": [
+      {
+        "e": 810475,
+        "lambda": 810475,
+        "points": 2,
+        "aut_orbit_sizes": [
+          2
+        ]
+      },
+      {
+        "e": 810474,
+        "lambda": 810475,
+        "points": 2,
+        "aut_orbit_sizes": [
+          2
+        ]
+      },
+      {
+        "e": 810475,
+        "lambda": 810474,
+        "points": 2,
+        "aut_orbit_sizes": [
+          2
+        ]
+      },
+      {
+        "e": 810474,
+        "lambda": 810474,
+        "points": 2,
+        "aut_orbit_sizes": [
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "mods": [
+      11
+    ],
+    "diag": [
+      2
+    ],
+    "aut_order": 2,
+    "sectors": [
+      {
+        "e": 810475,
+        "lambda": 810475,
+        "points": 2,
+        "aut_orbit_sizes": [
+          2
+        ]
+      },
+      {
+        "e": 810474,
+        "lambda": 810475,
+        "points": 2,
+        "aut_orbit_sizes": [
+          2
+        ]
+      },
+      {
+        "e": 810475,
+        "lambda": 810474,
+        "points": 2,
+        "aut_orbit_sizes": [
+          2
+        ]
+      },
+      {
+        "e": 810474,
+        "lambda": 810474,
+        "points": 2,
+        "aut_orbit_sizes": [
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "mods": [
+      13
+    ],
+    "diag": [
+      1
+    ],
+    "aut_order": 2,
+    "sectors": [
+      {
+        "e": 4174,
+        "lambda": 1,
+        "points": 4,
+        "aut_orbit_sizes": [
+          2,
+          2
+        ]
+      },
+      {
+        "e": 4175,
+        "lambda": 1,
+        "points": 4,
+        "aut_orbit_sizes": [
+          2,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "mods": [
+      13
+    ],
+    "diag": [
+      2
+    ],
+    "aut_order": 2,
+    "sectors": [
+      {
+        "e": 4174,
+        "lambda": 1,
+        "points": 4,
+        "aut_orbit_sizes": [
+          2,
+          2
+        ]
+      },
+      {
+        "e": 4175,
+        "lambda": 1,
+        "points": 4,
+        "aut_orbit_sizes": [
+          2,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "mods": [
+      15
+    ],
+    "diag": [
+      1
+    ],
+    "aut_order": 4,
+    "sectors": [
+      {
+        "e": 189,
+        "lambda": 188,
+        "points": 4,
+        "aut_orbit_sizes": [
+          4
+        ]
+      },
+      {
+        "e": 188,
+        "lambda": 188,
+        "points": 4,
+        "aut_orbit_sizes": [
+          4
+        ]
+      }
+    ]
+  },
+  {
+    "mods": [
+      15
+    ],
+    "diag": [
+      2
+    ],
+    "aut_order": 4,
+    "sectors": [
+      {
+        "e": 189,
+        "lambda": 189,
+        "points": 4,
+        "aut_orbit_sizes": [
+          4
+        ]
+      },
+      {
+        "e": 188,
+        "lambda": 189,
+        "points": 4,
+        "aut_orbit_sizes": [
+          4
+        ]
+      }
+    ]
+  },
+  {
+    "mods": [
+      15
+    ],
+    "diag": [
+      7
+    ],
+    "aut_order": 4,
+    "sectors": [
+      {
+        "e": 189,
+        "lambda": 188,
+        "points": 4,
+        "aut_orbit_sizes": [
+          4
+        ]
+      },
+      {
+        "e": 188,
+        "lambda": 188,
+        "points": 4,
+        "aut_orbit_sizes": [
+          4
+        ]
+      }
+    ]
+  },
+  {
+    "mods": [
+      15
+    ],
+    "diag": [
+      11
+    ],
+    "aut_order": 4,
+    "sectors": [
+      {
+        "e": 189,
+        "lambda": 189,
+        "points": 4,
+        "aut_orbit_sizes": [
+          4
+        ]
+      },
+      {
+        "e": 188,
+        "lambda": 189,
+        "points": 4,
+        "aut_orbit_sizes": [
+          4
+        ]
+      }
+    ]
+  },
+  {
+    "mods": [
+      17
+    ],
+    "diag": [
+      1
+    ],
+    "aut_order": 2,
+    "sectors": [
+      {
+        "e": 1843,
+        "lambda": 1843,
+        "points": 2,
+        "aut_orbit_sizes": [
+          2
+        ]
+      },
+      {
+        "e": 1842,
+        "lambda": 1843,
+        "points": 2,
+        "aut_orbit_sizes": [
+          2
+        ]
+      },
+      {
+        "e": 1843,
+        "lambda": 1842,
+        "points": 2,
+        "aut_orbit_sizes": [
+          2
+        ]
+      },
+      {
+        "e": 1842,
+        "lambda": 1842,
+        "points": 2,
+        "aut_orbit_sizes": [
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "mods": [
+      17
+    ],
+    "diag": [
+      3
+    ],
+    "aut_order": 2,
+    "sectors": [
+      {
+        "e": 1843,
+        "lambda": 1843,
+        "points": 2,
+        "aut_orbit_sizes": [
+          2
+        ]
+      },
+      {
+        "e": 1842,
+        "lambda": 1843,
+        "points": 2,
+        "aut_orbit_sizes": [
+          2
+        ]
+      },
+      {
+        "e": 1843,
+        "lambda": 1842,
+        "points": 2,
+        "aut_orbit_sizes": [
+          2
+        ]
+      },
+      {
+        "e": 1842,
+        "lambda": 1842,
+        "points": 2,
+        "aut_orbit_sizes": [
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "mods": [
+      19
+    ],
+    "diag": [
+      1
+    ],
+    "aut_order": 2,
+    "sectors": [
+      {
+        "e": 17179935003,
+        "lambda": 1,
+        "points": 2,
+        "aut_orbit_sizes": [
+          2
+        ]
+      },
+      {
+        "e": 17179935002,
+        "lambda": 1,
+        "points": 2,
+        "aut_orbit_sizes": [
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "mods": [
+      19
+    ],
+    "diag": [
+      2
+    ],
+    "aut_order": 2,
+    "sectors": [
+      {
+        "e": 17179935003,
+        "lambda": 1,
+        "points": 2,
+        "aut_orbit_sizes": [
+          2
+        ]
+      },
+      {
+        "e": 17179935002,
+        "lambda": 1,
+        "points": 2,
+        "aut_orbit_sizes": [
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "mods": [
+      21
+    ],
+    "diag": [
+      1
+    ],
+    "aut_order": 4,
+    "sectors": [
+      {
+        "e": 72,
+        "lambda": 73,
+        "points": 10,
+        "aut_orbit_sizes": [
+          4,
+          4,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "mods": [
+      21
+    ],
+    "diag": [
+      2
+    ],
+    "aut_order": 4,
+    "sectors": [
+      {
+        "e": 73,
+        "lambda": 72,
+        "points": 10,
+        "aut_orbit_sizes": [
+          4,
+          4,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "mods": [
+      21
+    ],
+    "diag": [
+      5
+    ],
+    "aut_order": 4,
+    "sectors": [
+      {
+        "e": 72,
+        "lambda": 72,
+        "points": 10,
+        "aut_orbit_sizes": [
+          4,
+          4,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "mods": [
+      21
+    ],
+    "diag": [
+      10
+    ],
+    "aut_order": 4,
+    "sectors": [
+      {
+        "e": 73,
+        "lambda": 73,
+        "points": 10,
+        "aut_orbit_sizes": [
+          4,
+          2,
+          4
+        ]
+      }
+    ]
+  }
+]

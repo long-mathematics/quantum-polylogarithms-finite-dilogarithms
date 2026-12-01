@@ -1,0 +1,16 @@
+root 0.965925826289068 + 0.258819045102521*I
+order8_row1 : exact quotient degree 2 ; all 64 pentagon equations PASS
+order8_row2_corrected : exact quotient degree 2 ; all 64 pentagon equations PASS
+order8_row3 : exact quotient degree 2 ; all 64 pentagon equations PASS
+order8_row4 : exact quotient degree 2 ; all 64 pentagon equations PASS
+order12_row1 : exact quotient degree 4 ; all 144 pentagon equations PASS
+order12_row2 : exact quotient degree 4 ; all 144 pentagon equations PASS
+Galois comparison order8_row1 -> order8_row2_corrected k= 23 : PASS
+Galois comparison order8_row1 -> order8_row3 k= 5 : PASS
+Galois comparison order8_row1 -> order8_row4 k= 19 : PASS
+Galois comparison order12_row1 -> order12_row2: PASS
+Both arithmetic lattice markings, scalar branches, and eta multipliers: PASS
+Order-12 reconstruction denominator norm is nonzero.
+Metric relabelings give transitivity on both seed solution sets: PASS.
+Exact discriminants and the C4 x C2 automorphism identities: PASS.
+Order-12 field square class reduces to sqrt(3): PASS.

@@ -1,0 +1,86 @@
+[
+  {
+    "mods": [
+      5
+    ],
+    "diag": [
+      1
+    ],
+    "points": 5,
+    "exact_match": true
+  },
+  {
+    "mods": [
+      5
+    ],
+    "diag": [
+      2
+    ],
+    "points": 5,
+    "exact_match": true
+  },
+  {
+    "mods": [
+      7
+    ],
+    "diag": [
+      1
+    ],
+    "points": 4,
+    "exact_match": true
+  },
+  {
+    "mods": [
+      7
+    ],
+    "diag": [
+      3
+    ],
+    "points": 4,
+    "exact_match": true
+  },
+  {
+    "mods": [
+      9
+    ],
+    "diag": [
+      1
+    ],
+    "points": 4,
+    "exact_match": true
+  },
+  {
+    "mods": [
+      9
+    ],
+    "diag": [
+      2
+    ],
+    "points": 4,
+    "exact_match": true
+  },
+  {
+    "mods": [
+      3,
+      3
+    ],
+    "diag": [
+      1,
+      1
+    ],
+    "points": 0,
+    "exact_match": true
+  },
+  {
+    "mods": [
+      3,
+      3
+    ],
+    "diag": [
+      1,
+      2
+    ],
+    "points": 8,
+    "exact_match": true
+  }
+]

@@ -1,0 +1,417 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,booktabs,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\setlist{nosep}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\F}{\mathbb F}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\ff}{\mathfrak f}
+\newcommand{\gIdeal}{\mathfrak g}
+\newcommand{\aIdeal}{\mathfrak a}
+\newcommand{\bb}{\mathfrak b}
+\newcommand{\Nm}{\operatorname{Nm}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Art}{\operatorname{Art}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\Cl}{\operatorname{Cl}}
+\newcommand{\Fr}{\operatorname{Fr}}
+\newcommand{\id}{\mathrm{id}}
+\title{Odd-order pentagon completeness:\\ integral separation and arithmetic field generation}
+\author{Research working note}
+\date{6 October 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For every odd-order metric group, an exact identity of Radchenko--Wheeler defines a finite \'etale quartic envelope over an unramified $2$-adic coefficient ring. The saturated normalized pentagon locus is consequently finite \'etale at $2$. Separately, assuming the arithmetic assertions of the uploaded 4 October Stark-reciprocity preprint, the full tuple of squared absolute values attached to a maximal-order arithmetic lattice generates the predicted one-infinite-place ray class field. Passing to every divisor modulus removes the imprimitive Euler-factor obstruction. These results imply injectivity of the maximal-order narrow-ideal-class parametrization when the associated finite group is cyclic. They do not give the required uniform upper bound or prove completeness for all odd orders. Exact supplementary computations settle the noncyclic group $(\Z/5)^2$ and complete a regression census for $(\Z/3)^3$.
+\end{abstract}
+
+\paragraph{Status.}
+This is a proof attempt with written arguments and exact computational certificates, not an independent referee report or a formally verified proof. The local algebra in Section~\ref{sec:local} uses polynomial identities from \cite{RW}, not categorical lifting or the new reciprocity preprint. Sections~\ref{sec:packet}--\ref{sec:cyclic} are conditional on the stated reciprocity and positivity results of \cite{SR}. In particular, no independent audit of all of \cite{SR} is claimed. The manuscript does not assert an all-odd-order completeness theorem, a classification of all near-group categories, or a flatness theorem for the unsaturated raw integral equations.
+
+\section{Normalization and the target}
+Let $(G,q)$ be a metric group of odd order $N\ge5$. Write
+\[
+ \chi(x,y)=\frac{q(x+y)}{q(x)q(y)},\qquad s=\sqrt N>0.
+\]
+The raw finite quantum-dilogarithm equation is
+\begin{equation}\label{eq:raw}
+ \chi(x,y)E_xE_y=C+\frac1s\sum_{t\in G}q(t)E_{x-t}E_tE_{y-t},
+ \qquad C\ne0.
+\end{equation}
+The Galois-stable normalization is
+\[
+ U=E/s,\qquad D=C/N.
+\]
+It gives
+\begin{equation}\label{eq:pent}
+ \chi(x,y)U_xU_y=D+\sum_tq(t)U_{x-t}U_tU_{y-t}.
+\end{equation}
+The other normalization identities of \cite[Theorem 5]{RW} become
+\begin{align}
+ U_0^2-U_0&=N^{-1},\label{eq:zero}\\
+ Nq(u)U_uU_{-u}&=1\quad(u\ne0),\label{eq:reflection}\\
+ \sum_v\chi(-u,v)U_v&=\tau q(u)U_u,\label{eq:fourier}\\
+ \tau^3&=Ng_q,\qquad g_q=\sum_vq(v)^{-1},\qquad
+ D=-N^{-1}\sum_vU_v.\label{eq:scalars}
+\end{align}
+All $q$-values have odd order dividing $m=\exp(G)$. The Fourier scalar may be eliminated polynomially:
+\begin{equation}\label{eq:tau}
+ \tau=N(U_0-1)\sum_vU_v,
+\end{equation}
+since $U_0^{-1}=N(U_0-1)$.
+
+The corrected weak completeness conjecture says that every $(G,q,U)$ is, up to a metric isomorphism, a Galois conjugate of an arithmetic tuple
+\[
+ \left(G_{I,\varepsilon},q_{I,\varepsilon},E_{I,\varepsilon}/\sqrt N\right),
+ \quad
+ K=\Q\!\left(\sqrt{N(N+4)}\right),\quad
+ \varepsilon=\frac{N+2+\sqrt{N(N+4)}}2,
+\]
+where $I\subset K$ is a rank-two lattice with $\varepsilon I=I$.
+Ordinary Galois conjugation of $E$ with $s$ fixed is not the right action: its raw form is
+\[
+ \sigma\star(q,E,C)=
+ \left(\sigma q,\frac{s}{\sigma(s)}\sigma E,\sigma C\right).
+\]
+This sign issue is independent of the classification problem.
+
+\section{A finite \'etale envelope at two}\label{sec:local}
+Radchenko--Wheeler's proof of their odd-order $2$-adic theorem supplies the exact identity
+\begin{equation}\label{eq:rwquartic}
+ sE(2u)=E(u)^4+E(u)^2\sum_{t\ne0}q(t)E(u+t)E(u-t),\qquad u\ne0.
+\end{equation}
+Choose $T$ with one representative from each pair $\{t,-t\}\subset G\setminus\{0\}$. Since $q$ is even, the two summands in a pair agree. Define
+\begin{equation}\label{eq:Q}
+ Q_u(X)=NX_u^2\sum_{t\in T}q(t)X_{u+t}X_{u-t}.
+\end{equation}
+Equation~\eqref{eq:rwquartic} becomes
+\begin{equation}\label{eq:quartic}
+ U_{2u}=NU_u^4+2Q_u(U),\qquad u\ne0.
+\end{equation}
+The expression $Q_u$ does not depend on the choices within the pairs.
+
+Let $R$ be the ring of integers of a finite unramified extension of $\Q_2$ containing the $q$-values. Such a ring exists since these values are odd-order roots of unity. Put
+\begin{align*}
+ F_0&=X_0^2-X_0-N^{-1},\\
+ F_u&=X_{2u}-NX_u^4-2Q_u(X)\quad(u\ne0),\\
+ B_{G,q}&=R[X_u:u\in G]/(F_u:u\in G).
+\end{align*}
+
+\begin{theorem}[Quartic envelope]\label{thm:envelope}
+For every odd-order metric group, $B_{G,q}$ is finite \'etale over $R$ of rank
+\[
+ \boxed{2\cdot4^{N-1}.}
+\]
+Every normalized characteristic-zero finite QD defines a geometric point of this envelope.
+\end{theorem}
+\begin{proof}
+Homogenize $F_0$ in degree two and every other $F_u$ in degree four. On the hyperplane at infinity in the special fibre, the equations reduce to
+\[
+ X_0^2=0,\qquad X_u^4=0\quad(u\ne0).
+\]
+They have no projective common zero. The infinity locus of the resulting projective scheme is proper over the local DVR $R$. If it were nonempty, its closed image in $\Spec R$ would meet the closed point. Therefore it is empty. The projective scheme lies in the affine chart and is consequently affine and proper over $R$, hence finite.
+
+The Jacobian modulo two has the row $dF_0=dX_0$ and rows $dF_u=dX_{2u}$. Doubling permutes $G\setminus\{0\}$, so its determinant is a unit modulo two. Since the coordinate algebra is finite over the local ring $R$, this determinant is a unit in $B_{G,q}$. The square-presentation Jacobian criterion now gives \'etaleness.
+
+Over an algebraic closure of the residue field, the special equations are
+\[
+ X_0^2+X_0+1=0,\qquad X_{2u}=X_u^4.
+\]
+A doubling orbit of length $\ell$ on $G\setminus\{0\}$ contributes one variable satisfying $z^{4^\ell}-z=0$, and this polynomial is separable. Multiplying the degrees over all orbits gives $2\cdot4^{N-1}$. Finite \'etaleness makes this the rank over $R$. The last assertion follows from \eqref{eq:zero} and \eqref{eq:quartic}.
+\end{proof}
+
+\begin{corollary}[Unique quartic lifting and separation]\label{cor:separation}
+Every geometric solution of the residual quartic system has a unique lift to a geometric solution of that quartic system over the maximal unramified extension. In particular, two normalized characteristic-zero finite QDs with the same metric and coordinatewise reduction are equal.
+\end{corollary}
+\begin{proof}
+Apply the equivalence for finite \'etale algebras over a henselian local ring \cite[Tag 04GK]{Stacks}. This is lifting for the quartic envelope, not yet for the full pentagon equations.
+\end{proof}
+
+\subsection{The saturated full locus}
+Within $B=B_{G,q}$, let $J$ be the ideal imposing \eqref{eq:reflection}, \eqref{eq:fourier}, \eqref{eq:scalars}, and \eqref{eq:pent}, with $\tau,D$ eliminated as above. Its characteristic-zero geometric points are exactly the normalized finite QDs. There is no need to add an inverse of $D$: in this quotient, $\tau^3=Ng_q$ and $g_q\equiv1\pmod2$ imply that $\tau$, and hence $D=-\tau U_0/N$, is a unit.
+
+\begin{theorem}[Good reduction of the saturated normalized locus]\label{thm:saturated}
+The algebra
+\[
+ A_{G,q}=B_{G,q}/(J:2^\infty)
+\]
+is finite \'etale over $R$. Its generic fibre is the normalized full solution algebra, and its special fibre has exactly one point for each corresponding geometric characteristic-zero point. The unsaturated quotient $B/J$ need not be identified with $A_{G,q}$ without a further argument.
+\end{theorem}
+\begin{proof}
+After a finite unramified extension $R'/R$ splitting $B$, write
+\[
+ B\otimes_RR'\simeq(R')^{M},\qquad M=2\cdot4^{N-1}.
+\]
+Every component of the extended ideal $J$ is $(2^{a_i})$, where $a_i$ is a nonnegative integer, or is the zero ideal, denoted by $a_i=\infty$. Saturation replaces every nonzero component ideal by the unit ideal and retains precisely the zero components. Thus the saturated quotient is a product of copies of $R'$. Finite \'etaleness descends to $R$.
+\end{proof}
+
+This identifies the lifting obstruction explicitly. A component with $a_i=0$ is absent even modulo two. A component with $0<a_i<\infty$ satisfies the full equations modulo $2^{a_i}$ but does not lift to a characteristic-zero full solution. A component with $a_i=\infty$ is genuine. The full residual census sees both the second and third types.
+
+The theorem concerns the explicitly normalized presentation and its saturated generic-fibre closure. Transferring an assertion to the original raw ideal, without first taking its reduced generic fibre, requires ring-level normalization/reducedness; equality of complex zero sets alone is not that argument. The categorical reducedness theorem in the existing manuscript can be used for that separate identification, but is not needed here.
+
+\subsection{Exact local Frobenius}
+\begin{corollary}\label{cor:frob}
+Let $r=\operatorname{ord}_m(2)$ with $m=\exp(G)$. Every normalized characteristic-zero solution has coordinates in the unramified extension of $\Q_2$ of degree $2r$, and
+\[
+ \boxed{\Fr^2(U_u)=U_{2u}.}
+\]
+Here $\Fr$ is arithmetic Frobenius of the maximal unramified extension. The same statements hold for every point of the quartic envelope.
+\end{corollary}
+\begin{proof}
+The residual equations put every coordinate in $\F_{4^r}$, and all $q$-values lie in $\F_{2^r}$. Finite \'etale lifting gives the asserted unramified field. Both $u\mapsto\Fr^2(U_u)$ and $u\mapsto U_{2u}$ solve the quartic system for $q^4$; their reductions agree. Corollary~\ref{cor:separation} identifies them. At zero the equality follows because the two roots of $X^2-X-N^{-1}$ are fixed by $\Fr^2$.
+\end{proof}
+
+\begin{remark}
+The Frobenius law holds on an envelope of rank $2\cdot4^{N-1}$, most of whose points need not satisfy the pentagon. Hence the law itself cannot serve as a completeness theorem. Nor can the coincidence $\Z[\varepsilon]/2\simeq\F_4$ identify global ideal classes: rank-one projective modules over a finite field are all free. The global class-number information has not been recovered by that reduction.
+\end{remark}
+
+\section{Recovering every conductor from the full arithmetic tuple}\label{sec:packet}
+Throughout this section assume the units, Artin reciprocity, and positivity statements in \cite[Theorem 10]{SR}, as well as its arithmetic distribution and power identities. Work with the maximal order $\OO=\OO_K$ of a real quadratic field. For each proper nonzero ideal $\gIdeal$, write
+\[
+ B_{\gIdeal}=\Cl_{\gIdeal\infty_2}(K),\qquad
+ H_{\gIdeal}=H_{\gIdeal\infty_2},
+\]
+and let $r_{\gIdeal}$ be the second-real sign class. The selected real embedding is $\infty_1$. Denote its positive Stark numbers by $\eta_{\gIdeal,b}$, to avoid confusion with the period $\varepsilon$.
+
+The source supplies
+\begin{equation}\label{eq:stark}
+ \eta_{\gIdeal,b}
+ =\left|E_{\gIdeal\aIdeal^{-1},\varepsilon_{\gIdeal}}(1)\right|^{-t_{\gIdeal}},
+ \qquad t_{\gIdeal}\in\{1,2\},
+\end{equation}
+for integral $\aIdeal$ prime to $\gIdeal$ representing $b$. Here $\varepsilon_{\gIdeal}>1$ generates the totally positive units congruent to one modulo $\gIdeal$. It also supplies
+\begin{equation}\label{eq:logfourier}
+ \sum_{b\in B_{\gIdeal}}\psi(b)\log\eta_{\gIdeal,b}
+ =(1-\psi(r_{\gIdeal}))L'_{\gIdeal}(0,\psi).
+\end{equation}
+See \cite[Section 9 and Proposition 6]{SR}. All conjugates over $K$ of $\eta_{\gIdeal,b}$ are positive at the selected embedding.
+
+\begin{theorem}[Full-coordinate field generation]\label{thm:packet}
+Let $\ff\subsetneq\OO$ be nonzero, and let $\varepsilon>1$ be totally positive with $\varepsilon\equiv1\pmod{\ff}$. Define
+\[
+ V_{\ff}(x)=|E_{\ff,\varepsilon}(x)|^2,
+ \qquad 0\ne x\in\OO/\ff,
+\]
+where $\OO/\ff$ is viewed inside $G_{\ff,\varepsilon}$, and put
+\[
+ L_{\ff}=K(V_{\ff}(x):0\ne x\in\OO/\ff).
+\]
+Then $L_{\ff}\subseteq H_{\ff}$. If $r_{\ff}\ne1$, then
+\[
+ \boxed{L_{\ff}=H_{\ff}.}
+\]
+If $r_{\ff}=1$, then $L_{\ff}=K$.
+\end{theorem}
+\begin{proof}
+\emph{Membership.} Choose a totally positive representative $x\in\OO$ of a nonzero class modulo $\ff$. Put
+\[
+ \mathfrak d=\ff+(x),\qquad \gIdeal=\ff\mathfrak d^{-1},
+ \qquad \aIdeal=(x)\mathfrak d^{-1}.
+\]
+Then $\gIdeal$ is proper, $\aIdeal$ is integral and prime to $\gIdeal$, and
+\[
+ x^{-1}\ff=\gIdeal\aIdeal^{-1}.
+\]
+Positive homothety gives $E_{\ff,\varepsilon}(x)=E_{\gIdeal\aIdeal^{-1},\varepsilon}(1)$. Since $\varepsilon\equiv1\pmod{\gIdeal}$, write $\varepsilon=\varepsilon_{\gIdeal}^{k_{\gIdeal}}$, with $k_{\gIdeal}\ge1$. The power identity and \eqref{eq:stark} yield
+\begin{equation}\label{eq:membership}
+ V_{\ff}(x)=\eta_{\gIdeal,[\aIdeal]}^{-2k_{\gIdeal}/t_{\gIdeal}}\in H_{\gIdeal}\subseteq H_{\ff}.
+\end{equation}
+The exponent is an integer. Consequently $L_{\ff}/K$ is Galois, since it is a subextension of the abelian extension $H_{\ff}/K$.
+
+\emph{Every smaller conductor is available.} Let $\gIdeal$ be any proper divisor of $\ff$, meaning $\ff\subseteq\gIdeal$. Distribution \cite[Proposition 3]{SR}, followed by squared absolute values, gives
+\begin{equation}\label{eq:packetproduct}
+ |E_{\gIdeal,\varepsilon}(1)|^2
+ =\prod_{u\in\gIdeal/\ff}V_{\ff}(1+u)\in L_{\ff}.
+\end{equation}
+All factors are nonzero-coordinate values: otherwise $1\in\gIdeal$, contradicting properness. The left side is $\eta_{\gIdeal,1}^{-2k_{\gIdeal}/t_{\gIdeal}}$. A nonzero integral power of $\eta_{\gIdeal,1}$ generates the same field as $\eta_{\gIdeal,1}$, because all its conjugates are positive. Therefore $L_{\ff}$ contains $\eta_{\gIdeal,1}$ and, by normality, every $\eta_{\gIdeal,b}$.
+
+\emph{Use each character at its exact conductor.} Let $\psi\in\widehat B_{\ff}$ satisfy $\psi(r_{\ff})=-1$, and let $\gIdeal$ be its exact finite conductor. The ideal $\gIdeal$ is proper: an everywhere-finitely-unramified character odd only at $\infty_2$ would violate the relation from the global unit $-1$. At conductor $\gIdeal\infty_2$, the character is primitive with archimedean parity $(0,1)$. The completed $L$-function has gamma factors $\Gamma_{\mathbb R}(s)\Gamma_{\mathbb R}(s+1)$. Its functional equation and nonvanishing at $1$ imply
+\[
+ L'_{\gIdeal}(0,\psi)\ne0.
+\]
+For completeness, nonvanishing at $1$ here follows from the factorization of the Dedekind zeta function of the abelian extension cut out by $\psi$: the quotient by $\zeta_K$ has a nonzero finite limit at $1$, and its nontrivial Hecke factors are holomorphic there. See \cite[Theorem 2.11 and Corollary 4.6]{Horawa}.
+
+Suppose $\sigma\in\Gal(H_{\ff}/L_{\ff})$. It fixes every lower-modulus Stark number. The Artin law and \eqref{eq:logfourier} imply $\psi(\sigma)=1$ for every character odd on $r_{\ff}$. If $r_{\ff}\ne1$, these characters have trivial common kernel: fix one odd character $\psi_0$, and express each even character as $(\psi_0\theta)/\psi_0$, a quotient of two odd characters. Thus $\sigma=1$ and $L_{\ff}=H_{\ff}$.
+
+If $r_{\ff}=1$, every quotient sign class $r_{\gIdeal}$ is also trivial. All the corresponding Stark numbers equal one, so \eqref{eq:membership} gives $V_{\ff}(x)=1$ and $L_{\ff}=K$.
+\end{proof}
+
+\paragraph{What this repairs.}
+It is not necessary to find a character primitive at the entire modulus $\ff$, or to suppose every imprimitive derivative $L'_{\ff}(0,\psi)$ is nonzero. The full tuple supplies every divisor modulus, and each character is detected at its own conductor. No Tate square-root refinement is used.
+
+\section{The sign class for the odd-order arithmetic construction}\label{sec:sign}
+Set
+\[
+ \varepsilon=\frac{N+2+\sqrt{N(N+4)}}2,\qquad
+ \ff=(\varepsilon-1)\OO_K.
+\]
+Then $\Nm(\ff)=N$ and $(\varepsilon-1)^2=N\varepsilon$, so $\ff^2=N\OO_K$.
+
+\begin{lemma}\label{lem:sign}
+For every odd $N\ge7$, the class $r_{\ff}\in B_{\ff}$ is nontrivial.
+\end{lemma}
+\begin{proof}
+First, $\varepsilon$ is the least totally positive unit greater than one that is congruent to one modulo $\ff$. Indeed, a smaller such unit $\xi$ would satisfy
+\[
+ 0<|\Nm(\xi-1)|=\xi+\xi^{-1}-2<N,
+\]
+whereas $\ff\mid(\xi-1)$ forces $N$ to divide this positive integer.
+
+If $r_{\ff}=1$, there is a unit $\nu\equiv1\pmod{\ff}$ with $\nu'<0$. Multiplying by a power of $\varepsilon$, arrange $1\le|\nu|<\varepsilon$. The possibilities $\nu=\pm1$ are excluded, since $\nu'<0$ forces $\nu=-1$ and then $\ff\mid(2)$ would imply $N\mid4$. Thus $1<|\nu|<\varepsilon$. Since $\nu^2$ is a totally positive ray unit, minimality gives $\nu^2=\varepsilon$.
+
+If $\nu>0$, its norm is $-1$, and
+\[
+ |\Nm(\nu-1)|=\sqrt N<N.
+\]
+If $\nu<0$, both embeddings are negative, its norm is $1$, and
+\[
+ |\Nm(\nu-1)|=2+\sqrt{N+4}<N\qquad(N>5).
+\]
+Both contradict $\ff\mid(\nu-1)$. The second sign case must not be omitted.
+\end{proof}
+
+\begin{corollary}[Uniform maximal-order arithmetic faithfulness]\label{cor:faithful}
+Assume the arithmetic inputs of Section~\ref{sec:packet}. For every odd $N\ge7$,
+\[
+ K\bigl(|E_{\ff,\varepsilon}(x)|^2:
+             0\ne x\in\OO_K/\ff\bigr)=H_{\ff\infty_2}.
+\]
+Thus the Artin action on this marked squared-absolute-value tuple is faithful. The same generated field is obtained from any invertible $\OO_K$-ideal lattice, with the natural ideal-translation marking.
+\end{corollary}
+\begin{proof}
+Apply Theorem~\ref{thm:packet} and Lemma~\ref{lem:sign}. For the last assertion, represent the lattice up to totally positive homothety as $\ff\aIdeal^{-1}$, with $\aIdeal$ integral and prime to the relevant levels. The reciprocity theorem in \cite{SR} takes the tuple for $\ff$ to the tuple for $\ff\aIdeal^{-1}$. The possible sign in the unnormalized zero value cancels on squared absolute values. Artin automorphisms commute with complex conjugation in the abelian extension, so the translated tuple generates the same field.
+\end{proof}
+
+\section{Unmarked injectivity in the cyclic maximal-order case}\label{sec:cyclic}
+Marked faithfulness does not in general give injectivity after arbitrary metric automorphisms. When the underlying group is cyclic, that additional step can be proved.
+
+\begin{theorem}[Cyclic maximal-order narrow-class separation]\label{thm:cyclic}
+Assume the arithmetic inputs of Section~\ref{sec:packet}. Let $N\ge7$ be odd and suppose the additive group $\OO_K/\ff$ is cyclic of order $N$, where $\ff=(\varepsilon-1)\OO_K$. Then distinct narrow ideal classes of $\OO_K$ give nonisomorphic positive arithmetic finite QDs. Equivalently, the map from invertible $\OO_K$-ideal lattices modulo totally positive homothety to their positive arithmetic finite QDs modulo metric isomorphism is injective.
+
+The cyclicity hypothesis holds, in particular, whenever $N$ is squarefree. This theorem makes no assertion about nonmaximal multiplier orders.
+\end{theorem}
+\begin{proof}
+Write $V(x)=|E_{\ff,\varepsilon}(x)|^2$ and $H=H_{\ff\infty_2}$. For a residue $k\in(\Z/N\Z)^\times$, define $\sigma_k$ as the Artin automorphism of a \emph{positive} integer representing $k$, chosen prime to the required levels. This is well defined because $N\OO_K\subseteq\ff$. Positive homothety and reciprocity give
+\begin{equation}\label{eq:integeraction}
+ \sigma_k V(x)=V(kx).
+\end{equation}
+In particular, $\sigma_{-1}$ means a positive representative of the residue $-1$, not the ideal $(-1)=\OO_K$. Reflection and Corollary~\ref{cor:faithful} give
+\begin{equation}\label{eq:minusone}
+ \sigma_{-1}=r_{\ff},\qquad r_{\ff}V(x)=V(x)^{-1}.
+\end{equation}
+The second identity also follows directly from the Stark expressions in \eqref{eq:membership}.
+
+\emph{Ordinary ideal classes.} Represent two lattices, up to totally positive homothety, as $I_i=\ff\aIdeal_i^{-1}$ with $\aIdeal_i$ integral and prime to $N$. The natural maps identify both underlying groups with $\OO_K/\ff$. Under these markings, their squared-absolute-value tuples are $\Art(\aIdeal_i)V$. Since the group is cyclic, any isomorphism between the underlying groups is multiplication by some $k\in(\Z/N\Z)^\times$. An isomorphism of the QDs would therefore give
+\[
+ \Art(\aIdeal_1)V(x)=\Art(\aIdeal_2)\sigma_kV(x)\qquad(x\ne0).
+\]
+Faithfulness implies equality of the Artin automorphisms. Forgetting the ray conditions shows that $\aIdeal_1$ and $\aIdeal_2$ have the same ordinary ideal class. Thus the lattices are ordinarily homothetic.
+
+\emph{The possible narrow-class ambiguity.} Suppose the lattices have the same ordinary class but are not totally positively homothetic. Write $J=\alpha I$ with $\alpha>0$ and $\alpha'<0$, replacing $\alpha$ by $-\alpha$ if necessary. The mixed-sign homothety identity of \cite[Proposition 8]{SR} and the definition of the metric give, for $x\ne0$,
+\[
+ E_J(\alpha x)=E_I(x)^{-1},\qquad
+ q_J(\alpha x)=q_I(x)^{-1}.
+\]
+Any proposed metric isomorphism is $x\mapsto\alpha kx$ for some $k$. Nondegeneracy of an odd cyclic metric says its value at a generator has exact order $N$. Metric compatibility consequently forces
+\[
+ k^2\equiv-1\pmod N.
+\]
+Equality of the QDs further forces $V_I(kx)=V_I(x)^{-1}$. The tuple $V_I$ generates $H$ by Corollary~\ref{cor:faithful}, so \eqref{eq:integeraction}--\eqref{eq:minusone} yield $\sigma_k=r_{\ff}$. But then
+\[
+ 1=r_{\ff}^{\,2}=\sigma_k^2=\sigma_{k^2}
+   =\sigma_{-1}=r_{\ff},
+\]
+contradicting Lemma~\ref{lem:sign}. This rules out the narrow-class ambiguity.
+\end{proof}
+
+\paragraph{Limits of the separation theorem.}
+For noncyclic $\OO_K/\ff$, an arbitrary metric automorphism need not be multiplication by a scalar, so the proof does not control the relevant unmarked stabilizer. For a nonmaximal order, the maximal-order Stark formula \eqref{eq:stark} cannot simply be substituted without a separate conductor argument. Neither issue is resolved by a count of labelled points.
+
+\section{Supplementary exact computations}
+These computations support the proof architecture but do not replace a uniform classification. The field and all polynomial operations are exact. The search constructs the doubling-Frobenius space
+\[
+ \{v:G\to\F_{4^r}:v(2u)=v(u)^4\},
+\]
+which is $N$-dimensional over $\F_4$. It solves the Fourier and zero-coordinate equations by binary linear algebra, enumerates every resulting affine vector, and tests reflection and all $N^2$ pentagon equations.
+
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+Group & Metric representatives & Labelled residual points\\
+\midrule
+$(\Z/3)^3$ & $\operatorname{diag}(1,1,1)$ & $0$\\
+$(\Z/3)^3$ & $\operatorname{diag}(1,1,2)$ & $0$\\
+$(\Z/5)^2$ & $\operatorname{diag}(1,1)$, split & $16$\\
+$(\Z/5)^2$ & $\operatorname{diag}(1,2)$, anisotropic & $0$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Here $q(x)=\zeta_p^{\sum a_ix_i^2}$. These are the two isometry classes in each indicated elementary-abelian case. No sectors were skipped. The $(\Z/3)^3$ result is already stated in \cite[Remark 6]{RW}; the present computation completes the explicitly incomplete regression census in the earlier bundle.
+
+For the split $(\Z/5)^2$ metric, the orthogonal group has order eight. Each fixed-zero sector consists of one orbit of size eight, and the Fourier scalar reduces to one. The arithmetic existence theorem of \cite{RW} supplies an arithmetic solution on this underlying group. Since the anisotropic residual locus is empty, its metric is split. The two normalized zero coordinates lie in $\Q(\sqrt{29})$, which is disjoint from $\Q(\zeta_5)$, so a Galois automorphism fixing the metric exchanges them. Corollary~\ref{cor:separation} now proves the following.
+
+\begin{corollary}[A noncyclic completeness case]
+Every normalized characteristic-zero finite QD on $(\Z/5)^2$ is a Galois conjugate, up to metric isomorphism, of an arithmetic RW solution. This corollary uses the first RW paper and the exact census, not the October reciprocity preprint.
+\end{corollary}
+
+A separate implementation of the unramified coefficient ring modulo four lifts the metrics and the quartic system and checks all pentagon equations. All 50 regression points at orders $5,7,9$ and on $(\Z/5)^2$ pass this first obstruction test. Passing modulo four is not evidence of infinite-order lifting strong enough to replace a proof. The certificates, complete point lists, source programs, and reproduction instructions accompany this note.
+
+\section{The exact remaining uniform problem}
+The local results give a finite \'etale saturated algebra for every odd metric group. Inside it, the arithmetic points and their Galois conjugates form an open-and-closed subspace. Hence, after choosing the fixed metric and coefficient field appropriately, one may write
+\[
+ A_{G,q}=A_{G,q}^{\mathrm{arith}}\times A_{G,q}^{\mathrm{extra}}.
+\]
+The desired weak completeness theorem is precisely the assertion
+\[
+ A_{G,q}^{\mathrm{extra}}=0
+ \quad\text{for every odd-order metric group.}
+\]
+No argument above proves this vanishing. Theorem~\ref{thm:cyclic} supplies genuine arithmetic distinctness for a uniform maximal-order cyclic component, but not the global upper bound and not all multiplier orders. The missing comparison must also address groups requiring more than two generators.
+
+In particular, a bound for a labelled scheme must not be equated directly with a class-number count of isomorphism classes. Automorphism orbit sizes and stabilizers enter that conversion. Nor can the local Frobenius law detect the missing ideal-class multiplicity by itself: for odd $N$, the prime $2$ is inert in $K$ and the prime ideal above it is the principal ideal $(2)$, so its Artin action is trivial on the ordinary Hilbert class field.
+
+The new conclusions are therefore: an all-odd integral separation theorem; an all-modulus, maximal-order arithmetic field-generation theorem conditional on \cite{SR}; and a uniform cyclic maximal-order narrow-class injectivity theorem under the same arithmetic input. An all-odd-order completeness proof still requires exclusion of the extra factor above.
+
+\begin{thebibliography}{9}
+\bibitem{RW}
+D. Radchenko and C. Wheeler,
+\emph{Real quadratic fields and finite quantum dilogarithms I},
+arXiv:2609.21892v2, 29 September 2026.
+\url{https://arxiv.org/abs/2609.21892v2}.
+
+\bibitem{SR}
+\emph{Stark units for real quadratic fields and reciprocity laws},
+4 October 2026, uploaded manuscript \texttt{stark-reciprocity.pdf}.
+The manuscript describes LLM-generated arguments edited and checked by humans.
+Theorem 10, Proposition 3, Proposition 6, Proposition 8, and the period-power
+identity are used as explicitly stated inputs here.
+
+\bibitem{Stacks}
+The Stacks Project Authors, \emph{The Stacks Project},
+Tag 04GK (finite \'etale algebras over henselian local rings).
+\url{https://stacks.math.columbia.edu/tag/04GK}.
+
+\bibitem{Horawa}
+A. Horawa, \emph{L-functions}, lecture notes,
+Theorem 2.11 and Corollary 4.6.
+\url{https://www.math.uni-bonn.de/people/horawa/L-functions.pdf}.
+
+\bibitem{Earlier}
+\emph{Odd-order finite quantum dilogarithms: normalization, separation, and
+finite cases}, research working note, 6 October 2026,
+\texttt{pentagon\_odd\_audit/PROOF\_NOTE.md} and its accompanying earlier bundle.
+The present note extends its local separation argument; it does not replace
+its limitations by an all-order completeness claim.
+\end{thebibliography}
+\end{document}

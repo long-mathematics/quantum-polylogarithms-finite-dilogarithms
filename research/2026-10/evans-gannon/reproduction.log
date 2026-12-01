@@ -1,0 +1,70 @@
+root 0.965925826289068 + 0.258819045102521*I
+Printed second order-8 row: inconsistent, as expected.
+order8_row1 free [(6, (0, 3)), (7, (1, 3))] sec 0.1454172134399414
+GROEBNER order8_row1 len 2 sec 0.18647241592407227
+v0 + ANP([MPQ(1,1), MPQ(0,1), MPQ(1,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(-1,1)], [MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(1,1)], QQ)*v1 - ANP([MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1)], [MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(1,1)], QQ)
+v1**2 + ANP([MPQ(1,1), MPQ(-1,1), MPQ(1,1), MPQ(1,1), MPQ(-1,1), MPQ(1,1), MPQ(0,1), MPQ(0,1)], [MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(1,1)], QQ)*v1 + ANP([MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1)], [MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(1,1)], QQ)
+pentagon failures 0 sec 1.707723617553711
+order8_row2_corrected free [(6, (0, 3)), (7, (1, 3))] sec 0.09612727165222168
+GROEBNER order8_row2_corrected len 2 sec 0.1380016803741455
+v0 - ANP([MPQ(1,1), MPQ(0,1), MPQ(1,1), MPQ(0,1), MPQ(0,1)], [MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(1,1)], QQ)*v1 + ANP([MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(-1,1)], [MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(1,1)], QQ)
+v1**2 - ANP([MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(1,1), MPQ(0,1), MPQ(-1,1), MPQ(1,1), MPQ(-1,1)], [MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(1,1)], QQ)*v1 - ANP([MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1)], [MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(1,1)], QQ)
+pentagon failures 0 sec 1.6855251789093018
+order8_row3 free [(6, (0, 3)), (7, (1, 3))] sec 0.09770774841308594
+GROEBNER order8_row3 len 2 sec 0.1256403923034668
+v0 - ANP([MPQ(1,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(0,1)], [MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(1,1)], QQ)*v1 - ANP([MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(1,1)], [MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(1,1)], QQ)
+v1**2 - ANP([MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(-1,1), MPQ(1,1), MPQ(1,1)], [MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(1,1)], QQ)*v1 - ANP([MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(1,1), MPQ(0,1)], [MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(1,1)], QQ)
+pentagon failures 0 sec 1.6501872539520264
+order8_row4 free [(6, (0, 3)), (7, (1, 3))] sec 0.05540943145751953
+GROEBNER order8_row4 len 2 sec 0.08494234085083008
+v0 - ANP([MPQ(1,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(1,1)], [MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(1,1)], QQ)*v1 + ANP([MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(1,1)], [MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(1,1)], QQ)
+v1**2 + ANP([MPQ(1,1), MPQ(-1,1), MPQ(1,1), MPQ(-1,1), MPQ(-1,1), MPQ(1,1), MPQ(0,1), MPQ(0,1)], [MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(1,1)], QQ)*v1 + ANP([MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1)], [MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(1,1)], QQ)
+pentagon failures 0 sec 1.4891908168792725
+order12_row1 free [(8, (0, 4)), (9, (1, 4)), (10, (0, 5)), (11, (1, 5))] sec 0.1074681282043457
+GROEBNER order12_row1 len 4 sec 0.23614740371704102
+v0 + ANP([MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(0,1)], [MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(1,1)], QQ)*v3
+v1 - ANP([MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(0,1)], [MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(1,1)], QQ)*v2*v3 - ANP([MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-2,1), MPQ(0,1), MPQ(1,1)], [MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(1,1)], QQ)*v2
+v2**2 + ANP([MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1)], [MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(1,1)], QQ)*v2*v3 + ANP([MPQ(1,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(-1,1)], [MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(1,1)], QQ)*v2 - ANP([MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1)], [MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(1,1)], QQ)*v3
+v3**2 + ANP([MPQ(1,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(1,1)], [MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(1,1)], QQ)*v3 + ANP([MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(0,1)], [MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(1,1)], QQ)
+pentagon failures 0 sec 5.1268556118011475
+order12_row2 free [(8, (0, 4)), (9, (1, 4)), (10, (0, 5)), (11, (1, 5))] sec 0.22354459762573242
+GROEBNER order12_row2 len 4 sec 0.3467540740966797
+v0 - ANP([MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(0,1)], [MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(1,1)], QQ)*v3
+v1 + ANP([MPQ(1,1), MPQ(0,1), MPQ(0,1)], [MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(1,1)], QQ)*v2*v3 - ANP([MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-2,1), MPQ(0,1), MPQ(1,1)], [MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(1,1)], QQ)*v2
+v2**2 - ANP([MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(1,1)], [MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(1,1)], QQ)*v2*v3 + ANP([MPQ(1,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(0,1)], [MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(1,1)], QQ)*v2 + ANP([MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(0,1)], [MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(1,1)], QQ)*v3
+v3**2 + ANP([MPQ(1,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(2,1)], [MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(1,1)], QQ)*v3 - ANP([MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(1,1)], [MPQ(1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(-1,1), MPQ(0,1), MPQ(0,1), MPQ(0,1), MPQ(1,1)], QQ)
+pentagon failures 0 sec 4.90582799911499
+root 0.965925826289068 + 0.258819045102521*I
+order8_row1 : exact quotient degree 2 ; all 64 pentagon equations PASS
+order8_row2_corrected : exact quotient degree 2 ; all 64 pentagon equations PASS
+order8_row3 : exact quotient degree 2 ; all 64 pentagon equations PASS
+order8_row4 : exact quotient degree 2 ; all 64 pentagon equations PASS
+order12_row1 : exact quotient degree 4 ; all 144 pentagon equations PASS
+order12_row2 : exact quotient degree 4 ; all 144 pentagon equations PASS
+Galois comparison order8_row1 -> order8_row2_corrected k= 23 : PASS
+Galois comparison order8_row1 -> order8_row3 k= 5 : PASS
+Galois comparison order8_row1 -> order8_row4 k= 19 : PASS
+Galois comparison order12_row1 -> order12_row2: PASS
+Both arithmetic lattice markings, scalar branches, and eta multipliers: PASS
+Order-12 reconstruction denominator norm is nonzero.
+Metric relabelings give transitivity on both seed solution sets: PASS.
+Exact discriminants and the C4 x C2 automorphism identities: PASS.
+Order-12 field square class reduces to sqrt(3): PASS.
+order8_row1 points 2 phase error 8.78660697995906e-06
+['0.78539816339744831', '1.77783878660697998', '-2.49721904834402496', '1.57079632679489662', '-0.78539816339744831']
+maximum unit norm error 7.122e-66
+order8_row2_corrected points 2 phase error 6.326794896710678e-06
+['-0.78539816339744831', '0.992440623209531671', '1.42977176864321659', '-1.57079632679489662', '0.78539816339744831']
+maximum unit norm error 9.496e-66
+order8_row3 points 2 phase error 1.768643216603657e-06
+['0.78539816339744831', '1.42977176864321659', '-1.77783878660697998', '-1.57079632679489662', '-0.78539816339744831']
+maximum unit norm error 3.561e-66
+order8_row4 points 2 phase error 6.339744832170767e-08
+['-0.78539816339744831', '-2.49721904834402496', '-0.992440623209531671', '1.57079632679489662', '0.78539816339744831']
+maximum unit norm error 7.122e-66
+order12_row1 points 4 phase error 6.326794896710678e-06
+['-2.35619449019234493', '0.0611997054182310001', '2.46912953510193557', '0.898333208307038948', '-1.88433105408540569', '0.78539816339744831', '1.57079632679489662']
+maximum unit norm error 5.935e-66
+order12_row2 points 4 phase error 4.901923450292609e-07
+['2.35619449019234493', '-0.0611997054182310001', '-2.46912953510193557', '-0.898333208307038948', '1.88433105408540569', '-0.78539816339744831', '-1.57079632679489662']
+maximum unit norm error 4.748e-66

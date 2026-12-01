@@ -1,0 +1,6 @@
+{
+  "all_25_pentagon_residuals_zero": true,
+  "normalization_verified": true,
+  "arithmetic_zero_minpoly": "T^2-3*T+1",
+  "counterexample_zero_minpoly": "T^2+3*T+1"
+}

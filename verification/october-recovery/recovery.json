@@ -1,0 +1,59 @@
+{
+  "base_commit": "9f5e6d578c0dd3f649a244fcdd241cdab4176427",
+  "originals": {
+    "all_odd_pentagon_progress_bundle.zip": {
+      "sha256": "590d29448920f83b10d6391ee3e5fe9c80134cb86b937ad9f40b39244817a1e5",
+      "directory": "dyadic-envelope",
+      "zip_members": 16,
+      "verified_manifest_entries": 15,
+      "files_outside_manifest": [
+        "SHA256SUMS.json"
+      ]
+    },
+    "eg_rw_order8_order12_comparison.zip": {
+      "sha256": "b75fc996f3d6d8b4eedf640da3a2d79025825a3905ad0b3786a935b26b46dd2b",
+      "directory": "evans-gannon",
+      "zip_members": 16,
+      "verified_manifest_entries": 15,
+      "files_outside_manifest": [
+        "SHA256SUMS.txt"
+      ]
+    },
+    "odd_pentagon_component_classification_bundle.zip": {
+      "sha256": "13176c9ab490be348ad5d1152a7568d9a2ec09ac8a8fdb32f25f7a974841c14d",
+      "directory": "components",
+      "zip_members": 25,
+      "verified_manifest_entries": 24,
+      "files_outside_manifest": [
+        "SHA256SUMS.json"
+      ]
+    },
+    "odd_pentagon_proof_audit.zip": {
+      "sha256": "36d8661639fcaf2210e3b10080eb5f7c417e1250416cc2a75d1f2c7239621f29",
+      "directory": "small-orders",
+      "zip_members": 18,
+      "verified_manifest_entries": 17,
+      "files_outside_manifest": [
+        "SHA256SUMS.json"
+      ]
+    },
+    "quantum_completeness_bundle_2026_10_07.zip": {
+      "sha256": "f5a13e6ad034c9324684bc3ffaf2607de7f94a8b29c1f40df460468439cae324",
+      "directory": "october-7",
+      "zip_members": 51,
+      "verified_manifest_entries": 50,
+      "files_outside_manifest": [
+        "SHA256SUMS.json"
+      ]
+    },
+    "quantum_completeness_progress_2026_10_07.pdf": {
+      "sha256": "41e4a388e86c258e7cf6d9f99420b7926c850b4e8705baa7088669dbe9bb2b7e",
+      "bundled_pdf_sha256": "a166562351304bedc48a6b48ae79e2e8a7f8503f3377c62f8e19ed86d8ca497e",
+      "both_pdfs_pdftotext_layout_sha256": "79744197c23721bfa2d7261bbc40c542ff6d0398b1e234b756f460b13b1b0f07"
+    }
+  },
+  "reciprocity_pdfs": {
+    "october_4_original_attachment": "c5bd124157f6548befe2e5c4ddeb52ac3c82040f7641b122d9eadb7636da1a5c",
+    "hexagon_2610_00186_v1": "e31ed15bfbe9c2efd47b2f44b585c35be68ed28a15c361c6bf5f1db9f60982c9"
+  }
+}

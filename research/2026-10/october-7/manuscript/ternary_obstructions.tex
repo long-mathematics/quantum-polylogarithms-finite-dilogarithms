@@ -1,0 +1,260 @@
+\section{Uniform ternary obstructions and their limits}
+\label{sec:ternary}
+We now apply the reflection coordinates to $G=\F_3^d$.
+In this case every signed doubling orbit is $\{u,-u\}$,
+so
+\[
+ H=(\Z/5\Z)^{(3^d-1)/2},\qquad
+ V_u\in\mu_5\subset\F_{16}\quad(u\ne0).
+\]
+The results in this section are uniform algebraic identities, supplemented
+by the exact verifiers in the accompanying bundle. They exclude a specified
+family; they do not classify all solutions in higher rank.
+
+\subsection{A family that passes Fourier but fails the pentagon}
+Fix a primitive cube root $\omega$ and a primitive fifth root $z$ in
+$\F_{16}$. Put
+\[
+ e=1+z+z^{-1},\qquad \alpha=1+z,\qquad \beta=1+z^{-1}.
+\]
+Then $e^2+e=1$ and $\alpha+\beta=\alpha\beta=e^2$.
+For $a_i\in\{1,2\}$ and $s_i\in\{1,-1\}$ define
+\begin{align}
+ q(x)&=\omega^{\sum_i a_i x_i^2},&
+ C&=\prod_{i=1}^d\{0,s_i\},\nonumber\\
+ V(x)&=1+\alpha\mathbf1_C(x)+\beta\mathbf1_{-C}(x),&
+ U(x)&=q(x)V(x).\label{eq:ternary-box}
+\end{align}
+Here $U=q^{-1/2}V$ since $q^3=1$.
+
+\begin{theorem}[Uniform box exclusion]\label{thm:box}
+The functions \eqref{eq:ternary-box} satisfy the residual zero-coordinate,
+doubling, and reflection equations for every $d$. They satisfy the Fourier
+equations in some sector if and only if
+\[
+ \sum_i a_i\equiv0\pmod3.
+\]
+That sector is $\tau=1$ and $D=e$.
+For every $d\ge3$, a box satisfying Fourier fails the full pentagon.
+Specifically, choose $i\ne j$ with $a_i=a_j$, put $t=\omega^{a_i}$, and
+set $x=s_i e_i$, $y=-s_j e_j$. With the characteristic-two defect
+\[
+ P(x,y)=\chi(x,y)U(x)U(y)+D+
+ \sum_wq(w)U(x-w)U(w)U(y-w),
+\]
+one has the exact nonzero value
+\begin{equation}\label{eq:box-defect}
+ P(s_i e_i,-s_j e_j)=e^2t\ne0.
+\end{equation}
+\end{theorem}
+\begin{proof}
+The two boxes meet only at zero. Thus $V(0)=e$, and away from zero
+$V$ takes values $z,z^{-1},1$. Hence $V(-x)=V(x)^{-1}=V(x)^4$ for
+$x\ne0$, proving reflection and doubling. Also $e^4=e$.
+
+Write $Ff(x)=\sum_y\chi(-x,y)f(y)$ and $W=q^{-1}F$.
+In one coordinate of coefficient $a$, the three independent vectors
+\[
+ (1,\omega^a,\omega^a),\quad(1,\omega^a,0),\quad(1,0,\omega^a)
+\]
+are eigenvectors of $W$ with eigenvalues $1,\omega^{-a},\omega^{-a}$.
+Changing the orientation interchanges the last two vectors. Tensoring
+shows that $q,q\mathbf1_C,q\mathbf1_{-C}$ are independent eigenvectors
+with eigenvalues $1,\omega^{-\sum a_i},\omega^{-\sum a_i}$.
+Their coefficients $1,\alpha,\beta$ are nonzero. Their sum is therefore
+an eigenvector precisely under the displayed congruence, with eigenvalue
+$1$. Fourier at zero gives $\sum_xU(x)=e$, hence $D=e$.
+
+It remains to prove the cubic identity uniformly in $d$.
+Orient every axis positively, let
+\[
+ S_0=\F_3,\quad S_+=\{0,1\},\quad S_-=\{0,-1\},\qquad
+ c_0=1,\quad c_+=\alpha,\quad c_-=\beta,
+\]
+and, for $r,s,h\in\{0,+,-\}$, put
+\[
+ L_a(u,v;r,s,h)=\sum_{w\in\F_3}
+ \omega^{a(w^2-2w(u+v))}
+ \mathbf1_{S_r}(u-w)\mathbf1_{S_s}(w)\mathbf1_{S_h}(v-w).
+\]
+Expanding the three factors of $V$ gives exactly
+\begin{multline}\label{eq:box-tensor}
+ \sum_wq(w)U(x-w)U(w)U(y-w)\\
+ =q(x)q(y)\sum_{r,s,h}c_rc_sc_h
+       \prod_{k=1}^d L_{a_k}(x_k,y_k;r,s,h).
+\end{multline}
+There are $27$ terms, regardless of $d$.
+At an inactive coordinate $u=v=0$, the allowed values of $w$ always
+contain zero and may contain zero, one, or two of $1,-1$.
+The sum is $\omega^{-a}$ if exactly one of them is allowed, and $1$
+otherwise. The alternative depends only on $(r,s,h)$.
+At $x=e_i,y=-e_j$ with $a_i=a_j=a$, Fourier gives
+$\sum_{k\ne i,j}a_k=-2a=a\pmod3$. Consequently all inactive-coordinate
+factors combine into a single inactive coordinate of coefficient $a$.
+This reduces \eqref{eq:box-tensor} to the rank-three calculation with
+all coefficients equal to $a$.
+
+For $t=\omega^a$, the $27$ three-element sums collect as follows:
+\begin{center}
+\begin{tabular}{cc}\toprule
+Monomial & Coefficient in the cubic sum\\\midrule
+$1$ & $1$\\
+$\alpha,\beta$ & $1$\\
+$\alpha\beta$ & $1$\\
+$\alpha^2,\beta^2$ & $t^2$\\
+All degree-three monomials & $0$\\\bottomrule
+\end{tabular}
+\end{center}
+Thus the cubic sum is
+\[
+ 1+\alpha+\beta+\alpha\beta+t^2(\alpha^2+\beta^2)=1+et^2.
+\]
+At the selected pair, $\chi(x,y)=1$, $q(x)=q(y)=t$, and
+$V(x)V(y)=1$. Therefore
+\[
+ P(x,y)=t^2+e+1+et^2=(e+1)(t^2+1)=e^2t\ne0.
+\]
+Two of the $a_i$ are equal whenever $d\ge3$.
+\end{proof}
+
+\subsection{The first reflection obstruction already excludes the boxes}
+\begin{proposition}\label{prop:box-psi}
+For the boxes above, independently of their metric coefficients, a positive
+coordinate axis $u=s_i e_i$ has, for $d\ge2$,
+\[
+ \Psi_u=\begin{cases}e^2,&d\text{ odd},\\0,&d\text{ even}.
+ \end{cases}
+\]
+For $u=s_i e_i+s_j e_j$ with $i\ne j$ and $d\ge3$,
+\[
+ \Psi_u=\begin{cases}e,&d\text{ odd},\\1,&d\text{ even}.
+ \end{cases}
+\]
+For two axes in rank two the value is zero. Thus every box in rank at
+least three fails the first divided reflection condition, even before
+Fourier is imposed.
+\end{proposition}
+\begin{proof}
+Normalize the signs to positive. If $u$ is supported on $k=1$ or $2$
+positive axes, put $r=d-k$ and
+\[
+ B_r=2^r-1,\qquad M_r=3^r-2^{r+1}+1.
+\]
+They count nonzero tails of one fixed sign and tails containing both signs.
+Let $n_1$ count $t\notin\{0,u,-u\}$ with
+$A_{u,t}\in\{z,z^{-1}\}$ and $n_2$ count those with
+$A_{u,t}\in\{z^2,z^{-2}\}$, before pairing $t$ with $-t$.
+The active-coordinate choices give
+\begin{center}
+\begin{tabular}{ccc}\toprule
+Support of $u$ & $n_1$ & $n_2$\\\midrule
+One axis & $2B_r$ & $4B_r+3M_r$\\
+Two axes & $6B_r+6$ & $12B_r+9M_r$\\\bottomrule
+\end{tabular}
+\end{center}
+For one axis, each positive tail gives one type-$1$ and two type-$2$
+choices, and each mixed tail gives three type-$2$ choices. The negative
+tails supply the paired counts. For two axes, the respective counts for
+a positive tail are three and six, for a mixed tail zero and nine, and
+for a zero tail six and zero. This proves the table by direct enumeration
+of the three or nine active-coordinate choices.
+
+The two traces $A+A^{-1}$ equal $e^2$ and $e$, respectively.
+Also $V_u=z$ in both cases, so
+$e(V_u^2+V_u^{-2})=e^2$. Since
+$\nu=(3^d-1)/2=d\pmod2$, one obtains
+\[
+ \Psi_u=\nu+e^2+(n_1/2)e^2+(n_2/2)e.
+\]
+For $r\ge1$, $B_r$ is odd, and
+$M_r/2\equiv0$ for $r$ odd and $1$ for $r$ even.
+Substitution gives both asserted parity formulas.
+The exceptional two-axis case $d=2$ has $r=0$, $B_r=M_r=0$ and gives
+$e^2+3e^2=0$.
+\end{proof}
+
+\subsection{An affine-line formulation}
+For any exponent-three reflection point, not only a box, define
+\[
+ P_\ell=\prod_{v\in\ell}V_v,
+ \qquad S_u=\sum_{\substack{\ell\ni u\\0\notin\ell}}P_\ell,
+\]
+where $\ell$ runs over affine $\F_3$-lines. Then
+\begin{equation}\label{eq:incidence-trace}
+ \Psi_u=\nu+\Tr_{\F_{16}/\F_4}\bigl(V_u^2(e+S_u)\bigr).
+\end{equation}
+Indeed, the allowed pairs $\{t,-t\}$ index exactly the lines
+$\{u,u+t,u-t\}$ through $u$ avoiding zero, and
+$A_{u,t}=P_\ell/V_u^3=P_\ell V_u^2$.
+Inversion on $\mu_5$ is fourth powering, so $A+A^{-1}$ is the relative
+trace. The term involving $e$ is the trace of $eV_u^2$ because $e^4=e$.
+In particular $\Psi_{-u}=\Psi_u$; summing over all nonzero $u$ in
+characteristic two supplies no new condition.
+
+\begin{proposition}[Incidence alone does not force rank two]
+There are solutions to reflection, doubling, and every equation
+$\Psi_u=0$ in arbitrarily large even rank. There are also nonconstant
+such solutions in arbitrarily large even rank. These are not full
+pentagon points: the examples below fail Fourier.
+\end{proposition}
+\begin{proof}
+The simplest example is $V_0=e$ and $V_u=1$ for every $u\ne0$.
+Every $A_{u,t}=1$ and the special trace is zero, so $\Psi_u=\nu=0$
+in even rank.
+
+More generally let $\pi:G=\F_3^{h+k}\twoheadrightarrow H=\F_3^h$
+and let $V_H$ satisfy reflection. Define
+\[
+ V_G(u)=\begin{cases}
+ e,&u=0,\\
+ 1,&u\in\ker\pi\setminus\{0\},\\
+ V_H(\pi u),&\pi u\ne0.
+ \end{cases}
+\]
+An exact pairing of the $t$-fibres gives
+\begin{equation}\label{eq:incidence-inflation}
+ \Psi_G(u)=\begin{cases}
+ (h+k)\bmod2,&u\in\ker\pi\setminus\{0\},\\
+ \Psi_H(\pi u)+(k\bmod2),&\pi u\ne0.
+ \end{cases}
+\end{equation}
+For $\pi u\ne0$, fibres over $\pi t\notin\{0,\pi u,-\pi u\}$
+have odd size $3^k$ and preserve each paired trace. Extra pairs above
+$\{\pi u,-\pi u\}$ occur $3^k-1$ times and cancel. Pairs over zero
+have $A=1$. The distinguished $e$-term is unchanged, leaving only the
+parity difference in $\nu$. For nonzero $u$ in the kernel every allowed
+$A$ is $1$, proving the first case.
+Taking the rank-two split box and an even-dimensional kernel yields
+nonconstant examples in every even rank at least four.
+
+To see the Fourier failure for a nondegenerate orthogonal metric
+$q=q_H\oplus q_K$, suppose the base satisfies Fourier with eigenvalue
+$\tau_H$, put $c=e+1$ and $F_0=U_H+c\delta_0$.
+Then
+\[
+ U_G=F_0\otimes q_K+c\delta_0\otimes\delta_0.
+\]
+At $x\ne0,y=0$, the Fourier identity forces $\tau=\tau_H$.
+At $x\ne0$ and general $y$, the remaining defect is
+$c(q_K(y)^2+1)$, which is nonzero for some $y$ because $q_K$ is
+nondegenerate and the kernel has positive dimension. The constant
+punctured example also fails Fourier: away from zero it would require
+$(1+\tau)q(u)^2=e+1$ for every $u\ne0$, whereas a nondegenerate
+ternary form of rank at least two takes different values off zero.
+\end{proof}
+
+\subsection{What the rank-three computation does establish}
+The exact rank-three census includes both metric isometry classes,
+$\operatorname{diag}(1,1,1)$ and $\operatorname{diag}(1,1,2)$, all three
+$\tau\in\F_4^\times$, and both zero-coordinate roots. Its largest
+affine Fourier sector contains $2^{22}$ vectors; every vector is checked.
+Each metric has exactly eight reflection/Fourier survivors per zero root,
+or sixteen in total. For the first metric these are exactly the eight
+box orientations for each root. The second metric is isometric to
+$\operatorname{diag}(2,2,2)$ using columns
+$(1,1,0),(1,-1,0),(0,0,1)$, so the same description applies after that
+change of basis. All thirty-two candidates are excluded by
+Theorem~\ref{thm:box}.
+The field $\F_{16}$ contains every possible reduction for exponent three,
+so this is an exhaustive obstruction on $\F_3^3$, not a sampling argument.
+It does not imply exhaustion by boxes at larger rank.

@@ -1,0 +1,203 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,longtable,array}
+\usepackage[margin=0.93in]{geometry}
+\usepackage{microtype}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[colorlinks=true,linkcolor=MidnightBlue,citecolor=MidnightBlue,urlcolor=MidnightBlue]{hyperref}
+\hypersetup{pdftitle={Quantum completeness: global reduction and arithmetic separation},pdfauthor={Research working note},pdfsubject={Odd-order finite quantum dilogarithms}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Z}{\mathbb Z}\newcommand{\Q}{\mathbb Q}\newcommand{\F}{\mathbb F}
+\newcommand{\C}{\mathbb C}\newcommand{\R}{\mathbb R}\newcommand{\A}{\mathbb A}
+\newcommand{\OO}{\mathcal O}\newcommand{\Nm}{\operatorname{Nm}}\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Art}{\operatorname{Art}}\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\Spec}{\operatorname{Spec}}\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\Fr}{\operatorname{Fr}}\newcommand{\Cl}{\operatorname{Cl}}
+\newcommand{\Ann}{\operatorname{Ann}}\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\gr}{\operatorname{gr}}\newcommand{\Lie}{\operatorname{Lie}}
+\newcommand{\supp}{\operatorname{supp}}\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\im}{\operatorname{im}}\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\ff}{\mathfrak f}\newcommand{\pp}{\mathfrak p}
+\setlength{\emergencystretch}{2em}
+\title{Quantum completeness:\\global reduction and arithmetic separation}
+\author{Research working note}
+\date{7 October 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We pursue the odd-order Radchenko--Wheeler completeness problem using the
+new \texttt{openai/math} repository and the previously established dyadic
+quartic envelope. The reusable part of the Deligne--Drinfeld proof is a
+global dimension squeeze on a saturated lattice; a prounipotent action on
+the already finite \emph{\'etale} solution scheme cannot classify its
+components. We construct a smaller tame reflection envelope, derive its
+first divided reflection obstruction, and exclude an explicit family of
+ternary Fourier/reflection candidates in every rank at least three.
+Exact certificates supplement these arguments at seven cyclic prime orders and give two conditional nonmaximal completeness cases, $N=21,25$.
+On the arithmetic side, explicit local zeta factors and finite-idelic
+unfolding extend the full-coordinate field-generation and separation
+argument to all multiplier orders, conditional on the supplied 4 October
+reciprocity manuscript. The full odd-order completeness conjecture remains
+open: the missing assertion is a global upper bound on the number of
+abstract full-pentagon components.
+\end{abstract}
+
+\paragraph{Reading this note.}
+The statements labelled as new below are mathematical research arguments
+and exact computations. The arithmetic theorems explicitly assume the
+reciprocity and signed-homothety assertions in \cite{SR}; the proof of that
+manuscript is not independently certified here. The present results are
+not Lean formalizations. The repository source audit is distinguished from
+a local Lean build, which was not run.
+
+\clearpage
+\tableofcontents
+\newpage
+
+\section{Outcome, scope, and the closure criterion}
+Let $(G,q)$ be a nondegenerate finite metric group of odd order $N\ge5$.
+The weak completeness target says that every normalized finite quantum
+dilogarithm is, up to metric-group isomorphism, a Galois conjugate of a
+Radchenko--Wheeler arithmetic construction. The strong arithmetic target
+asks that positive arithmetic constructions distinguish totally positive
+homothety classes of period-stable quadratic lattices. They are different
+assertions: injectivity of the arithmetic construction gives a lower bound,
+while completeness needs a matching upper bound.
+
+\begin{center}
+\begin{tabular}{p{0.28\linewidth}p{0.62\linewidth}}
+\toprule
+Question & Status in this note\\\midrule
+Local rigidity and dyadic lifting envelope & Previously established finite
+\'etale structure is retained; it already eliminates tangent directions.\\
+Reflection coordinates and lifting & New tame normal form and explicit first
+divided obstruction, with a certified nonlifting reflection point.\\
+Ternary candidates in arbitrary rank & A specified infinite box family is
+excluded. Higher-rank exhaustion is not asserted.\\
+Separation of arithmetic lattices & Extended to all multiplier orders for
+odd $N\ge7$, conditional on \cite{SR}.\\
+All abstract pentagon components & No universal upper bound is proved;
+full odd-order completeness is not closed.\\\bottomrule
+\end{tabular}
+\end{center}
+
+The new repository was inspected for directly relevant algebraic,
+arithmetic, and tensor-category inputs. Family~008 supplies a usable
+\emph{method}: identify an integral equation lattice, bound its leading
+pieces after reduction, and compare with a constructed lower bound.
+Its free-Lie calculation is not a theorem about the finite
+Radchenko--Wheeler scheme. Family~208 assumes a finite \emph{symmetric}
+tensor category in positive characteristic; no such structure is supplied
+by the finite pentagon equations considered here. No inference from that
+classification is made. See \cite{Repository,DD,DDscope}.
+
+\subsection{Exact normalization}
+Set $s=\sqrt N>0$ and
+\[
+ \chi(x,y)=\frac{q(x+y)}{q(x)q(y)}.
+\]
+The raw equation and its normalized form are
+\begin{align}
+ \chi(x,y)E_xE_y&=C+s^{-1}\sum_t q(t)E_{x-t}E_tE_{y-t},\qquad C\ne0,\label{eq:raw}\\
+ \chi(x,y)U_xU_y&=D+\sum_tq(t)U_{x-t}U_tU_{y-t},
+ \qquad U=E/s,\quad D=C/N.\label{eq:normalized}
+\end{align}
+We impose the standard normalized identities from \cite{RW}:
+\begin{align}
+ U_0^2-U_0&=N^{-1}, & Nq(u)U_uU_{-u}&=1\quad(u\ne0),\label{eq:normal-identities}\\
+ \sum_v\chi(-u,v)U_v&=\tau q(u)U_u,&
+ \tau^3&=Ng_q,\quad g_q=\sum_vq(v)^{-1},\label{eq:fourier-identities}\\
+ D&=-N^{-1}\sum_vU_v,&
+ \tau&=N(U_0-1)\sum_vU_v.\label{eq:scalar-identities}
+\end{align}
+In particular $D=-\tau U_0/N$ is a unit at two, so eliminating $D,\tau$
+does not accidentally introduce a zero-defect component.
+Ordinary Galois conjugation applies to $(q,U,D)$. In raw coordinates it is
+\[
+ \sigma\star(q,E,C)
+ =\left(\sigma q,\ \frac{s}{\sigma(s)}\sigma E,\ \sigma C\right).
+\]
+Keeping a chosen positive $s$ fixed while conjugating $E$ without this
+factor would change the equation.
+
+\subsection{The existing finite-\'etale reduction}
+Let $R$ be a complete unramified dyadic coefficient DVR containing the
+values of $q$, and let $T$ represent the nonzero pairs $\{t,-t\}$ in $G$.
+The exact quartic consequence of \cite{RW} is
+\[
+ U_{2u}=NU_u^4+2NU_u^2\sum_{t\in T}q(t)U_{u+t}U_{u-t}\quad(u\ne0).
+\]
+Together with the zero-coordinate equation it defines an algebra $B$ of
+rank $2\cdot4^{N-1}$, finite \'etale over $R$ \cite{Previous}.
+For completeness, homogenize the equation at zero in degree two and the
+others in degree four. At infinity modulo two the equations force every
+homogeneous coordinate to vanish. Properness rules out points at infinity
+over $R$, so the affine algebra is finite. Its Jacobian modulo two has
+rows $dU_0$ and $dU_{2u}$; these form a permutation basis. Thus it is
+\'etale. A doubling orbit of length $\ell$ contributes $4^\ell$ geometric
+residual points, proving the rank formula.
+
+If $J\subset B$ imposes the full identities, the actual characteristic-zero
+solution scheme is represented integrally by
+\[
+ A=B/(J:2^\infty).
+\]
+After an unramified splitting extension, each factor of $J$ is
+$(2^{a_i})$, where $a_i=\infty$ means the zero ideal. Saturation retains
+exactly those zero factors. Hence $A$ is finite \'etale and genuine points
+have distinct reductions. This does not imply that every residual point of
+$B/J$ lifts.
+
+Let $m=\exp G$ and $r=\ord_m(2)$. The quartic uniqueness gives
+$\Fr^2U(u)=U(2u)$, with the metric simultaneously changed to $q^4$.
+All residual coordinates belong to $\F_{4^r}$. After adjoining all metrics
+and quotienting by relabelling, the coarse saturated moduli scheme is
+\[
+ \mathscr M_G\simeq\bigsqcup_{i=1}^{c_G}\Spec W(\F_4).
+\]
+The unknown integer $c_G$ is the global issue; none of these local
+identities computes it. The finite-\'etale lifting equivalence used here is
+the standard henselian equivalence \cite{Stacks}.
+
+\input{normal_forms_and_lifting}
+\input{ternary_obstructions}
+\input{arithmetic_separation}
+\input{certificates_and_target}
+
+\begin{thebibliography}{99}
+\bibitem{RW} D. Radchenko and C. Wheeler,
+\emph{Real quadratic fields and finite quantum dilogarithms I},
+arXiv:2609.21892v2, 29 September 2026.
+\url{https://arxiv.org/abs/2609.21892}.
+\bibitem{SR} \emph{Stark units for real quadratic fields and reciprocity laws},
+supplied manuscript dated 4 October 2026,
+\texttt{stark-reciprocity.pdf}; especially Theorem~2, Section~8,
+the distribution formula, and signed homothety.
+\bibitem{Previous} \emph{Odd-order pentagon components: coarse reduction and
+maximal-order arithmetic separation}, research working note,
+6 October 2026, \texttt{odd\_pentagon\_component\_classification.pdf}.
+\bibitem{Earlier} Preceding all-odd-order pentagon research note and bundle, \texttt{all\_odd\_pentagon\_progress.pdf}.
+\bibitem{Kopp} G. S. Kopp, \emph{The Shintani--Faddeev modular cocycle:
+Stark units from $q$-Pochhammer ratios}, arXiv:2411.06763v3,
+3 May 2025; Theorem~1.1 and Sections~6.2--6.3.
+\url{https://arxiv.org/abs/2411.06763}.
+\bibitem{KL} G. S. Kopp and J. C. Lagarias, \emph{Ray class groups and ray class fields for orders of number fields}, arXiv:2212.09177; published in \emph{Essential Number Theory} 4 (2025).
+\url{https://arxiv.org/abs/2212.09177}.
+\bibitem{Repository} \texttt{openai/math}, repository catalog and source,
+inspected 7 October 2026. \url{https://github.com/openai/math}.
+\bibitem{DD} \emph{The Deligne--Drinfeld conjecture}, repository manuscript,
+23 September 2026, especially Section~8. The corresponding Lean
+implementation and exact statement names are identified in Section~3.
+\href{https://github.com/openai/math/tree/main/preprints/The-Deligne-Drinfeld-conjecture-September-23-2026}{Repository manuscript and section sources}.
+\bibitem{DDscope} Repository formalization scope for family~008.
+\url{https://github.com/openai/math/blob/main/lean/docs/008.md}.
+\bibitem{Stacks} The Stacks Project, Tag 04GK,
+\emph{Finite \'etale extensions of a henselian local ring}.
+\url{https://stacks.math.columbia.edu/tag/04GK}.
+\end{thebibliography}
+\end{document}

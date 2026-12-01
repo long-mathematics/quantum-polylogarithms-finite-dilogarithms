@@ -1,0 +1,23 @@
+{
+  "matching_manifest_entries": 121,
+  "comparison_scope": "Archived JSON under october-7/exact plus component census files, compared with the corresponding files in the rerun directories. The runners recompute selected files and check others in place.",
+  "file_comparisons": {
+    "components/certificates/census_29.json": "matches after stripping elapsed seconds",
+    "components/certificates/census_31.json": "matches after stripping elapsed seconds",
+    "components/certificates/census_33.json": "matches after stripping elapsed seconds",
+    "components/certificates/census_35.json": "matches after stripping elapsed seconds",
+    "components/certificates/census_3x9.json": "matches after stripping elapsed seconds",
+    "october-7/exact/arithmetic/arithmetic_counts_21_25.json": "matches after stripping elapsed seconds",
+    "october-7/exact/arithmetic/local_extension_checks.json": "matches after stripping elapsed seconds",
+    "october-7/exact/cyclic/census_17_19_23.json": "matches after stripping elapsed seconds",
+    "october-7/exact/cyclic/census_21_25.json": "matches after stripping elapsed seconds",
+    "october-7/exact/elementary/full_census_5x5.json": "matches after stripping elapsed seconds",
+    "october-7/exact/reflection/reflection_false_lift_mod4.json": "matches after stripping elapsed seconds",
+    "october-7/exact/ternary/affine_line_incidence_report.json": "matches after stripping elapsed seconds",
+    "october-7/exact/ternary/box_exclusion_report.json": "matches after stripping elapsed seconds",
+    "october-7/exact/ternary/rank_three_box_exhaustion.json": "matches after stripping elapsed seconds",
+    "october-7/exact/ternary/reflection_111.json": "matches after stripping elapsed seconds",
+    "october-7/exact/ternary/reflection_112.json": "matches after stripping elapsed seconds",
+    "october-7/exact/torus/torus_gcd_5_7_11_13.json": "matches after stripping elapsed seconds"
+  }
+}
