@@ -4,7 +4,9 @@
 
 ## November 30 addendum
 
-The recovered October 7 note gives a draft separation argument for every multiplier order at odd group order $N\ge7$ and uses exact counts to obtain normalized weak completeness at 21 and 25. The October 10 deposit supplies the three external reciprocity, period and homothety assertions cited in that argument. The general upper bound on components and the functional specialization problem remain open. See the [dependency audit, counts and reproduced checks](audits/2026-11-30-completeness-recovery.md). The October 1 entries below describe the scope of the original manuscripts.
+The independent audit of Theorems 6.4 and 6.8 found a missing stabilizer case in the use of Kopp's limit formula. It occurs in the maximal order at 21. Positive homothety and reflection repair it at every multiplier order. At 21 and 25 the field degrees and additive groups also give a shorter separation proof. The certified orders of the residual orbit sets per zero root are 6 on $\mathbb Z/21$, 4 on $\mathbb Z/25$, and 1 on $(\mathbb Z/5)^2$. The resulting normalized weak completeness uses the October 10 deposited reciprocity results and Kopp's limit formula. The uniform upper bound on components and the functional specialization problem remain open. [Proof correction and independent checks](audits/2026-11-30-separation/README.md) · [Recovery and dependency audit](audits/2026-11-30-completeness-recovery.md)
+
+The October 1 entries below describe the original manuscripts.
 
 ## Functional manuscript
 

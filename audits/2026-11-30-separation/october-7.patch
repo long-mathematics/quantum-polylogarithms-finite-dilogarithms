@@ -1,0 +1,159 @@
+--- a/research/2026-10/october-7/manuscript/arithmetic_separation.tex
++++ b/research/2026-10/october-7/manuscript/arithmetic_separation.tex
+@@ -5,7 +5,7 @@
+ comparison, including nonmaximal multiplier orders.  It does not give an upper
+ bound for the number of abstract pentagon solutions.  We assume the
+ arbitrary-pseudolattice reciprocity, period-power, and signed-homothety
+-assertions of the supplied reciprocity preprint~\cite{SR}.  The analytic input
++assertions of the deposited reciprocity preprint~\cite{SR}.  The analytic input
+ is Kopp's limit formula for arbitrary quadratic orders and imprimitive ray
+ classes~\cite[Theorem~1.1 and Sections~6.2--6.3]{Kopp}.  The local arguments
+ below extend the maximal-order argument of~\cite{Previous}.
+@@ -26,7 +26,7 @@
+  S=\mathbb Z+c\mathcal O_K,\qquad c\mid f.
+ \]
+ A quadratic lattice is invertible as an ideal of its multiplier order;
+-this fact is also used in~\cite[Section~8]{SR}.  Consequently every
++see~\cite[Proposition~3.13]{Kopp}.  Consequently every
+ $\epsilon$-stable lattice can, up to totally positive homothety, be written
+ as $\delta\mathfrak a^{-1}S$, with $\mathfrak a$ an integral invertible
+ $S$-ideal prime to $2cN$.
+@@ -333,6 +333,9 @@
+ In Kopp's notation take $\mathfrak b=\mathfrak a^{-1}$ and the imprimitive
+ class $A_x(\mathfrak a)=[x\mathfrak a]$.  Write
+ $Z_{\mathfrak a}(s,x)$ for its differenced order ray partial zeta function.
++The second class in the difference uses the residue $-x$ with a
++second-positive lift.  This represents $rA_x(\mathfrak a)$; the ideal
++$(-x)\mathfrak a$ by itself would equal $(x)\mathfrak a$.
+ Proposition~6.5 of~\cite{Kopp} gives
+ \begin{equation}\label{ar-eq:koppcoset}
+  \Delta\xi_{\mathfrak a}(s,x)
+@@ -345,6 +348,34 @@
+ prime to $cN$.  Both the norm prefactor and the coset zeta sum acquire the
+ same factor $M^{-2s}$, which cancels, giving~\eqref{ar-eq:koppcoset}.
+
++There are two cases in applying the limit formula. In the lattice
++basis its full determinant-one stabilizer consists of the norm-one
++$S$-units fixing the marked coordinate. Indeed the eigenvalue
++$c\beta+d$ multiplies the lattice into itself, the inverse matrix
++gives the inverse inclusion, and the congruence defining
++$\Gamma_{\boldsymbol r}$ says that this multiplication fixes the mark.
++Since $N$ is odd, $-I_2$ cannot fix $x\ne0$.
++
++Suppose a totally negative unit $v$ belongs to this stabilizer. Then
++$u=-v$ is totally positive and $ux=-x$ modulo $I_{\mathfrak a}$.
++Multiplication by $u$ gives a norm-preserving bijection between the
++second-positive terms in the two cosets, commuting with $\epsilon$.
++Hence $\Delta\xi_{\mathfrak a}(s,x)$ vanishes identically. By positive
++homothety and reflection,
++\[
++ W_{\mathfrak a}(x)=W_{\mathfrak a}(ux)=W_{\mathfrak a}(-x)
++                   =W_{\mathfrak a}(x)^{-1}.
++\]
++Thus $W_{\mathfrak a}(x)=1$ and
++$\log W_{\mathfrak a}(x)=-\Delta\xi'_{\mathfrak a}(0,x)$ directly.
++This case occurs for $N=21$, $S=\mathcal O_{\mathbb Q(\sqrt{21})}$,
++$\eta=(5+\sqrt{21})/2$, and $x=\eta-1$. The annihilator of $x$ is
++$(\eta+1)S$ of norm seven, $(\eta+1)x=\delta$, and the full stabilizer
++is $\langle-\eta\rangle$, with positive subgroup $\langle\eta^2\rangle$.
++
++In the other case every determinant-one stabilizing unit is totally
++positive, so $\eta_x>1$ generates the full stabilizer as required
++in~\cite[Theorem~1.1]{Kopp}.
+ The first-real-sign fiber in Kopp's Theorem~1.1 has size $2/w_x$; a
+ mixed-sign stabilizing unit makes that fiber have size one.  Thus that
+ theorem, followed by the period-power identity of~\cite{SR}, gives
+@@ -370,9 +401,10 @@
+ therefore precisely $|E_{I_{\mathfrak a},\eta_x}(x)|^{-1}$, proving the
+ convention in~\eqref{ar-eq:koppvalue}.
+
+-Equations~\eqref{ar-eq:zero}--\eqref{ar-eq:koppvalue} imply
++On this second branch, equations~\eqref{ar-eq:zero}--\eqref{ar-eq:koppvalue} imply
+ $\log W_{\mathfrak a}(x)=-\Delta\xi_{\mathfrak a}'(0,x)$; the derivative
+-of the norm prefactor contributes nothing.  Differentiating
++of the norm prefactor contributes nothing.  We have now proved the same
++identity on both branches. Differentiating
+ \eqref{ar-eq:oddunfold} now gives the exact identity
+ \begin{equation}\label{ar-eq:logfourier}
+  \sum_{\mathfrak a\in\Gamma_S}\chi(\mathfrak a)
+--- a/research/2026-10/october-7/manuscript/certificates_and_target.tex
++++ b/research/2026-10/october-7/manuscript/certificates_and_target.tex
+@@ -137,8 +137,25 @@
+ quartic envelope is finite \'etale at two.
+ \end{theorem}
+ \begin{proof}
+-All-order arithmetic separation gives six distinct positive arithmetic
+-classes on $\Z/21$. A Galois automorphism exchanging the roots of the
++For these orders there is also a short proof of arithmetic separation.
++For $G_S=S/\delta S$ the ray exact sequence and the ray-unit lemma give
++\[
++ [H_S:K]=2h(S)\,|G_S^\times|/[S^\times:\langle\epsilon\rangle].
++\]
++The four rows of the arithmetic table above have unit indices $4,2,4,2$.
++Their quotient rings have $12,12,16,20$ units, respectively: a cyclic
++additive quotient of order $N$ is the unital ring $\Z/N$, and the
++elementary quotient at $25$ is $\F_5\times\F_5$ since $5$ splits and
++$\delta=5\eta_0$.  The field degrees are consequently $6,24,8,40$.
++By Theorem~\ref{ar-thm:field}, at $21$ the two orders give different
++generated fields, and at $25$ their additive groups already differ.
++On each cyclic quotient every additive relabelling is scalar. Thus
++principal reciprocity and the ordinary-to-narrow argument at the end
++of Theorem~\ref{ar-thm:separation} distinguish all its narrow classes
++without needing the general normalizer or order-reconstruction lemmas.
++The elementary quotient has just one narrow lattice class.
++
++We obtain six distinct positive arithmetic classes on $\Z/21$. A Galois automorphism exchanging the roots of the
+ zero-coordinate equation gives six distinct classes on the other root.
+ The residual census has exactly these twelve possible coarse classes.
+ Reduction on genuine classes is injective, so all inequalities are
+--- a/research/2026-10/october-7/manuscript/quantum_completeness_progress.tex
++++ b/research/2026-10/october-7/manuscript/quantum_completeness_progress.tex
+@@ -26,7 +26,7 @@
+ \setlength{\emergencystretch}{2em}
+ \title{Quantum completeness:\\global reduction and arithmetic separation}
+ \author{Research working note}
+-\date{7 October 2026}
++\date{7 October 2026\\{\small Proof correction, 30 November 2026}}
+ \begin{document}
+ \maketitle
+ \begin{abstract}
+@@ -38,11 +38,11 @@
+ components. We construct a smaller tame reflection envelope, derive its
+ first divided reflection obstruction, and exclude an explicit family of
+ ternary Fourier/reflection candidates in every rank at least three.
+-Exact certificates supplement these arguments at seven cyclic prime orders and give two conditional nonmaximal completeness cases, $N=21,25$.
++Exact certificates supplement these arguments at seven cyclic prime orders and give two completeness cases involving nonmaximal orders, $N=21,25$.
+ On the arithmetic side, explicit local zeta factors and finite-idelic
+ unfolding extend the full-coordinate field-generation and separation
+-argument to all multiplier orders, conditional on the supplied 4 October
+-reciprocity manuscript. The full odd-order completeness conjecture remains
++argument to all multiplier orders using the deposited reciprocity
++preprint~\cite{SR}. The full odd-order completeness conjecture remains
+ open: the missing assertion is a global upper bound on the number of
+ abstract full-pentagon components.
+ \end{abstract}
+@@ -80,7 +80,7 @@
+ Ternary candidates in arbitrary rank & A specified infinite box family is
+ excluded. Higher-rank exhaustion is not asserted.\\
+ Separation of arithmetic lattices & Extended to all multiplier orders for
+-odd $N\ge7$, conditional on \cite{SR}.\\
++odd $N\ge7$, using \cite{SR}.\\
+ All abstract pentagon components & No universal upper bound is proved;
+ full odd-order completeness is not closed.\\\bottomrule
+ \end{tabular}
+@@ -174,10 +174,11 @@
+ \emph{Real quadratic fields and finite quantum dilogarithms I},
+ arXiv:2609.21892v2, 29 September 2026.
+ \url{https://arxiv.org/abs/2609.21892}.
+-\bibitem{SR} \emph{Stark units for real quadratic fields and reciprocity laws},
+-supplied manuscript dated 4 October 2026,
+-\texttt{stark-reciprocity.pdf}; especially Theorem~2, Section~8,
+-the distribution formula, and signed homothety.
++\bibitem{SR} D. Radchenko and C. Wheeler,
++\emph{Stark units for real quadratic fields and reciprocity laws},
++Hexagon 2610.00186v1, 10 October 2026. See Theorems~2 and~9,
++Corollary~1 and Propositions~1, 2, 3 and~8.
++\url{https://hexagonmath.org/2610.00186v1}.
+ \bibitem{Previous} \emph{Odd-order pentagon components: coarse reduction and
+ maximal-order arithmetic separation}, research working note,
+ 6 October 2026, \texttt{odd\_pentagon\_component\_classification.pdf}.
