@@ -1,0 +1,63 @@
+{
+  "status": "passed",
+  "scope": "Supplementary exact regressions, not a formal verification of the general categorical theorem.",
+  "environment": {
+    "python": "3.13.5",
+    "sympy": "1.14.0"
+  },
+  "scalar_checks": {
+    "corrected_completeness": "N*(1+d)/d^2 = 1 modulo d^2-N*(d+1)",
+    "printed_coefficient_regression": "The printed coefficient minus 1 has numerator N*(N-1) modulo the sector relation.",
+    "fixed_parameter_derivative": "passed",
+    "dimension_sector": "passed",
+    "correlation_collapse": "passed"
+  },
+  "gauge_checks": {
+    "independent_rescaling_factor": "u_g/u_0",
+    "common_unit_factor": "1",
+    "dual_number_factor": "1+epsilon*(b_g-b_0)",
+    "normalized_U_choice_independence": "passed"
+  },
+  "exact_character_projector_orders": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "formal_leavitt_reconstruction": [
+    {
+      "order": 3,
+      "formal_summands": 81,
+      "surviving_summands": 3
+    },
+    {
+      "order": 4,
+      "formal_summands": 192,
+      "surviving_summands": 4
+    },
+    {
+      "order": 5,
+      "formal_summands": 375,
+      "surviving_summands": 5
+    },
+    {
+      "order": 6,
+      "formal_summands": 648,
+      "surviving_summands": 6
+    },
+    {
+      "order": 7,
+      "formal_summands": 1029,
+      "surviving_summands": 7
+    }
+  ],
+  "formal_summand_count": 2325,
+  "not_checked_by_this_script": [
+    "Universal fusion identity for arbitrary finite metric groups",
+    "Monoidal coherence and Hom-space flatness proofs",
+    "ENO first-order rigidity theorem",
+    "Arithmetic specialization or Stark reciprocity"
+  ]
+}
