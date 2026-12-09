@@ -8,3 +8,4 @@ Recovered research sources and associated verification programs. Each entry link
 - [October infinitesimal-rigidity revision](infinitesimal-rigidity/) — replayed `scripts/verify_rigidity_audit.py`.
 - [october 7](october-7/).
 - [Exact odd-order pentagon proof audit](small-orders/).
+- [Fixed-field trace towers](trace-orders/) gives the three overorder class-number sums, an exact checker and the analytic hypothesis for an effective growth bound.
