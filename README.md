@@ -73,3 +73,5 @@ python scripts/checks_v1.py --output verification/quantum_contours.json
 ## License
 
 [MIT](LICENSE), as selected when the repository was created. Third-party papers are cited, not redistributed in this repository.
+
+[October 2026 research sources and verification code](research/2026-10/README.md).

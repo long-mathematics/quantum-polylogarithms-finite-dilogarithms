@@ -1,0 +1,51 @@
+{
+  "date": "2026-10-01",
+  "revision": "unreleased infinitesimal-rigidity revision",
+  "base_repository_commit": "9dd89632ae0ca50b65fd84c93cffb8d1be34e1eb",
+  "environment": {
+    "python": "3.13.5",
+    "sympy": "1.14.0",
+    "numpy": "2.3.5",
+    "mpmath": "1.3.0",
+    "latexmk": []
+  },
+  "commands": {
+    "make verify": {
+      "exit_code": 0
+    },
+    "make papers": {
+      "exit_code": 0
+    },
+    "git diff --check": {
+      "exit_code": 0
+    }
+  },
+  "papers": {
+    "finite_quantum_dilogarithms": {
+      "pages": 15,
+      "pdf_sha256": "70b21b4b8960592097798ac50af6eae0220523fbb9c726be276bef889e8f5d8b",
+      "latex_sha256": "f0d8639d384ae9d0af7f5cfd69af771c9469c9e03d5235abe5d820547948d157",
+      "latex_build": "passed; no warnings, underfull or overfull boxes",
+      "render_review": "All pages reviewed in contact sheets; revised formula and final pages inspected separately."
+    },
+    "quantum_polylogarithms": {
+      "pages": 27,
+      "pdf_sha256": "6eb737be018cb961f6aabc359869f7e724ae5421bd19d9994491008977287528",
+      "latex_sha256": "a4ac8a8207cca8046555b3fb7fcd5b7056b683e681f59661ca345929d2313145",
+      "latex_build": "passed; no warnings, underfull or overfull boxes",
+      "render_review": "All pages reviewed in contact sheets; revised formula and final pages inspected separately."
+    }
+  },
+  "supplementary_rigidity_checks": {
+    "report": "rigidity_audit.json",
+    "formal_summands": 2325,
+    "status": "passed"
+  },
+  "scope": "Local exact certificates, supplementary regressions, numerical sanity checks and PDF builds; not formal verification or independent refereeing.",
+  "pdf_hash_scope": "Hashes identify the supplied preparation PDFs; another TeX installation or rebuild may change their bytes.",
+  "remote_workflow_at_preparation": {
+    "pull_request_created": false,
+    "merged": false,
+    "github_ci_for_revision": "not run; no remote write action available in preparation session"
+  }
+}
