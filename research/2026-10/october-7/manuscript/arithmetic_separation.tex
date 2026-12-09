@@ -1,0 +1,629 @@
+\section{Arithmetic separation for every multiplier order}
+\label{ar-sec:separation}
+
+This section proves the arithmetic injectivity needed for a class-number
+comparison, including nonmaximal multiplier orders.  It does not give an upper
+bound for the number of abstract pentagon solutions.  We assume the
+arbitrary-pseudolattice reciprocity, period-power, and signed-homothety
+assertions of the supplied reciprocity preprint~\cite{SR}.  The analytic input
+is Kopp's limit formula for arbitrary quadratic orders and imprimitive ray
+classes~\cite[Theorem~1.1 and Sections~6.2--6.3]{Kopp}.  The local arguments
+below extend the maximal-order argument of~\cite{Previous}.
+
+Fix an odd integer $N\ge7$ and write
+\begin{equation}\label{ar-eq:data}
+ N(N+4)=f^2D_K,\qquad K=\mathbb Q(\sqrt{D_K}),\qquad
+ \epsilon=\frac{N+2+f\sqrt{D_K}}2,\qquad \delta=\epsilon-1,
+\end{equation}
+where $D_K$ is the fundamental discriminant.  Thus $f$ is the conductor of
+$\mathbb Z[\epsilon]$ in $\mathcal O_K$, and
+\begin{equation}\label{ar-eq:delta}
+ \operatorname{Nm}(\delta)=-N,\qquad \delta^2=N\epsilon.
+\end{equation}
+Both $f$ and $D_K$ are odd, and $D_K\equiv5\pmod8$.
+Every multiplier order under consideration is
+\[
+ S=\mathbb Z+c\mathcal O_K,\qquad c\mid f.
+\]
+A quadratic lattice is invertible as an ideal of its multiplier order;
+this fact is also used in~\cite[Section~8]{SR}.  Consequently every
+$\epsilon$-stable lattice can, up to totally positive homothety, be written
+as $\delta\mathfrak a^{-1}S$, with $\mathfrak a$ an integral invertible
+$S$-ideal prime to $2cN$.
+
+\subsection{The order ray field and its ray units}
+
+Put $K_p=K\otimes_{\mathbb Q}\mathbb Q_p$,
+$S_p=S\otimes_{\mathbb Z}\mathbb Z_p$, and
+$\mathcal O_p=\mathcal O_K\otimes_{\mathbb Z}\mathbb Z_p$.
+Let $H_S$ be the ray class field of the order $S$ with modulus
+$\delta S$ and the second real place.  Its finite idelic subgroup is
+\begin{equation}\label{ar-eq:U}
+ U=\prod_p U_p,\qquad
+ U_p=\begin{cases}1+\delta S_p,&p\mid N,\\ S_p^\times,&p\nmid N.
+ \end{cases}
+\end{equation}
+The first real place is unrestricted and the second is positive.  In
+particular, writing $K_{2,+}^\times=\{\alpha\in K^\times:\alpha'>0\}$,
+\begin{equation}\label{ar-eq:Gamma}
+ \Gamma_S=\operatorname{Gal}(H_S/K)
+ =\mathbb A_{K,f}^\times/(K_{2,+}^\times U).
+\end{equation}
+This is the order ray class field of~\cite[Section~3.1]{Kopp}; it is the
+ideal-modulus counterpart of the integer-modulus fields in
+\cite[Section~8]{SR}.  Write $r\in\Gamma_S$ for the second-real sign
+class, equivalently the class of the finite idele $-1$.
+
+For $I=\delta S$, identify $G_{I,\epsilon}=\delta^{-1}I/I$ with
+$G_S=S/\delta S$, and set
+\begin{equation}\label{ar-eq:W}
+ W(x)=|E_{\delta S,\epsilon}(x)|^2\quad(x\ne0),\qquad
+ L_S=K(W(x):x\in G_S\setminus\{0\}).
+\end{equation}
+
+\begin{lemma}[Ray units]\label{ar-lem:rayunits}
+The units of $\mathcal O_K$ that are positive at the second embedding and
+congruent to one modulo $\delta\mathcal O_K$ form $\langle\epsilon\rangle$.
+The same assertion holds with $S$ and $\delta S$.  If
+$S^{\times,+}=\langle\eta\rangle$ with $\eta>1$ and
+$\epsilon=\eta^t$, the reduction of $S^{\times,+}$ in
+$(S/\delta S)^\times$ has order $t$, and $3\nmid t$.  Finally $r\ne1$.
+\end{lemma}
+\begin{proof}
+If a totally positive ray unit satisfies $1<\xi<\epsilon$, then
+\[
+ 0<|\operatorname{Nm}(\xi-1)|=\xi+\xi^{-1}-2<N,
+\]
+whereas $\delta\mathcal O_K\mid(\xi-1)$ makes $N$ divide this positive
+integer.  Thus $\epsilon$ is the positive generator of the totally positive
+ray units.
+
+Suppose $u'>0$ but $u<0$ for a ray unit $u$.  Multiplication by a power of
+$\epsilon$ arranges $1\le|u|<\epsilon$.  Equality $|u|=1$ would give
+$u=-1$, contradicting $u'>0$.  The square $u^2$ is a totally positive ray
+unit, hence $\epsilon^j$ for an integer $j$.  Since $1<u^2<\epsilon^2$,
+we have $j=1$.  But then
+$|\operatorname{Nm}(u-1)|=\sqrt N<N$, again impossible.  This proves the
+first assertion and its version for $S$.  The assertion about the reduction
+kernel follows.  Moreover $S/2S=\mathbb F_4$, and $\epsilon$ reduces to a
+root of $X^2+X+1$.  From $\epsilon=\eta^t$ in $\mathbb F_4^\times$ we
+obtain $3\nmid t$.
+
+If $r=1$, a unit $\nu\in S^\times$ is congruent to one modulo $\delta S$
+and has $\nu'<0$.  Reduce $|\nu|$ into $[1,\epsilon)$.
+The possibility $\nu=1$ contradicts $\nu'<0$, whereas $\nu=-1$ would
+give $\delta S\mid(2)$ and hence $N\mid4$.
+As above, $\nu^2=\epsilon$.  If $\nu>0$, its norm is $-1$ and
+$|\operatorname{Nm}(\nu-1)|=\sqrt N$.  If $\nu<0$, both embeddings are
+negative and
+$\operatorname{Nm}(\nu-1)=2+\sqrt{N+4}$.  Each positive number is less
+than $N$ for $N\ge7$, contradicting divisibility by $N$.
+\end{proof}
+
+For a class $\mathfrak a\in\Gamma_S$, choose an integral invertible
+representative prime to $2cN$ and put
+\[
+ I_{\mathfrak a}=\delta\mathfrak a^{-1}S,\qquad
+ W_{\mathfrak a}(x)=|E_{I_{\mathfrak a},\epsilon}(x)|^2.
+\]
+The natural inclusion identifies the finite groups, since its index is
+prime to $N$.  The reciprocity and signed-homothety assertions of~\cite{SR}
+give
+\begin{equation}\label{ar-eq:reciprocity}
+ L_S\subseteq H_S,\qquad
+ \operatorname{Art}(\mathfrak a)W(x)=W_{\mathfrak a}(x).
+\end{equation}
+Here is the descent to the displayed ideal modulus.  The integer-modulus
+reciprocity law first places the squared values in an abelian extension of
+$K$.  A principal generator congruent to one modulo $\delta S$ fixes every
+argument.  If it is positive at the second embedding but negative at the
+first, signed homothety replaces $E(x)$ by $E(-x)^{-1}$; its squared
+absolute value is still $W(x)$, by reflection.  Thus the translated tuple
+depends only on the class in~\eqref{ar-eq:Gamma}.  Chebotarev descent, as in
+\cite[Lemma~9]{SR}, gives~\eqref{ar-eq:reciprocity}.  In particular all its
+Artin conjugates are positive at the selected embedding.
+
+For $\beta\in(S/\delta S)^\times$, take a totally positive lift prime to
+$2cN$ and denote its principal-ideal Artin symbol by $\pi(\beta)$.  Then
+\begin{equation}\label{ar-eq:principal}
+ W(\beta x)=\pi(\beta)W(x),\qquad \pi(-1)=r.
+\end{equation}
+The kernel of $\pi$ consists of the reductions of $S$-units positive at the
+second embedding.  If such a residue has local norm one, the unit has global
+norm $+1$: norm $-1$ is excluded modulo any odd prime dividing $N$.  Such a
+unit is therefore totally positive.
+
+\subsection{Local Mellin factors}
+
+Let $\chi$ be a finite-order Hecke character corresponding to a character
+of $\Gamma_S$.  Normalize multiplicative Haar measure on $K_p^\times$ so
+that $\mathcal O_p^\times$ has volume one, using product measure in the
+split case.  For a compactly supported locally constant function $\varphi$,
+write
+\begin{equation}\label{ar-eq:localZ}
+ Z_p(\varphi,\chi,s)=\int_{K_p^\times}
+ \varphi(y)\chi_p(y)|\operatorname{Nm}(y)|_p^s\,d^\times y,
+ \qquad R_p=\frac{Z_p}{L_p(s,\chi)}.
+\end{equation}
+Here $L_p$ is the product of the primitive Hecke Euler factors above $p$.
+The quotient $R_p$ is regular at zero.  Indeed, for a local field, decompose
+$\varphi$ into finitely many nonzero residue balls and one sufficiently small
+ball at zero.  The latter contributes either zero for a ramified character,
+or a geometric series with denominator $L_p^{-1}$.  For a split algebra use
+a finite sum of products of such functions.
+
+\begin{lemma}[Order factors away from the level]\label{ar-lem:orderfactor}
+Let $p$ be odd, $S_e=\mathbb Z_p+p^e\mathcal O_p$, and suppose
+$\chi_p|_{S_e^\times}=1$.  Then
+\[
+ R_p(1_{S_e},\chi,0)\ne0.
+\]
+\end{lemma}
+\begin{proof}
+The case $e=0$ gives $R_p=1$.  For $e\ge1$ use the disjoint decomposition
+\begin{equation}\label{ar-eq:strata}
+ S_e\setminus\{0\}
+ =\coprod_{j=0}^{e-1}p^jS_{e-j}^\times
+ \ \coprod\ p^e(\mathcal O_p\setminus\{0\}).
+\end{equation}
+The indices $[\mathcal O_p^\times:S_e^\times]$ are
+$(p+1)p^{e-1}$, $(p-1)p^{e-1}$, and $p^e$ in the inert, split, and
+ramified cases, respectively.
+
+If $\chi_p$ is nontrivial on $\mathcal O_p^\times$, let $e_\chi\ge1$ be
+the least integer for which it is trivial on $S_{e_\chi}^\times$.
+The nonzero strata in~\eqref{ar-eq:strata} give a nonzero constant times
+\[
+ \sum_{j=0}^{e-e_\chi}(pz)^j,
+ \qquad z=\chi_p(p)p^{-2s}.
+\]
+At $s=0$ this cannot vanish, since $|pz|=p>1$.  In the split case both
+component characters are ramified: triviality on diagonal
+$\mathbb Z_p^\times$ excludes exactly one being ramified.  Thus $L_p=1$
+in all the cases just considered.
+
+It remains to treat characters trivial on $\mathcal O_p^\times$.
+Multiplying $R_p$ by the positive index displayed above gives the following
+polynomials at $s=0$; all variables appearing here have absolute value one.
+In the inert case the polynomial is
+\[
+ P_e(z)=1+(p-1)\sum_{j=1}^{e-1}p^{j-1}z^j+p^ez^e.
+\]
+Its leading coefficient exceeds the sum $p^{e-1}$ of the other coefficients.
+In the split case, with $z=\alpha\beta$, it is
+\[
+ P_e=(1-\alpha)(1-\beta)\sum_{j=0}^{e-1}(pz)^j
+       +(p-1)p^{e-1}z^e.
+\]
+Multiplication by $1-pz$ gives
+\[
+ (1-\alpha)(1-\beta)
+  -(pz)^e\frac{(p\alpha-1)(p\beta-1)}p.
+\]
+The second term strictly dominates, because
+$|p\alpha-1|^2=p|1-\alpha|^2+(p-1)^2$, and similarly for $\beta$.
+Finally, in the ramified case, with $\alpha=\chi_p(\varpi)$ for a
+uniformizer $\varpi$, the polynomial is
+\[
+ P_e=(1-\alpha)\sum_{j=0}^{e-1}(p\alpha^2)^j+p^e\alpha^{2e}.
+\]
+The leading coefficient $p^e$ exceeds
+$2(p^e-1)/(p-1)\le p^e-1$, the sum of the absolute values of all preceding
+coefficients.  These polynomials follow directly from
+\eqref{ar-eq:strata}, and establish the assertion.
+\end{proof}
+
+\begin{lemma}[Choosing a level coset]\label{ar-lem:levelcoset}
+For $p\mid N$ and $\chi_p|_{1+\delta S_p}=1$, there is
+$x_p\in S_p/\delta S_p$ such that
+\[
+ R_p(1_{x_p+\delta S_p},\chi,0)\ne0.
+\]
+The choice is nonzero whenever $\chi_p$ is nontrivial on $S_p^\times$.
+\end{lemma}
+\begin{proof}
+If $K_p$ is a field and $\chi_p$ is nontrivial, take $x_p=1$.  Its coset
+is a subgroup of units on which $\chi_p=1$, so $Z_p$ is a nonzero constant;
+also $L_p(0)$ is finite and nonzero.  If $\chi_p$ is trivial, take $x_p=0$.
+The full ball sufficiently near zero gives a simple pole with nonzero
+residue, canceling the simple pole of $L_p$.
+
+In the split case write
+$S_p=\{(a,b)\in\mathbb Z_p^2:a\equiv b\pmod{p^e}\}$.
+The two components $\delta_1,\delta_2$ of $\delta$ have equal valuation
+$k\ge e$.  If neither component character is trivial, $x_p=1$ works.
+If both are trivial, $x_p=0$ gives a nonzero double-pole coefficient from a
+full product of sufficiently small balls.
+
+Suppose $\chi_2=1$ and $\chi_1\ne1$, and take $x_p=(p^e,0)$.
+Triviality on $1+\delta S_p$ forces the conductor of $\chi_1$ to be at
+most $p^k$, by projection onto $1+p^k\mathbb Z_p$.
+The region bearing the $\chi_2$-pole is exactly
+\[
+ (p^e+p^{k+e}\mathbb Z_p)\times p^{k+e}\mathbb Z_p.
+\]
+Its first-coordinate Mellin integral at zero is
+$\chi_1(p)^e\operatorname{vol}(1+p^k\mathbb Z_p)\ne0$.
+The complementary second-coordinate valuation shells are finite in number;
+their first-coordinate integrals are holomorphic at zero since
+$\chi_1\ne1$.  Therefore
+\[
+ R_p(0)=\frac{\chi_1(p)^e\operatorname{vol}(1+p^k\mathbb Z_p)}{L_1(0)}
+ \ne0.
+\]
+The case with the two factors reversed is identical.  The chosen axis
+coset is nonzero, since its nonzero coordinate has valuation $e<k+e$.
+\end{proof}
+
+\subsection{Full-coordinate field generation}
+
+\begin{theorem}[All multiplier orders]\label{ar-thm:field}
+Under the stated reciprocity and homothety input,
+\begin{equation}\label{ar-eq:field}
+ K\bigl(|E_{\delta S,\epsilon}(x)|^2:x\ne0\bigr)=H_S
+\end{equation}
+for every $S=\mathbb Z+c\mathcal O_K$ with $c\mid f$.
+The same field is generated by every ideal-translated tuple.
+\end{theorem}
+\begin{proof}
+Let $\chi\in\widehat\Gamma_S$ be odd on $r$.  It is a finite-order
+Hecke character of parity $(0,1)$.  We give the unfolding and its constants
+explicitly.  Set $v=\operatorname{vol}(U)>0$.  For each class
+$\mathfrak a\in\Gamma_S$ choose its representative prime to $2cN$ and
+a finite idele $a_f$ representing that ideal, with component one at every
+prime above $cN$.  Define
+\[
+ \xi_{\mathfrak a}(s,x)=
+ \sum_{\alpha\in((x+I_{\mathfrak a})\cap K_{2,+}^{\times})/
+                   \langle\epsilon\rangle}
+       |\operatorname{Nm}(\alpha)|^{-s}.
+\]
+The notation means one representative of each multiplicative
+$\epsilon$-orbit.  For $x\ne0$ no zero summand occurs.
+Put $\varphi_x=1_{x+\delta\widehat S}$; this is multiplicatively
+$U$-invariant.  Its local factors are $1_{x+\delta S_p}$ at $p\mid N$
+and $1_{S_p}$ elsewhere.
+
+For $\Re(s)>1$, integration over the discrete cosets of $U$ gives
+\begin{equation}\label{ar-eq:unfold}
+ L(s,\chi)\prod_{p\mid cN}R_p(\varphi_x,\chi,s)
+ =v\sum_{\mathfrak a\in\Gamma_S}
+   \chi(\mathfrak a)\operatorname{Nm}(\mathfrak a)^{-s}
+   \xi_{\mathfrak a}(s,x).
+\end{equation}
+Indeed, each coset is uniquely $a_f\alpha U$ with $\alpha'>0$ modulo
+$K_{2,+}^\times\cap U=\langle\epsilon\rangle$.
+The support condition is exactly $\alpha\in x+\delta\mathfrak a^{-1}S$:
+at the bad primes $a_f=1$, while at every other prime $\delta$ is a unit
+and $x$ is integral.  Furthermore
+$|a_f|_f=\operatorname{Nm}(\mathfrak a)^{-1}$,
+$|\alpha|_f=|\operatorname{Nm}(\alpha)|^{-1}$, and
+$\chi_f(\alpha)=1$ since $\alpha'>0$.  Each coset has volume $v$.
+This proves~\eqref{ar-eq:unfold} using finite ideles alone.
+
+Write $\Delta\xi_{\mathfrak a}(s,x)=
+\xi_{\mathfrak a}(s,x)-\xi_{\mathfrak a}(s,-x)$.
+Changing variables by $-1$, whose finite character value is $-1$, gives
+\begin{equation}\label{ar-eq:oddunfold}
+ \sum_{\mathfrak a}\chi(\mathfrak a)
+ \operatorname{Nm}(\mathfrak a)^{-s}\Delta\xi_{\mathfrak a}(s,x)
+ =\frac2v L(s,\chi)\prod_{p\mid cN}R_p(\varphi_x,\chi,s).
+\end{equation}
+For characters even on $r$ the left side is identically zero.  For odd
+characters the primitive $L$-function has exactly a simple zero at zero:
+its completed functional equation relates its leading term to the nonzero
+$L(1,\chi^{-1})$, and exactly one of the two real gamma factors has a
+simple pole at zero.  Since the local ratios are regular, Fourier inversion
+on $\Gamma_S$ proves
+\begin{equation}\label{ar-eq:zero}
+ \Delta\xi_{\mathfrak a}(0,x)=0\quad\hbox{for every }\mathfrak a.
+\end{equation}
+
+We now identify the derivative with the arithmetic value, keeping track of
+imprimitive stabilizers.  Choose a representative $x$ positive at the second
+embedding; adding a sufficiently large multiple of $N\in\delta S$ permits
+this.  Let $\eta_x>1$ generate the totally positive $S$-units fixing $x$
+modulo $\delta S$, and write $\epsilon=\eta_x^{r_x}$.  Let $w_x\in\{1,2\}$
+be the index of these positive units in the stabilizing units positive only
+at the second embedding.  The unit-stabilizer index is
+\[
+ d_x=w_xr_x.
+\]
+It is unchanged by the ideal translations under consideration.
+In Kopp's notation take $\mathfrak b=\mathfrak a^{-1}$ and the imprimitive
+class $A_x(\mathfrak a)=[x\mathfrak a]$.  Write
+$Z_{\mathfrak a}(s,x)$ for its differenced order ray partial zeta function.
+Proposition~6.5 of~\cite{Kopp} gives
+\begin{equation}\label{ar-eq:koppcoset}
+ \Delta\xi_{\mathfrak a}(s,x)
+ =d_x\operatorname{Nm}(\mathfrak a)^s Z_{\mathfrak a}(s,x).
+\end{equation}
+To respect the proposition's integral-ideal hypothesis, choose a positive
+integer $M$ clearing the denominators of $\mathfrak a^{-1}$ and satisfying
+$M\equiv1\pmod{cN}$, and apply it to
+$M\mathfrak a^{-1}$ and $Mx$.  Such $M$ exists because $\mathfrak a$ is
+prime to $cN$.  Both the norm prefactor and the coset zeta sum acquire the
+same factor $M^{-2s}$, which cancels, giving~\eqref{ar-eq:koppcoset}.
+
+The first-real-sign fiber in Kopp's Theorem~1.1 has size $2/w_x$; a
+mixed-sign stabilizing unit makes that fiber have size one.  Thus that
+theorem, followed by the period-power identity of~\cite{SR}, gives
+\begin{equation}\label{ar-eq:koppvalue}
+ \log W_{\mathfrak a}(x)=-r_xw_x Z_{\mathfrak a}'(0,x).
+\end{equation}
+For clarity, the sign and absolute-value convention can be checked directly.
+Write $I_{\mathfrak a}=\alpha(\mathbb Z\beta+\mathbb Z)$ with
+$\alpha$ totally positive, $x/\alpha=t\beta+s$, and let
+$\gamma=\left(\begin{smallmatrix}a&b\\c&d\end{smallmatrix}\right)$ represent
+$\eta_x$.  If $(\eta_x^{-1}-1)(x/\alpha)=u\beta+v_0$, then
+$u=(d-1)t-cs$ and $v_0=(a-1)s-bt$ are integers.  For $z(\tau)=t\tau+s$,
+\[
+ t(\gamma\tau)+s=\frac{z(\tau)}{c\tau+d}-u(\gamma\tau)-v_0.
+\]
+Consequently the inverse of Kopp's defining Pochhammer ratio is
+$\Phi_{\gamma,0,-u}(z(\tau);\tau)$.  At $\tau=\beta$, finite
+Pochhammer shifts identify this with
+$\Phi_{\gamma,u,0}(x/\alpha;\beta)$ because
+$(x/\alpha)/\eta_x-u\beta=x/\alpha+v_0$.
+No canceled factor vanishes, as that would make $x\in I_{\mathfrak a}$.
+The RW eta multiplier has absolute value one.  Kopp's absolute value is
+therefore precisely $|E_{I_{\mathfrak a},\eta_x}(x)|^{-1}$, proving the
+convention in~\eqref{ar-eq:koppvalue}.
+
+Equations~\eqref{ar-eq:zero}--\eqref{ar-eq:koppvalue} imply
+$\log W_{\mathfrak a}(x)=-\Delta\xi_{\mathfrak a}'(0,x)$; the derivative
+of the norm prefactor contributes nothing.  Differentiating
+\eqref{ar-eq:oddunfold} now gives the exact identity
+\begin{equation}\label{ar-eq:logfourier}
+ \sum_{\mathfrak a\in\Gamma_S}\chi(\mathfrak a)
+       \log W_{\mathfrak a}(x)
+ =-\frac2v L'(0,\chi)\prod_{p\mid cN}R_p(\varphi_x,\chi,0).
+\end{equation}
+Using the opposite Artin convention replaces $\chi$ by $\chi^{-1}$ and
+does not affect the argument.
+
+At each $p\mid N$ choose $x_p$ by Lemma~\ref{ar-lem:levelcoset} and
+combine them by the Chinese remainder theorem.  The result is nonzero:
+otherwise $\chi_p$ would be trivial on $S_p^\times$ at every $p\mid N$.
+At all other primes this triviality is automatic, contradicting
+$\chi_f(-1)=-1$.  At $p\mid c$, $p\nmid N$, apply
+Lemma~\ref{ar-lem:orderfactor}.  Thus every factor on the right of
+\eqref{ar-eq:logfourier} is nonzero for a suitable nonzero $x$.
+
+If $\sigma\in\Gamma_S$ fixes all $W(x)$, abelianness and
+\eqref{ar-eq:reciprocity} imply
+$W_{\sigma\mathfrak a}(x)=W_{\mathfrak a}(x)$ for every translate.
+The nonzero Fourier coefficient forces $\chi(\sigma)=1$ for every
+character odd on $r$.  These characters have trivial common kernel because
+$r\ne1$: every even character is a quotient of two odd ones.  Hence
+$\sigma=1$, proving~\eqref{ar-eq:field}.  Ideal translation gives the last
+assertion.
+\end{proof}
+
+\subsection{Local similarities and the exclusion of partial conjugation}
+
+For $p\mid N$ put
+\[
+ k=v_p(f),\quad e=v_p(c),\quad d=v_p(D_K)\in\{0,1\},\quad
+ n=k-e,\quad h=2e+d.
+\]
+Choose $\rho$ such that $S_p=\mathbb Z_p[\rho]$ and
+$\rho^2=up^h$ with $u\in\mathbb Z_p^\times$.
+Dividing $\delta$ by $p^n\rho$ shows that their quotient is a unit of
+$S_p$.  Therefore
+\begin{equation}\label{ar-eq:localgroup}
+ \delta S_p=p^n\rho S_p,\qquad
+ (G_S)_p\simeq\mathbb Z/p^{n+h}\mathbb Z\oplus\mathbb Z/p^n\mathbb Z.
+\end{equation}
+The arithmetic metric is, up to a unit multiple, the additive quadratic
+form
+\begin{equation}\label{ar-eq:localmetric}
+ Q_p(x,y)=\frac{x^2-up^hy^2}{p^{n+h}}\pmod{\mathbb Z_p}.
+\end{equation}
+Indeed the alternating-form definition of~\cite[Section~4.3]{RW} gives
+$q(ax)=q(x)^{\operatorname{Nm}(a)}$.  For an odd group the sign can either
+be removed by using representatives in $2S$, or by uniqueness of the
+quadratic refinement of the polarization.  The norm of $x+y\rho$ is the
+numerator in~\eqref{ar-eq:localmetric}; nondegeneracy forces its coefficient
+to be a unit at the indicated denominator.
+
+\begin{lemma}[Local normalizer for every order]\label{ar-lem:normalizer}
+Every additive similarity of the arithmetic metric on $G_S$ is $M_bD_T$,
+where $M_b$ is multiplication by a unit of $S/\delta S$ and $D_T$ applies
+quadratic conjugation on a subset of the rational-primary components.
+\end{lemma}
+\begin{proof}
+When $h=0$, divide a local similarity by multiplication by its value at $1$.
+The latter is a unit because its norm is the similarity multiplier.  The
+resulting isometry fixes $1$ and its trace-zero orthogonal line.  It multiplies
+that line by a scalar of square one modulo $p^n$, hence by $1$ or $-1$.
+This works for both inert and split quadratic algebras.
+
+For $h>0$, an additive automorphism has matrix
+$\left(\begin{smallmatrix}r&p^hs\\t&v\end{smallmatrix}\right)$, with $r$
+modulo $p^{n+h}$ and $s,t,v$ modulo $p^n$.  Similarity of multiplier
+$\lambda$ is equivalent to
+\begin{align*}
+ r^2-up^ht^2&\equiv\lambda\pmod{p^{n+h}},\\
+ rs-utv&\equiv0\pmod{p^n},\\
+ p^hs^2-uv^2&\equiv-u\lambda\pmod{p^n}.
+\end{align*}
+Here $r$ is a unit.  Substitution gives $v^2\equiv r^2\pmod{p^n}$, so
+$v=\pm r$ and $s=\pm ut$ with matching signs.  These are multiplication by
+$r+t\rho$, optionally followed by conjugation.  If $n=0$, the group is
+cyclic and conjugation is already trivial.  Primary decomposition finishes
+the proof.
+\end{proof}
+
+\begin{theorem}[Ray-equivariant rigidity]\label{ar-thm:rigidity}
+If a metric similarity $A$ of $G_S$ and $\sigma\in\Gamma_S$ satisfy
+$W(Ax)=\sigma W(x)$ for every $x\ne0$, then $A$ is multiplication by a
+unit of $S/\delta S$.  The assertion also holds for every ideal-translated
+tuple.
+\end{theorem}
+\begin{proof}
+Write $A=M_bD_T$.  Principal reciprocity, abelianness, and
+Theorem~\ref{ar-thm:field} give
+$\pi(\beta)=\pi(D_T\beta)$ for every unit residue $\beta$.
+Thus, for each selected primary component, the subgroup
+\[
+ C_p=\{\beta/\beta':\beta\in(S_p/\delta S_p)^\times\},
+\]
+extended by one on all other components, lies in the cyclic image of
+$S^{\times,+}$ of order $t$ from Lemma~\ref{ar-lem:rayunits}.
+
+Suppose first $h=0$.  Counting units and fixed units gives
+$|C_p|=s_p=(p-\chi_K(p))p^{n-1}$, and $C_p$ contains $-1$.
+Hence $s_p\mid t$.  Its unique involution is the reduction of
+$a_0=\eta^{t/2}=\sqrt\epsilon$.  Thus $a_0\equiv-1$ on the whole
+$p$-component and $a_0\equiv1$ on every other component.  The factors
+$(a_0-1)(a_0+1)=\delta$ have no common odd prime, and neither has a prime
+above two because their norm product is the odd integer $N$.
+Writing $j=\operatorname{Tr}(a_0)$ gives
+\begin{equation}\label{ar-eq:trace}
+ j+2=p^{2n},\qquad |\operatorname{Nm}(a_0-1)|=j-2,
+ \qquad N=(j-2)(j+2).
+\end{equation}
+If $s_p>2$, the unit $\xi=\eta^{t/s_p}$ satisfies $1<\xi<a_0$ and
+is one at every other component.  The prime-to-$p$ part of
+$\delta\mathcal O_K$, of norm $j-2$, therefore divides $\xi-1$; this
+contradicts $0<|\operatorname{Nm}(\xi-1)|<j-2$.
+If $s_p=2$, then $p=3$, $n=1$, and $p$ is split.  But
+\eqref{ar-eq:trace} gives $j=7$ and $K=\mathbb Q(\sqrt5)$, where $3$
+is inert.  No such component can be selected.
+
+Suppose next $h>0$ and $n\ge1$.  The fixed units of conjugation have
+zero $\rho$-coordinate, so $|C_p|=p^n$.  This group is congruent to one
+modulo $\rho S_p$.  An order-$p$ subgroup inside the cyclic ray-unit image
+forces $p\mid t$.  The unit $\xi=\eta^{t/p}$ has $\epsilon=\xi^p$,
+is one at every other component, and is one modulo $\rho S_p$ at $p$.
+The case $p=3$ is excluded by Lemma~\ref{ar-lem:rayunits}.
+For $p\ge5$, each prime $\mathfrak p\mid p$ has
+$v_{\mathfrak p}(\xi-1)>0$ and ramification index at most two.  Expanding
+$\Phi_p(\xi)=((1+z)^p-1)/z$, with $z=\xi-1$, shows that the constant
+term $p$ has uniquely least valuation.  Hence
+$v_{\mathfrak p}(\Phi_p(\xi))=v_{\mathfrak p}(p)$.
+At every other prime the full corresponding part of $\delta$ already
+divides $\xi-1$, so $\Phi_p(\xi)$ is supported only above $p$.  Therefore
+\[
+ \operatorname{Nm}(\Phi_p(\xi))=p^2.
+\]
+On the other hand $\xi>1$, $\operatorname{Nm}(\xi)=1$, and
+\[
+ \operatorname{Nm}(\Phi_p(\xi))
+ =\left(\sum_{j=0}^{p-1}\xi^{j-(p-1)/2}\right)^2>p^2,
+\]
+a contradiction.  The components with $n=0$ had trivial conjugation.
+Thus $D_T=1$.  Artin translation preserves every step of the argument.
+\end{proof}
+
+\subsection{Reconstructing the multiplier order and separating classes}
+
+\begin{lemma}[Recovering the order]\label{ar-lem:recover}
+The pair consisting of $G_S$ and $H_S/K$ determines $S$.
+\end{lemma}
+\begin{proof}
+For $p\mid N$, let $a\le b$ be the two invariant exponents of $(G_S)_p$,
+allowing $a=0$.  Equation~\eqref{ar-eq:localgroup} gives
+\[
+ v_p(c)=\frac{b-a-v_p(D_K)}2.
+\]
+Every remaining prime dividing $c$ divides $N+4$.  At such a prime the
+local inertia map $\mathcal O_p^\times\longrightarrow\Gamma_S$ has kernel
+exactly $S_p^\times$.  Indeed, a unit idele supported at $p$ lying in
+$K_{2,+}^\times U$ has a correcting global element that is a global
+$\mathcal O_K$-unit, positive at the second embedding, and congruent to
+one modulo $\delta\mathcal O_K$ at every $N$-prime.
+Lemma~\ref{ar-lem:rayunits} makes it $\epsilon^j$, which is already in
+$S_p^\times$.
+
+If $e=v_p(c)>0$, the conductor of $S_p^\times$ is exactly
+$p^e\mathcal O_p$.  In the split case, restricting to either unit factor
+gives $1+p^e\mathbb Z_p$; in the inert case the same assertion follows
+from $S_p=\mathbb Z_p+p^e\mathcal O_p$.  In the ramified case this ideal
+is $\mathfrak p^{2e}$, and $1+\mathfrak p^{2e-1}$ is not contained in
+$S_p^\times$.  Thus the conductor exponents of $H_S/K$ are $e$ on each
+split prime, $e$ at an inert prime, and $2e$ at a ramified prime.  They
+recover every remaining $v_p(c)$.
+\end{proof}
+
+\begin{theorem}[All-order arithmetic separation]\label{ar-thm:separation}
+Assume the stated arithmetic inputs.  For every odd $N\ge7$, distinct
+totally positive homothety classes of $\epsilon$-stable rank-two lattices
+give nonisomorphic positive arithmetic finite quantum dilogarithms.
+This includes distinct narrow classes of each multiplier order and lattices
+with different multiplier orders.
+\end{theorem}
+\begin{proof}
+An isomorphism preserves the additive group and the field generated by the
+squared absolute values.  Theorem~\ref{ar-thm:field} and
+Lemma~\ref{ar-lem:recover} first identify their multiplier orders $S$.
+Write the two lattices as $I_i=\delta\mathfrak a_i^{-1}S$, up to totally
+positive homothety, with $\mathfrak a_i$ prime to $2cN$.
+Their marked metrics are $q^{\operatorname{Nm}(\mathfrak a_i)}$: the
+alternating form scales by that index, and odd index preserves the sign
+function modulo two.  Their marked squared-value tuples are
+$\operatorname{Art}(\mathfrak a_i)W$.
+
+An isomorphism therefore gives a ray-equivariant metric similarity.
+Theorem~\ref{ar-thm:rigidity} makes it scalar, say $M_\beta$.
+Field generation and~\eqref{ar-eq:principal} identify the two ideal Artin
+classes up to the principal class $\pi(\beta)$.  Forgetting ray conditions
+shows that $I_1$ and $I_2$ have the same ordinary ideal class.
+
+If their narrow classes were different, write $I_2=\alpha I_1$ with
+$\alpha>0$ and $\alpha'<0$.  Signed homothety gives
+$q_{I_2}(\alpha x)=q_{I_1}(x)^{-1}$ and
+$W_{I_2}(\alpha x)=W_{I_1}(x)^{-1}$.
+Consequently a proposed QD isomorphism induces a similarity $T$ with
+\[
+ q_{I_1}(Tx)=q_{I_1}(x)^{-1},\qquad
+ W_{I_1}(Tx)=rW_{I_1}(x).
+\]
+Again $T=M_\beta$.  Faithfulness gives $\pi(\beta)=r$, so
+$\pi(-\beta)=1$.  Thus $-\beta$ is the residue of an $S$-unit $u$ positive
+at the second embedding.  The inverse-metric condition forces
+$\operatorname{Nm}(u)\equiv-1\pmod p$ for every $p\mid N$, hence
+$\operatorname{Nm}(u)=-1$.  Now $\alpha(-u)$ is totally positive and
+generates the same lattice homothety as $\alpha$, contradicting the
+different narrow classes.
+\end{proof}
+
+\begin{corollary}[Arithmetic automorphisms]\label{ar-cor:aut}
+For an arithmetic lattice with multiplier order $S$,
+\[
+ \operatorname{Aut}(G_{I,\epsilon},q_{I,\epsilon},E_{I,\epsilon})
+ =\operatorname{im}\bigl(S^{\times,+}\longrightarrow(S/\delta S)^\times\bigr).
+\]
+Its order is $t$ when $\epsilon=\eta^t$ and $S^{\times,+}=\langle\eta\rangle$.
+\end{corollary}
+\begin{proof}
+An automorphism is scalar by Theorem~\ref{ar-thm:rigidity}, and its residue
+lies in the principal ray kernel.  Metric preservation forces the
+representing unit to have norm $+1$, so it is totally positive.  Conversely,
+totally positive unit homothety preserves the lattice, its metric, and its
+arithmetic function.  Lemma~\ref{ar-lem:rayunits} computes the reduction
+kernel and hence the order.
+\end{proof}
+
+\begin{remark}[The metric alone does not recover the order]\label{ar-rem:77}
+For $N=77$, take $K=\mathbb Q(\sqrt{77})$ and
+$\epsilon=(79+9\sqrt{77})/2$.  The orders $\mathcal O_K$ and
+$\mathbb Z+9\mathcal O_K$ give, on bases
+$(c(1+\sqrt{77})/2,1)$ with $c=1,9$, the matrices
+\[
+ \gamma_1=\begin{pmatrix}44&171\\9&35\end{pmatrix},\qquad
+ \gamma_9=\begin{pmatrix}44&1539\\1&35\end{pmatrix}.
+\]
+Both have determinant one and trace $79$.  Their quotients by $\gamma_i-1$
+are cyclic of order $77$, with $(1,0)$ a generator.  The RW metric formula
+gives values $\zeta_{77}^{30}$ and $\zeta_{77}^{39}$ at those generators.
+Since $39\equiv9\cdot30\pmod{77}$, multiplication by $3$ is an isometry
+from the second metric to the first.  The multiplier orders differ; the
+field-conductor part of Lemma~\ref{ar-lem:recover} is therefore necessary
+for this reconstruction argument.
+\end{remark}
+
+The theorem supplies distinct arithmetic points, including their stabilizers,
+for a prospective component count.  It does not prove that these points
+exhaust the saturated full-pentagon scheme.

@@ -1,0 +1,233 @@
+[
+  {
+    "discriminant": 93,
+    "ordinary_class_number": 1,
+    "narrow_class_number": 2,
+    "norm_minus_one_obstruction_prime": 3,
+    "cycles": [
+      [
+        [
+          1,
+          9
+        ],
+        [
+          3,
+          9
+        ]
+      ]
+    ],
+    "reduced_ideals": 2
+  },
+  {
+    "discriminant": 957,
+    "ordinary_class_number": 2,
+    "narrow_class_number": 4,
+    "norm_minus_one_obstruction_prime": 3,
+    "cycles": [
+      [
+        [
+          1,
+          29
+        ],
+        [
+          29,
+          29
+        ]
+      ],
+      [
+        [
+          3,
+          27
+        ],
+        [
+          19,
+          27
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          19,
+          11
+        ]
+      ]
+    ],
+    "reduced_ideals": 6
+  },
+  {
+    "discriminant": 1085,
+    "ordinary_class_number": 2,
+    "narrow_class_number": 4,
+    "norm_minus_one_obstruction_prime": 7,
+    "cycles": [
+      [
+        [
+          1,
+          31
+        ],
+        [
+          31,
+          31
+        ]
+      ],
+      [
+        [
+          5,
+          25
+        ],
+        [
+          23,
+          25
+        ],
+        [
+          7,
+          21
+        ],
+        [
+          23,
+          21
+        ]
+      ]
+    ],
+    "reduced_ideals": 6
+  },
+  {
+    "discriminant": 1221,
+    "ordinary_class_number": 4,
+    "narrow_class_number": 8,
+    "norm_minus_one_obstruction_prime": 3,
+    "cycles": [
+      [
+        [
+          1,
+          33
+        ],
+        [
+          33,
+          33
+        ]
+      ],
+      [
+        [
+          3,
+          33
+        ],
+        [
+          11,
+          33
+        ]
+      ],
+      [
+        [
+          5,
+          29
+        ],
+        [
+          13,
+          31
+        ],
+        [
+          15,
+          21
+        ],
+        [
+          19,
+          9
+        ]
+      ],
+      [
+        [
+          5,
+          31
+        ],
+        [
+          19,
+          29
+        ],
+        [
+          15,
+          9
+        ],
+        [
+          13,
+          21
+        ]
+      ]
+    ],
+    "reduced_ideals": 12
+  },
+  {
+    "discriminant": 1365,
+    "ordinary_class_number": 4,
+    "narrow_class_number": 8,
+    "norm_minus_one_obstruction_prime": 3,
+    "cycles": [
+      [
+        [
+          1,
+          35
+        ],
+        [
+          35,
+          35
+        ]
+      ],
+      [
+        [
+          3,
+          33
+        ],
+        [
+          23,
+          33
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          23,
+          13
+        ]
+      ],
+      [
+        [
+          5,
+          35
+        ],
+        [
+          7,
+          35
+        ]
+      ],
+      [
+        [
+          11,
+          21
+        ],
+        [
+          19,
+          23
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          19,
+          15
+        ],
+        [
+          11,
+          23
+        ],
+        [
+          21,
+          21
+        ]
+      ]
+    ],
+    "reduced_ideals": 14
+  }
+]

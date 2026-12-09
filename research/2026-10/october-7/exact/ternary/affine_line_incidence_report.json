@@ -1,0 +1,72 @@
+{
+  "incidence_comparisons": 288,
+  "inflation_identity_checks": [
+    {
+      "base_rank": 1,
+      "kernel_rank": 1,
+      "e": 6
+    },
+    {
+      "base_rank": 1,
+      "kernel_rank": 1,
+      "e": 7
+    },
+    {
+      "base_rank": 1,
+      "kernel_rank": 2,
+      "e": 6
+    },
+    {
+      "base_rank": 1,
+      "kernel_rank": 2,
+      "e": 7
+    },
+    {
+      "base_rank": 2,
+      "kernel_rank": 1,
+      "e": 6
+    },
+    {
+      "base_rank": 2,
+      "kernel_rank": 1,
+      "e": 7
+    },
+    {
+      "base_rank": 2,
+      "kernel_rank": 2,
+      "e": 6
+    },
+    {
+      "base_rank": 2,
+      "kernel_rank": 2,
+      "e": 7
+    }
+  ],
+  "nonconstant_high_rank_examples": [
+    {
+      "rank": 4,
+      "z": 8,
+      "all_first_obstructions": "zero by inflation lemma",
+      "fourier": "fails"
+    },
+    {
+      "rank": 6,
+      "z": 8,
+      "all_first_obstructions": "zero by inflation lemma",
+      "fourier": "fails"
+    },
+    {
+      "rank": 4,
+      "z": 12,
+      "all_first_obstructions": "zero by inflation lemma",
+      "fourier": "fails"
+    },
+    {
+      "rank": 6,
+      "z": 12,
+      "all_first_obstructions": "zero by inflation lemma",
+      "fourier": "fails"
+    }
+  ],
+  "status": "all exact checks passed; incidence alone has no rank-two bound"
+}

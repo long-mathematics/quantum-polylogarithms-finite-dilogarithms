@@ -4,6 +4,8 @@ Christopher D. Long · [galizur@gmail.com](mailto:galizur@gmail.com)
 
 Two research manuscripts on functional relations, iterated integrals, finite quantum-dilogarithm equations, and arithmetic rigidity. Initial public research-draft release: **October 1, 2026**. The current main-branch revision incorporates the audited infinitesimal-rigidity proof; the historical `v0.1.0` release remains unchanged.
 
+The [October completeness recovery](audits/2026-11-30-completeness-recovery.md) collects the subsequent research notes, proof sources and certificates. It identifies the external arithmetic results and the recovered proof bundles. The [independent proof audit and corrected manuscript](audits/2026-11-30-separation/README.md) repair the imprimitive stabilizer argument in Theorem 6.4 and give a direct proof of separation at 21 and 25.
+
 ## Manuscripts
 
 ### 1. Rational-Exponential Iterated Integrals and Quantum Polylogarithms

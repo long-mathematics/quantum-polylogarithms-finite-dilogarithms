@@ -1,0 +1,665 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,longtable}
+\usepackage[margin=0.95in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\usepackage{microtype}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Z}{\mathbb Z}\newcommand{\Q}{\mathbb Q}\newcommand{\F}{\mathbb F}\newcommand{\C}{\mathbb C}
+\newcommand{\OO}{\mathcal O}\newcommand{\ff}{\mathfrak f}\newcommand{\pp}{\mathfrak p}
+\newcommand{\Nm}{\operatorname{Nm}}\newcommand{\Tr}{\operatorname{Tr}}\newcommand{\Art}{\operatorname{Art}}
+\newcommand{\Gal}{\operatorname{Gal}}\newcommand{\Spec}{\operatorname{Spec}}\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\Fr}{\operatorname{Fr}}\newcommand{\Cl}{\operatorname{Cl}}
+\title{Odd-order pentagon components:\\coarse reduction and maximal-order arithmetic separation}
+\author{Research working note}
+\date{6 October 2026}
+\begin{document}\maketitle
+\begin{abstract}
+We strengthen the odd-order finite-\'etale construction in two directions.
+After adjoining all metrics on a fixed group and quotienting by relabelling,
+the saturated normalized moduli scheme is a disjoint union of copies of the
+unramified quadratic extension of $\Z_2$. A characteristic-polynomial bound
+also gives a finite precision test for surviving full-pentagon components.
+On the arithmetic side, the all-conductor field-generation argument, conditional
+on the 4 October reciprocity preprint, now gives unmarked separation for every
+maximal-order arithmetic lattice at every odd order $N\ge7$, without a cyclicity
+assumption. The key lemma excludes partial local conjugations by ray-unit norm
+bounds. It also computes the exact automorphism group of each such arithmetic
+solution. Exact residual censuses then prove normalized completeness at
+$N=29,31,33,35$, conditional on the arithmetic input, and on
+$\Z/3\times\Z/9$ without that input. No all-odd-order completeness theorem,
+nonmaximal-order separation theorem, or universal flatness of the unsaturated
+pentagon equations is claimed.
+\end{abstract}
+\paragraph{Status and dependencies.}
+These are research arguments and executable exact computations, not an independent
+referee report or formal verification. The local results use the polynomial
+identities in Radchenko--Wheeler \cite{RW} and the quartic-envelope argument
+reproduced below. The arithmetic results use the reciprocity, positivity,
+distribution, and homothety assertions of \cite{SR}. Their dependence is explicit;
+this note does not independently audit that preprint. The previous working note
+\cite{Previous} established the all-conductor field-generation argument but left
+unmarked noncyclic separation open. Section~\ref{sec:separation} closes that
+maximal-order gap.
+
+\section{Normalization and the finite-\'etale envelope}
+Let $(G,q)$ be a nondegenerate metric group of odd order $N\ge5$, and set
+$\chi(x,y)=q(x+y)/(q(x)q(y))$. Put $s=\sqrt N>0$. The raw equation is
+\[
+ \chi(x,y)E_xE_y=C+s^{-1}\sum_t q(t)E_{x-t}E_tE_{y-t},\qquad C\ne0.
+\]
+We use $U=E/s$ and $D=C/N$, so that ordinary Galois conjugation preserves
+\begin{equation}\label{eq:pent}
+ \chi(x,y)U_xU_y=D+\sum_tq(t)U_{x-t}U_tU_{y-t}.
+\end{equation}
+The normalization identities are
+\begin{align}
+ U_0^2-U_0&=N^{-1},&Nq(u)U_uU_{-u}&=1\quad(u\ne0),\label{eq:normal}\\
+ \sum_v\chi(-u,v)U_v&=\tau q(u)U_u,&\tau^3&=Ng_q,\qquad
+ g_q=\sum_vq(v)^{-1},\label{eq:fourier}\\
+ D&=-N^{-1}\sum_vU_v,&\tau&=N(U_0-1)\sum_vU_v.\label{eq:scalars}
+\end{align}
+The weak completeness target concerns $(G,q,U)$, not ordinary conjugation of
+$E$ while keeping a chosen positive $s$ fixed. In raw coordinates the action is
+$E\mapsto(s/\sigma(s))\sigma(E)$.
+
+Let $T$ contain one representative of each pair $\{t,-t\}\subset G\setminus\{0\}$.
+The exact identity in the proof of the odd-order $2$-adic theorem of \cite{RW} gives
+\begin{equation}\label{eq:quartic}
+ U_{2u}=NU_u^4+2Q_u(U),\qquad
+ Q_u(X)=NX_u^2\sum_{t\in T}q(t)X_{u+t}X_{u-t}\quad(u\ne0).
+\end{equation}
+The expression does not depend on the choice within each pair.
+Let $R$ be an unramified $2$-adic coefficient DVR containing the odd-order
+roots of unity $q(u)$. Define
+\[
+ B=R[X_u:u\in G]/(X_0^2-X_0-N^{-1},\ X_{2u}-NX_u^4-2Q_u(X):u\ne0).
+\]
+\begin{proposition}[Quartic envelope]\label{prop:envelope}
+$B$ is finite \'etale of rank $2\cdot4^{N-1}$ over $R$.
+Every normalized characteristic-zero finite quantum dilogarithm is a point of $B$.
+\end{proposition}
+\begin{proof}
+Homogenize the equation at zero in degree two and the others in degree four.
+At infinity in the closed fibre the equations are $X_0^2=0$ and $X_u^4=0$ for
+$u\ne0$, with no projective solution. The infinity locus is proper over $R$;
+its image, if nonempty, would meet the closed point. Thus it is empty. The
+projective system is affine as well as proper, hence finite. Modulo two its
+Jacobian consists of $dX_0$ and the rows $dX_{2u}$. Doubling is a permutation,
+so the Jacobian determinant is a unit and the algebra is \'etale.
+A doubling orbit of length $\ell$ contributes a separable equation
+$z^{4^\ell}-z=0$; the zero coordinate has two choices. This gives the rank.
+\end{proof}
+
+Let $J\subset B$ impose \eqref{eq:pent}--\eqref{eq:scalars}, eliminating
+$\tau,D$ polynomially. Put $A=B/(J:2^\infty)$.
+After a finite unramified splitting extension $R'/R$, write
+\begin{equation}\label{eq:component}
+ B\otimes R'=(R')^{\,2\cdot4^{N-1}},\qquad J_i=(2^{a_i}),
+ \quad a_i\in\{0,1,2,\ldots,\infty\},
+\end{equation}
+where $a_i=\infty$ denotes the zero ideal. Saturation retains exactly the
+$a_i=\infty$ factors. In particular, $A$ is finite \'etale.
+A full residual point with $0<a_i<\infty$ is a finite-precision false lift;
+no argument here assumes such factors absent.
+
+The unique lifting equivalence for finite \'etale algebras over a henselian
+local ring \cite{Stacks} gives both injectivity of reduction on genuine
+normalized solutions and the exact identity
+\begin{equation}\label{eq:frob}
+ \Fr^2U(u)=U(2u).
+\end{equation}
+Here the two sides are regarded with metric $q^4$, and $\Fr$ is arithmetic
+Frobenius. If $m=\exp(G)$ and $r=\operatorname{ord}_m(2)$, all quartic-envelope
+coordinates belong to the unramified extension of degree $2r$ and all residual
+coordinates to $\F_{4^r}$. These statements hold on the whole quartic envelope,
+not just the pentagon locus.
+
+\section{The coarse moduli scheme is split over the quadratic base}
+For a fixed abstract $G$, take the disjoint union of the saturated normalized
+schemes over all its metric functions, with their natural Galois descent over
+$\Z_2$, and quotient by $\Aut(G)$. Denote the resulting coarse scheme by
+$\mathscr M_G$. The metric-parameter scheme itself is finite \'etale: its
+values are in $\mu_m$ with $m$ odd, and the metric identities and nondegeneracy
+select a union of geometric components.
+
+\begin{theorem}[Coarse quadratic splitting]\label{thm:coarse}
+There is an integer $c_G\ge0$ such that, noncanonically,
+\begin{equation}\label{eq:coarse}
+ \mathscr M_G\simeq\bigsqcup_{i=1}^{c_G}\Spec W(\F_4)
+ \quad\text{over }\Z_2.
+\end{equation}
+More precisely it is split finite \'etale over
+\[
+ R_N=\Z_2[T]/(T^2-T-N^{-1})\simeq W(\F_4),
+\]
+with the structure map given by $U_0$. Reduction preserves stabilizers of genuine
+points as well as their isomorphism classes. No oddness assumption on
+$|\Aut(G)|$ is needed.
+\end{theorem}
+\begin{proof}
+After a finite \'etale splitting cover, the labelled algebra is a product of
+copies of the base, and the finite group acts by permutations. Its invariants
+are the product over its orbits. This proves finite \'etaleness and descent of
+the quotient, even when the group order is even.
+
+On geometric residual points, \eqref{eq:frob} and the quadratic property of $q$
+give
+\[
+ \Fr^2(q,U)=(q^4,U^4)=(q(2\,\cdot),U(2\,\cdot)).
+\]
+This is relabelling by doubling. Thus $\Fr^2$ fixes every coarse point.
+But $\Fr$ exchanges the two roots of $T^2+T+1$, and $U_0$ is invariant under
+every relabelling. Hence $\Fr$ fixes no coarse point. Each residual coarse
+Frobenius orbit has exactly two elements. Finite-\'etale lifting now gives
+\eqref{eq:coarse}, with splitting over $R_N$. If a relabelling fixes the
+reduction of a genuine point, unique quartic lifting makes it fix the point
+itself; this proves the stabilizer assertion.
+\end{proof}
+
+\begin{corollary}[A constraint on global fields of moduli]
+Let $L$ be a residue field of a connected component of the characteristic-zero
+coarse moduli scheme. Then $L$ contains
+$K_N=\Q(\sqrt{N(N+4)})$, via $U_0$, and the prime above $2$ of $K_N$ splits
+completely in $L/K_N$.
+\end{corollary}
+\begin{proof}
+The polynomial of $U_0$ generates $K_N$. Since $N(N+4)\equiv5\pmod8$,
+its completion at two is the unramified quadratic extension. Every completion
+of $L$ at two is exactly that quadratic extension by Theorem~\ref{thm:coarse}.
+\end{proof}
+\begin{remark}
+This is a statement about fields of \emph{coarse moduli}, not all coordinate
+fields or fields of definition of fusion categories. The unknown multiplicity
+$c_G$ remains the global counting problem. Local quadratic splitting does not
+identify its components with ideal classes.
+\end{remark}
+
+\section{A finite precision test for surviving components}
+\begin{proposition}[Effective obstruction cutoff]\label{prop:cutoff}
+Write $J=(P_1,\ldots,P_s)$ in $B$. For every nonzero multiplication operator
+$m_{P_j}$, factor its characteristic polynomial as
+\[
+ \det(T-m_{P_j})=T^{z_j}Q_j(T),\qquad c_j=Q_j(0)\ne0.
+\]
+Ignore $P_j=0$ in $B$ and put $L=\max(0,\max_j v_2(c_j))$.
+A quartic-envelope point satisfies the full equations in characteristic zero
+if and only if it satisfies all $P_j$ modulo $2^{L+1}$.
+\end{proposition}
+\begin{proof}
+In a splitting ring, the eigenvalues of $m_{P_j}$ are the integral values
+$P_j(b)$ over all envelope points $b$. The valuation of $c_j$ is the sum of
+valuations of its nonzero eigenvalues. Every summand is nonnegative, so a
+nonzero $P_j(b)$ has valuation at most $v_2(c_j)\le L$. This proves the claim.
+\end{proof}
+\begin{remark}
+This is a terminating, exact test and does not assume residual lifting. Its
+multiplication matrices have rank $2\cdot4^{N-1}$, so it is not a practical
+small universal bound and does not predict a class number.
+If $Q=4^r$ and a splitting ring contains $W(\F_Q)$, then
+$\delta_Q(b)=(b-b^Q)/2$ is integral on $B$. The smallest ideal containing $J$
+and closed under $\delta_Q$ is $J:2^\infty$: on a nonzero component of positive
+valuation $a$, $\delta_Q$ lowers the valuation to $a-1$. Proving that $J$ itself
+is closed under this operation would prove unsaturated flatness; that stability
+has not been established.
+\end{remark}
+
+\section{The all-conductor arithmetic input}\label{sec:conductor}
+Fix an odd $N\ge7$ and put
+\begin{equation}\label{eq:arithmetic}
+ K=\Q(\sqrt{N(N+4)}),\qquad
+ \epsilon=\frac{N+2+\sqrt{N(N+4)}}2,\qquad
+ \OO=\OO_K,\qquad \ff=(\epsilon-1)\OO.
+\end{equation}
+Then $\Nm\ff=N$, $\ff^2=N\OO$, and $G_{\ff,\epsilon}=\OO/\ff$.
+Let $H=H_{\ff\infty_2}$ and let $r_\ff\in\Gal(H/K)$ be the second-real sign
+class. Define
+\[
+ V(x)=|E_{\ff,\epsilon}(x)|^2,\qquad0\ne x\in\OO/\ff.
+\]
+We use the following consequence of \cite{SR}, proved in \cite{Previous}.
+We include its argument to specify the exact dependency.
+
+\begin{proposition}[Full-coordinate field generation]\label{prop:field}
+Assume the distribution, Stark reciprocity, positivity, and homothety assertions
+of \cite{SR}. Then $r_\ff\ne1$ and
+\begin{equation}\label{eq:field}
+ K(V(x):x\ne0)=H.
+\end{equation}
+The same faithfulness holds for every maximal-order arithmetic ideal lattice,
+using its ideal-translation marking.
+\end{proposition}
+\begin{proof}
+For a totally positive representative $x\in\OO$ of a nonzero residue, put
+$\mathfrak d=\ff+(x)$, $\mathfrak g=\ff\mathfrak d^{-1}$, and
+$\mathfrak a=(x)\mathfrak d^{-1}$. Then $\mathfrak a$ is prime to the proper
+ideal $\mathfrak g$ and $x^{-1}\ff=\mathfrak g\mathfrak a^{-1}$.
+Positive homothety and the period-power formula express $V(x)$ as a nonzero
+integral power of a positive Stark number for $H_{\mathfrak g\infty_2}$.
+Thus the field $L$ generated by $V$ is contained in $H$ and is abelian over $K$.
+
+For every proper divisor modulus $\mathfrak g\mid\ff$, distribution gives
+\[
+ |E_{\mathfrak g,\epsilon}(1)|^2
+ =\prod_{u\in\mathfrak g/\ff}V(1+u)\in L.
+\]
+This is a nonzero integral power of the positive Stark number at modulus
+$\mathfrak g$. All its conjugates are positive, so this power generates the same
+field as the number itself. Normality of $L/K$ supplies all its conjugates.
+
+Every character odd on $r_\ff$ is therefore detected at its \emph{exact}
+finite conductor $\mathfrak g$. This conductor is proper, by the global-unit
+relation for $-1$. At $\mathfrak g\infty_2$ the character is primitive with
+parity $(0,1)$, so the functional equation and nonvanishing at one give a
+nonzero derivative at zero. The logarithmic Fourier identity
+\[
+ \sum_b\psi(b)\log\eta_{\mathfrak g,b}
+ =(1-\psi(r_{\mathfrak g}))L'_{\mathfrak g}(0,\psi)
+\]
+then forces an automorphism fixing $L$ to lie in every odd-character kernel.
+If $r_\ff\ne1$, the common kernel is trivial: each even character is a quotient
+of two odd ones. This proves \eqref{eq:field} without an assumption about
+imprimitive Euler factors at the largest modulus.
+
+For the sign class, $\epsilon$ is the smallest totally positive unit greater
+than one congruent to one modulo $\ff$. A smaller such unit $\xi$ would have
+$0<|\Nm(\xi-1)|<N$, contradicting divisibility by $\ff$. If $r_\ff=1$, choose
+a unit $\nu\equiv1\pmod\ff$ with $\nu'<0$ and reduce it by a power of
+$\epsilon$ until $1<|\nu|<\epsilon$; the cases $\nu=\pm1$ are impossible.
+Then $\nu^2=\epsilon$. If $\nu>0$, $|\Nm(\nu-1)|=\sqrt N<N$; if $\nu<0$,
+$|\Nm(\nu-1)|=2+\sqrt{N+4}<N$. Both are impossible. Ideal translation and
+reciprocity prove the last assertion; the square removes the possible zero-value
+sign in the unnormalized Artin law.
+\end{proof}
+
+For $\beta\in(\OO/\ff)^\times$, choose a totally positive integral lift and
+write $\sigma_\beta$ for its principal-ideal Artin symbol in $\Gal(H/K)$.
+Reciprocity and homothety give
+\begin{equation}\label{eq:principal}
+ V(\beta x)=\sigma_\beta V(x).
+\end{equation}
+The kernel of $\beta\mapsto\sigma_\beta$ is the image of global units positive
+at the second real place. On residues whose local norm is one at all primes
+of $\ff$, a unit in that kernel must have global norm $+1$, not $-1$, because
+$N$ is odd. It is therefore totally positive.
+Let $\eta>1$ generate $\OO^{\times,+}$ and write
+\begin{equation}\label{eq:t}
+ \epsilon=\eta^t.
+\end{equation}
+The image of $\OO^{\times,+}$ in $(\OO/\ff)^\times$ is cyclic of order exactly
+$t$, by the minimal-ray-unit argument in Proposition~\ref{prop:field}.
+Also
+\begin{equation}\label{eq:notthree}
+ 3\nmid t.
+\end{equation}
+Indeed the fundamental discriminant is $5\pmod8$, so $\OO/2=\F_4$; the residue
+of $\epsilon$ has polynomial $X^2+X+1$ and order three.
+
+\section{Local metric similarities}
+The norm of $a\in\OO$ is the determinant of multiplication by $a$ on the
+quadratic lattice. The alternating-form definition of the arithmetic metric
+therefore gives
+\begin{equation}\label{eq:normmetric}
+ q(ax)=q(x)^{\Nm(a)}.
+\end{equation}
+For odd groups this can be checked using representatives in $2\OO$, making
+the sign in the defining Gaussian trivial; alternatively use uniqueness of
+the odd-order quadratic refinement of its polarization.
+
+The primary components of $\OO/\ff$ and their metric forms are as follows,
+up to a unit multiple of the indicated additive quadratic form. Only odd $p$
+occur. If $p$ is unramified, $v_p(N)=2a$ and
+\[
+ M_p=\OO_p/p^a\OO_p,\qquad Q_p(x)=\Nm(x)/p^a.
+\]
+If $p$ is ramified, $v_p(N)=2a+1$; write $\pi^2=up$ locally with $u$ a unit.
+Then
+\[
+ M_p=\OO_p/\pi^{2a+1}\OO_p
+ \simeq\Z/p^{a+1}\oplus\Z/p^a,\qquad
+ Q_p(x,y)=\frac{x^2-upy^2}{p^{a+1}}.
+\]
+These descriptions follow from $\ff^2=N\OO$ and \eqref{eq:normmetric}; the
+scalar is a unit by nondegeneracy.
+
+\begin{lemma}[Local norm-form normalizer]\label{lem:normalizer}
+Every additive similarity of the arithmetic metric on $\OO/\ff$ has the form
+\begin{equation}\label{eq:semilinear}
+ A=M_bD_S,\qquad b\in(\OO/\ff)^\times,
+\end{equation}
+where $M_b$ is multiplication by $b$ and $D_S$ applies quadratic conjugation
+on a subset of the rational-primary components. Conjugation on a ramified
+component of order $p$ is already trivial.
+\end{lemma}
+\begin{proof}
+For an unramified component, use a trace-zero generator with square $u$ a
+unit. For a similarity of multiplier $\lambda$, the image $b$ of $1$ has norm
+$\lambda$, so is a unit. Divide by multiplication by $b$ to obtain an isometry
+fixing $1$. It preserves the orthogonal trace-zero line. Its multiplier on that
+line has square one modulo $p^a$, hence is $+1$ or $-1$. This gives identity
+or conjugation. The argument also applies to the split quadratic algebra.
+
+For a ramified component with $a\ge1$, an additive automorphism has matrix
+\[
+ \begin{pmatrix}r&ps\\t&v\end{pmatrix},
+ \quad r\pmod{p^{a+1}},\quad s,t,v\pmod{p^a}.
+\]
+Similarity of multiplier $\lambda$ is equivalent to
+\begin{align*}
+ r^2-up t^2&\equiv\lambda\pmod{p^{a+1}},\\
+ rs-utv&\equiv0\pmod{p^a},\\
+ ps^2-uv^2&\equiv-u\lambda\pmod{p^a}.
+\end{align*}
+Here $r$ is a unit. Substitution gives $v^2\equiv r^2\pmod{p^a}$,
+so $v=\pm r$ and $s=\pm ut$. These are exactly multiplication by $r+t\pi$,
+possibly followed by conjugation. For $a=0$ the assertion is the cyclic
+one-dimensional statement. Primary decomposition proves the result.
+\end{proof}
+
+\section{Eliminating non-scalar Artin symmetries}\label{sec:separation}
+\begin{theorem}[Ray-equivariant similarity rigidity]\label{thm:rigidity}
+Assume the arithmetic inputs of Section~\ref{sec:conductor}. For every odd
+$N\ge7$, suppose an additive metric similarity $A$ on $\OO/\ff$ and an
+$\sigma\in\Gal(H/K)$ satisfy
+\begin{equation}\label{eq:intertwiner}
+ V(Ax)=\sigma V(x)\qquad(x\ne0).
+\end{equation}
+Then $A$ is multiplication by an element of $(\OO/\ff)^\times$.
+There is no cyclicity assumption and no exception when $N+4$ is a square.
+\end{theorem}
+\begin{proof}
+Write $A=M_bD_S$ using Lemma~\ref{lem:normalizer}. Since
+$AM_\beta A^{-1}=M_{D_S\beta}$, commutativity of $\Gal(H/K)$, equations
+\eqref{eq:principal} and \eqref{eq:intertwiner}, and faithfulness of $V$ imply
+\[
+ \sigma_\beta=\sigma_{D_S\beta}\qquad\text{for every }\beta\in(\OO/\ff)^\times.
+\]
+Thus for every selected primary component, all residues $\beta/\beta'$ on
+that component, extended by one elsewhere, are reductions of totally positive
+global units. They form a subgroup of the cyclic group of order $t$ in
+\eqref{eq:t}. We exclude both local types.
+
+\medskip\noindent\textbf{Unramified components.}
+For a selected unramified prime $p$ with $v_p(N)=2a$, the image
+\[
+ C_p=\{\beta/\beta':\beta\in(\OO_p/p^a)^\times\}
+\]
+has order
+\[
+ s_p=(p-\chi_K(p))p^{a-1},
+\]
+where $\chi_K(p)=1$ for split and $-1$ for inert. This follows by dividing
+the size of the local unit group by the fixed-unit group
+$(\Z/p^a)^\times$. It contains the element $-1$. The embedded local group,
+supported only at $p$, is a subgroup of the cyclic ray-unit image, so
+$s_p\mid t$. Its involution is the residue of
+$\delta=\eta^{t/2}=\sqrt\epsilon$. Thus $\delta$ is a totally positive unit,
+$\delta\equiv-1$ on the entire $p$-component, and $\delta\equiv1$ on all
+other components of $\ff$.
+
+Consequently $\delta+1$ is supported only above $p$, and has exactly the
+$p$-part of $\ff$. Writing $k=\Tr\delta$, we obtain
+\begin{equation}\label{eq:k}
+ k+2=p^{2a},\qquad |\Nm(\delta-1)|=k-2,\qquad N=(k-2)(k+2).
+\end{equation}
+The last two ideals have no common odd prime, and no prime above two occurs
+because their product is $\ff$ of odd norm.
+
+If $s_p>2$, the unit $\xi=\eta^{t/s_p}$ is strictly between $1$ and $\delta$.
+Its residue generates the local subgroup and is one on all other components.
+Thus the prime-to-$p$ part of $\ff$, of norm $k-2$, divides $\xi-1$. But
+\[
+ 0<|\Nm(\xi-1)|<|\Nm(\delta-1)|=k-2,
+\]
+a contradiction. If $s_p=2$, necessarily $p=3$, $a=1$, and $p$ is split.
+Equation~\eqref{eq:k} gives $k=7$, so
+$K=\Q(\sqrt{k^2-4})=\Q(\sqrt5)$, in which $3$ is inert. This too is
+impossible. Thus no unramified component can be conjugated.
+
+\medskip\noindent\textbf{Ramified components.}
+Consider a selected ramified component $\OO_p/\pi^{2a+1}$ with $a\ge1$.
+The residue of $(1+\pi)/(1-\pi)$ is a nontrivial principal unit, so its image
+contains a subgroup of order $p$. It is supported only at this prime.
+Hence $p\mid t$, and $\xi=\eta^{t/p}$ is congruent to one at every other
+component and congruent to one modulo $\pi$ at this component. Also
+$\epsilon=\xi^p$.
+
+The case $p=3$ is excluded by \eqref{eq:notthree}. For $p\ge5$ consider
+\[
+ \Phi_p(\xi)=\frac{\xi^p-1}{\xi-1}.
+\]
+It is supported only at $\pp\mid p$: away from $p$ the denominator is already
+divisible by the full corresponding part of $\ff$, whereas the numerator
+generates $\ff$. At $\pp$, normalize $v_\pp(\pi)=1$, so $v_\pp(p)=2$.
+If $z=\xi-1$ has positive valuation, the binomial expansion has unique least
+valuation at $pz$ when $p\ge5$. Thus
+$v_\pp(\Phi_p(\xi))=2$ and
+\[
+ \Nm\Phi_p(\xi)=p^2.
+\]
+On the other hand, since $\xi>1$ has norm one,
+\[
+ \Nm\Phi_p(\xi)
+ =\left(\sum_{j=0}^{p-1}\xi^{j-(p-1)/2}\right)^2>p^2,
+\]
+by pairing opposite exponents. This contradiction excludes every nontrivial
+ramified conjugation. The remaining components of order $p$ had trivial
+conjugation to begin with. Hence $D_S=1$ and $A=M_b$.
+\end{proof}
+
+\begin{theorem}[Maximal-order narrow-class separation]\label{thm:separation}
+Under the same arithmetic assumptions, for every odd $N\ge7$, distinct
+narrow ideal classes of $\OO_K$ give nonisomorphic positive arithmetic finite
+quantum dilogarithms. This applies to noncyclic $\OO_K/\ff$ as well as cyclic
+groups. It does not assert separation for nonmaximal multiplier orders.
+\end{theorem}
+\begin{proof}
+Write representatives, up to totally positive homothety, as
+$I_i=\ff\mathfrak a_i^{-1}$, with $\mathfrak a_i$ integral and prime to $2N$.
+Their natural markings identify the underlying groups with $\OO/\ff$.
+Their metrics are $q^{\Nm\mathfrak a_i}$, and their squared-value tuples are
+$\Art(\mathfrak a_i)V$. A QD isomorphism induces an additive similarity
+intertwining $V$ with an Artin automorphism. Theorem~\ref{thm:rigidity} makes
+it scalar. Faithfulness and \eqref{eq:principal}, followed by forgetting the
+ray conditions, show that $\mathfrak a_1$ and $\mathfrak a_2$ have the same
+ordinary ideal class.
+
+If their narrow classes are different, write $J=\alpha I$ with
+$\alpha>0$, $\alpha'<0$. Mixed-sign homothety gives
+\[
+ E_J(\alpha x)=E_I(x)^{-1},\qquad q_J(\alpha x)=q_I(x)^{-1}\quad(x\ne0).
+\]
+A QD isomorphism therefore gives an additive similarity $S$ satisfying
+$q_I(Sx)=q_I(x)^{-1}$ and $V_I(Sx)=V_I(x)^{-1}=r_\ff V_I(x)$.
+Theorem~\ref{thm:rigidity} applies also to the ideal-translated tuple and makes
+$S=M_\beta$.
+
+Reflection and faithfulness give $\sigma_{-1}=r_\ff$; here $-1$ denotes its
+\emph{residue}, lifted totally positively, not the ideal $(-1)=\OO$.
+It follows that $\sigma_\beta=r_\ff$ and $\sigma_{-\beta}=1$.
+Thus $-\beta$ is the residue of a global unit $u$ positive at the second
+real place. The inverse-metric condition forces $\Nm(\beta)\equiv-1\pmod p$
+for every $p\mid N$, so $\Nm(u)=-1$. Such a unit removes the narrow-class
+ambiguity: $\alpha(-u)$ is totally positive and generates the same lattice
+homothety. This contradicts the assumed difference of narrow classes.
+\end{proof}
+
+\begin{corollary}[Exact arithmetic automorphisms]\label{cor:aut}
+For every maximal-order arithmetic lattice at odd $N\ge7$,
+\[
+ \Aut(G_{I,\epsilon},q_{I,\epsilon},E_{I,\epsilon})
+ =\operatorname{im}\bigl(\OO_K^{\times,+}\longrightarrow
+ (\OO_K/\ff)^\times\bigr).
+\]
+In particular, its order is $t$, where $\epsilon=\eta^t$ as in \eqref{eq:t}.
+\end{corollary}
+\begin{proof}
+An automorphism preserves $V$, so is scalar by Theorem~\ref{thm:rigidity}.
+Its residue lies in the principal ray kernel. Metric preservation forces the
+representing unit to have norm $+1$, hence to be totally positive. Conversely,
+positive unit homothety preserves $I$, its metric, and its arithmetic function.
+The kernel of reduction on positive units is generated by $\epsilon$.
+\end{proof}
+\begin{remark}
+This identifies a real marking factor in class-number comparisons. Arithmetic
+stabilizers need not be trivial: they measure whether the selected period is
+primitive in the totally positive unit group. Neither labelled scheme degree
+nor the size of a ray class group can be substituted directly for an unmarked
+class-number count.
+\end{remark}
+
+\section{Exact new component classifications}\label{sec:computations}
+The census first uses $U(2x)=U(x)^4$ over $\F_{4^r}$, with
+$r=\operatorname{ord}_{\exp G}(2)$. This semilinear solution space has dimension
+$N$ over $\F_4$: an orbit of length $\ell$ contributes $\F_{4^\ell}$.
+The code writes a basis over $\F_2$, solves all Fourier and zero-coordinate
+conditions by exact elimination, enumerates every vector of every affine
+sector by Gray code, and checks reflection and all $N^2$ pentagon equations.
+There are no skipped sectors in the new certificates.
+
+\subsection{The group $\Z/3\times\Z/9$}
+Write
+$q(x,y)=\zeta_3^{a x^2}\zeta_9^{b y^2}$ with $a,b\in\{1,2\}$.
+These are the four isometry types; odd-primary orthogonal decomposition
+separates the two different elementary-divisor scales. The exact census is
+\begin{center}
+\begin{tabular}{cccc}\toprule
+$(a,b)$&labelled points&metric automorphism order&QD isomorphism classes\\\midrule
+$(1,1)$&0&12&0\\
+$(1,2)$&24&12&2\\
+$(2,1)$&24&12&2\\
+$(2,2)$&0&12&0\\\bottomrule
+\end{tabular}
+\end{center}
+Each nonempty metric has one orbit of twelve points at each zero-coordinate
+root, with trivial stabilizers. Multiplication of cyclotomic exponents by two
+interchanges the two nonempty metric types, up to a square change of variable.
+Also $K=\Q(\sqrt{93})$ is disjoint from $\Q(\zeta_9)$, since $31$ ramifies
+in the first field and not the second.
+
+\begin{theorem}[A noncyclic order-27 completeness case]\label{thm:27}
+Every normalized characteristic-zero finite QD on $\Z/3\times\Z/9$ is a
+Galois conjugate, up to metric isomorphism, of an arithmetic RW solution.
+The unsaturated normalized full-pentagon quotient inside the quartic envelope
+is finite \'etale at two for these four metrics.
+\end{theorem}
+\begin{proof}
+The existence theorem of \cite{RW} supplies an arithmetic solution on this
+underlying two-generator group. It lies on a nonempty metric. Cyclotomic
+conjugation reaches the other nonempty metric, and an automorphism fixing
+$\Q(\zeta_9)$ exchanges the zero-coordinate roots. Each resulting sector is
+one metric-automorphism orbit. Thus every residual point has an arithmetic
+characteristic-zero lift. Injective reduction identifies every abstract
+characteristic-zero solution with one of those lifts. In \eqref{eq:component}
+there are consequently no components with $0<a_i<\infty$, proving the final
+claim. The October reciprocity preprint is not needed for this theorem.
+\end{proof}
+
+\subsection{Four complete squarefree orders}
+For cyclic $G=\Z/N$, metric types are $q_a(x)=\zeta_N^{a x^2}$ with $a$ a unit
+modulo squares. For each of the following orders there is only one underlying
+abelian group. The table counts all zero-coordinate and Fourier sectors.
+\begin{center}
+\begin{tabular}{rrrrrr}\toprule
+$N$&$N(N+4)$&metric types&labelled points per metric&total QD classes&$h^+(K)$\\\midrule
+29&957&2&8&8&4\\
+31&1085&2&8&8&4\\
+33&1221&4&16&16&8\\
+35&1365&4&16&16&8\\\bottomrule
+\end{tabular}
+\end{center}
+The metric automorphism groups have orders $2,2,4,4$, respectively, and every
+listed point has trivial stabilizer. The field degrees used in the censuses
+are $56,10,20,24$; the largest affine sector has $2^{22}$ vectors.
+Every displayed discriminant is fundamental, so $\Z[\epsilon]=\OO_K$ and
+there are no nonmaximal multiplier orders to account for.
+
+The class numbers are computed by exact reduced-ideal cycles. For a fundamental
+$D\equiv1\pmod4$, enumerate primitive pairs $(a,b)$ with
+\[
+ 1\le a,b\le\lfloor\sqrt D\rfloor,\qquad
+ b^2\equiv D\pmod{4a},\qquad
+ (2a+b)^2>D,\quad(2a-b)^2<D.
+\]
+Reduction sends $(a,b)$ to $(a',b')$, where
+\[
+ k=\left\lfloor\frac{b+\sqrt D}{2a}\right\rfloor,
+ \quad b'=2ak-b,\quad a'=\frac{D-b'^2}{4a}.
+\]
+The cycles count ordinary ideal classes. The certificates contain all pairs
+and complete cycles, not a decimal approximation to an $L$-value. For each
+field a prime $p\equiv3\pmod4$ dividing $D$ rules out a norm-minus-one unit
+by $x^2-Dy^2=-4$ modulo $p$. Hence $h^+=2h$. The ordinary class numbers are
+$2,2,4,4$.
+
+\begin{theorem}[Completeness at $29,31,33,35$]\label{thm:fourorders}
+Assume the arithmetic inputs in Section~\ref{sec:conductor}. Normalized weak
+completeness holds for all finite QDs of orders $29,31,33,35$.
+At each of these orders the positive arithmetic parametrization is bijective
+on narrow ideal classes. The unsaturated normalized full-pentagon schemes
+inside the quartic envelopes are finite \'etale at two.
+\end{theorem}
+\begin{proof}
+Theorem~\ref{thm:separation} supplies $h^+(K)$ pairwise nonisomorphic positive
+arithmetic solutions. A Galois automorphism exchanging the two roots of the
+zero-coordinate polynomial gives equally many distinct negative solutions.
+The table supplies exactly $2h^+(K)$ possible residual isomorphism classes.
+Reduction is injective on genuine isomorphism classes, by
+Theorem~\ref{thm:coarse}; hence all the inequalities are equalities.
+Every residual orbit contains a genuine arithmetic lift, and relabelling gives
+lifts of every labelled residual point. Thus the finite-precision-only factors
+in \eqref{eq:component} are absent. All positive solutions are accounted for
+by the narrow classes.
+\end{proof}
+
+\paragraph{Independent checks and reproducibility.}
+A Python implementation separately checks every saved point against the
+finite-field definition, reflection, Fourier, doubling and every pentagon
+residual, then enumerates all group automorphisms and exact orbit stabilizers.
+The revised enumeration engine reproduces all saved point sets at orders
+$5,7,9$ and both metrics on $(\Z/3)^2$. Sixteen exhaustive small local-ring
+tests also verify the matrix normalizer lemma. Those tests supplement, not
+replace, its general proof. The bundle contains source code, field polynomials,
+sector sizes, complete point lists, orbit representatives, class-number cycles,
+and a checksummed manifest. The external software dependencies and the absence
+of formal verification are recorded in the README.
+
+\section{What the surviving-component problem now is}
+There are two distinct unknowns. The local saturated coarse scheme is
+$\Spec R_N^{c_G}$, but no uniform formula for $c_G$ has been proved.
+The maximal-order arithmetic image is now classified and separated,
+including its precise stabilizers, yet the corresponding statement for
+nonmaximal multiplier orders still requires new conductor information.
+Even full arithmetic separation for all orders would not exclude a further
+Galois-stable collection of abstract pentagon points.
+
+Thus this note proves neither the vanishing of the extra factor
+$A^{\mathrm{extra}}_{G,q}$ for all odd groups nor the two-generator restriction.
+Its uniform contributions are the quadratic description of the coarse local
+moduli, a finite exact obstruction test, and unmarked maximal-order arithmetic
+separation without the earlier cyclicity restriction. The exact new component
+classifications above are consequences of these results plus completed finite
+censuses, not evidence promoted to an all-order assertion.
+
+\begingroup\small
+\begin{thebibliography}{9}\setlength{\itemsep}{2pt}
+\bibitem{RW} D. Radchenko and C. Wheeler,
+\emph{Real quadratic fields and finite quantum dilogarithms I},
+arXiv:2609.21892v2, 29 September 2026.
+\url{https://arxiv.org/abs/2609.21892v2}.
+\bibitem{SR} \emph{Stark units for real quadratic fields and reciprocity laws},
+4 October 2026, uploaded manuscript \texttt{stark-reciprocity.pdf}.
+The arithmetic assertions used are Proposition 3, Theorems 9--10,
+Proposition 6, Proposition 8 and the period-power identity.
+\bibitem{Previous} \emph{Odd-order pentagon completeness: integral separation
+and arithmetic field generation}, research working note, 6 October 2026,
+uploaded \texttt{all\_odd\_pentagon\_progress.pdf} and accompanying bundle.
+\bibitem{Stacks} The Stacks Project Authors, Tag 04GK,
+finite \'etale algebras over henselian local rings.
+\url{https://stacks.math.columbia.edu/tag/04GK}.
+\end{thebibliography}\endgroup
+\end{document}

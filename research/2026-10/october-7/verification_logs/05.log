@@ -1,0 +1,102 @@
+{
+  "local_checks": [
+    {
+      "p": 3,
+      "n": 1,
+      "h": 2,
+      "u": 1,
+      "similarities": 108,
+      "expected": 108
+    },
+    {
+      "p": 3,
+      "n": 1,
+      "h": 2,
+      "u": 2,
+      "similarities": 108,
+      "expected": 108
+    },
+    {
+      "p": 3,
+      "n": 1,
+      "h": 3,
+      "u": 1,
+      "similarities": 324,
+      "expected": 324
+    },
+    {
+      "p": 3,
+      "n": 1,
+      "h": 3,
+      "u": 2,
+      "similarities": 324,
+      "expected": 324
+    },
+    {
+      "p": 3,
+      "n": 2,
+      "h": 2,
+      "u": 1,
+      "similarities": 972,
+      "expected": 972
+    },
+    {
+      "p": 3,
+      "n": 2,
+      "h": 2,
+      "u": 2,
+      "similarities": 972,
+      "expected": 972
+    },
+    {
+      "p": 5,
+      "n": 1,
+      "h": 2,
+      "u": 1,
+      "similarities": 1000,
+      "expected": 1000
+    },
+    {
+      "p": 5,
+      "n": 1,
+      "h": 2,
+      "u": 2,
+      "similarities": 1000,
+      "expected": 1000
+    }
+  ],
+  "same_metric_different_orders": {
+    "N": 77,
+    "orders": [
+      {
+        "c": 1,
+        "gamma": [
+          [
+            44,
+            171
+          ],
+          [
+            9,
+            35
+          ]
+        ],
+        "q_exponent": 30
+      },
+      {
+        "c": 9,
+        "gamma": [
+          [
+            44,
+            1539
+          ],
+          [
+            1,
+            35
+          ]
+        ],
+        "q_exponent": 39
+      }
+    ],
+    "isometry_multiplier": 3
+  }
+}

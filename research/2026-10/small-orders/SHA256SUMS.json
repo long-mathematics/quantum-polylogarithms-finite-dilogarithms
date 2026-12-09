@@ -1,0 +1,19 @@
+{
+  "PROOF_NOTE.md": "113b588215a5c241d54228fbe87ee3c4a15202a38c71f071c747dc1568822017",
+  "README.md": "c01c6ba9a1d84f12ca94fb8f8d2e659b0e6d54825237cf3806a98f17cc4b236d",
+  "audit_orbits.py": "27a2b5e2b689f6d6c6d8deec16e784a9a02746cac62d44a003e08035a07c05f6",
+  "census_11_13_15.json": "af23c9ee8d20e9d66ced4bf1c729bb526e28aa8bf27f14849204b3ff63e483e4",
+  "census_17_19_21.json": "ef6db5b2b55309911cf5eeb01e24009ecd6d70459bd6501f23146897ec11c0d4",
+  "census_23_25_27.json": "998a49bbadb537455ddd3016231c2c0e2f1d489666c94704a5c3957803f4b759",
+  "census_3x3.json": "0d83a7423bca18f1ea613d0c10bda609578bf44aa3a74ab6f37dc296084d427c",
+  "census_3x3x3.json": "9e51db48b689c5707e183ae7553cf7b827eef2bb13a5902f8b95988f4986ce34",
+  "census_5_7_9.json": "bc005033a489c288c9a3c319b13ca2cc97b23e37b90b06cd95a9158a24f429ec",
+  "counterexample_check.json": "1cde26c0226bc9038259744686cadf33bfcdf5a8975dd7f08a608112a26f1d2d",
+  "finite_field_census.py": "71cf8d909d076f054418090c3c9abf81e50b8cbf15ad1a99be20c565ca170b65",
+  "independent_checks.json": "b60606a2357679db8a87435971a71d9ad3152eef67b8114f41571cee203533b3",
+  "independent_small_check.py": "88fd3c4d4ab641e812a64a28219df26ccd634266fc265d178c24619209e52ba6",
+  "orbit_audit.json": "85abcd699e546b9faddee7e4a6b261482a0b4d594a3818daf2f4df6d9935a8f5",
+  "reduced_ideal_cycles.json": "2e22d2ef0b6daa87673e9dbac032b0aef145ac7a666bb85d61887fb0917fb8f4",
+  "reduced_ideals.py": "f2aaeacedcebd5fca925626e26abc452b88303088c6fdf15251fc85c29c77393",
+  "verify_counterexample.py": "aced4935224fcf71baae9dd3726131371271d09f7ff9044abc1ced432744cea5"
+}

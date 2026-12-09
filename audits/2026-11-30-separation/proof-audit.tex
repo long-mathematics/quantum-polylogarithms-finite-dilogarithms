@@ -1,0 +1,140 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.87in,top=0.82in,bottom=0.85in,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{mathpazo,amsmath,amssymb,booktabs,microtype,fancyhdr,xcolor}
+\usepackage[colorlinks=true,urlcolor=teal!60!black,linkcolor=teal!60!black]{hyperref}
+\hypersetup{pdftitle={Arithmetic separation at orders 21 and 25}}
+\pagestyle{fancy}\fancyhf{}\lhead{\small Arithmetic separation}\rhead{\small Proof audit, 30 November 2026}
+\cfoot{\small\thepage}\renewcommand{\headrulewidth}{.25pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\newcommand{\Z}{\mathbb Z}\newcommand{\Q}{\mathbb Q}\newcommand{\F}{\mathbb F}
+\newcommand{\OO}{\mathcal O}\newcommand{\Nm}{\operatorname{Nm}}
+\newcommand{\tr}{\operatorname{Tr}}\newcommand{\Art}{\operatorname{Art}}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\para}[1]{\textbf{#1}\enspace}
+\newcommand{\pg}[1]{\clearpage\section*{#1}}
+\begin{document}
+\begin{center}
+{\Large\bfseries Arithmetic separation at orders 21 and 25}\\[4pt]
+{\large A correction to Theorem 6.4 and an audit of Theorem 6.8}\\[3pt]
+{\small Addendum to the 7 October 2026 completeness note}
+\end{center}
+
+Theorem 6.4 uses a positive generator of the full determinant-one stabilizer of a marked coordinate. Such a generator can fail to exist, including at order 21. The following case distinction repairs the use of Kopp's limit formula for every multiplier order. Theorem 6.8 then gives the asserted separation. A second, shorter proof suffices for the two completeness results (p.~\pageref{small}).
+
+\section*{1. The missing stabilizer case}
+Write $N(N+4)=f^2D_K$, $\epsilon=(N+2+f\sqrt{D_K})/2$, $\delta=\epsilon-1$, $S=\Z+c\OO_K$ with $c\mid f$, and $G=S/\delta S$. The first embedding has $\epsilon>1$ and a prime denotes the second. An integral invertible ideal $\mathfrak a$ prime to $2cN$ gives $I=\delta\mathfrak a^{-1}$ and identifies $G$ with $\mathfrak a^{-1}/I$. Write $W_{\mathfrak a}(x)=|E_{I,\epsilon}(x)|^2$. For $x\ne0$ set
+\[
+ \xi_{\mathfrak a}(s,x)=
+ \sum_{\substack{y\in x+I,\ y'>0\\ \bmod\,\langle\epsilon\rangle}}
+ |\Nm(y)|^{-s},
+ \qquad \Delta\xi_{\mathfrak a}(s,x)=\xi_{\mathfrak a}(s,x)-\xi_{\mathfrak a}(s,-x).
+\]
+In a basis $I=\alpha(\Z\beta+\Z)$ a stabilizing determinant-one matrix corresponds to multiplication by a norm-one unit of $(I:I)=S$ preserving the marked class. Indeed its eigenvalue is $c_0\beta+d_0$ for bottom row $(c_0,d_0)$, and the matrix preserves the lattice in both directions. The congruence defining Kopp's $\Gamma_{\boldsymbol r}$ says that the unit fixes $x$ modulo $I$ (equivalently its inverse does). Since $G$ has odd order, $-I_2$ cannot fix a nonzero mark.
+
+\para{Replacement for the unrestricted invocation of Kopp.}
+If a totally negative unit $v$ fixes $x$, then $u=-v$ is totally positive and $ux=-x$ in $G$. Multiplication by $u$ identifies the two cosets in $\Delta\xi$, preserves the second sign and absolute norm, and commutes with $\epsilon$. Thus $\Delta\xi\equiv0$. Positive homothety and reflection give
+\[
+ W_{\mathfrak a}(x)=W_{\mathfrak a}(ux)=W_{\mathfrak a}(-x)
+ =W_{\mathfrak a}(x)^{-1}.
+\]
+Positivity gives $W_{\mathfrak a}(x)=1$. This proves $\log W_{\mathfrak a}(x)=-\Delta\xi'_{\mathfrak a}(0,x)$ directly on every translate. Otherwise the determinant-one stabilizer consists entirely of totally positive units. Its generator $\eta_x>1$ satisfies the full-stabilizer hypothesis of Kopp's Theorem~1.1. The normalization in this case is verified on the next page.
+
+\para{Occurrence at 21.}
+In $S=\OO_{\Q(\sqrt{21})}$ take $\eta=(5+\sqrt{21})/2$, $\epsilon=\eta^2$, $x=\eta-1$. Its annihilator modulo $\delta S$ is $(\eta+1)S$, of norm $7$, so $x$ has additive order $7$. Since $(\eta+1)x=\delta$, we have $\eta x=-x$. The norm-one units are $\{\pm\eta^j\}$ and the full stabilizer is $\langle-\eta\rangle$, with positive subgroup $\langle\eta^2\rangle$. Neither generator of the full group has a positive eigenvalue at $\beta$. The cited hypothesis appears explicitly in \href{https://arxiv.org/html/2411.06763v3#S1.SS4}{Kopp, Theorem 1.1}.
+
+\pg{2. Field generation and the sign at infinity}
+\para{Ray group and descent.}
+Put $U_p=1+\delta S_p$ for $p\mid N$ and $U_p=S_p^\times$ elsewhere, $U=\prod U_p$, and $\Gamma=\mathbb A_{K,f}^{\times}/(K_{2,+}^{\times}U)$, where $K_{2,+}^{\times}=\{a:a'>0\}$. Denote its class field by $H_S$ and the finite class of $-1$ by $r$. The deposited Artin law on $A=E/E(0)$ acts on $W=\epsilon A\overline A$ since complex conjugation commutes with the abelian action over $K$. A principal ray generator positive at the second place fixes the marks. For a negative first sign the signed-homothety formula gives $|E(-x)^{-1}|^2=W(x)$. Thus $W\in H_S$, $\Art(\mathfrak a)W=W_{\mathfrak a}$, and for a unit residue $b$, $W(bx)=\pi(b)W(x)$ with $\pi(-1)=r$. Here $\pi$ uses a totally positive lift prime to $2cN$. Its kernel consists of reductions of second-positive $S$-units. These statements use the order version of reciprocity. [\href{https://hexagonmath.org/pdf/2610.00186v1}{Radchenko--Wheeler, Thms.\ 2, 9, Cor.\ 1, Props.\ 1, 2, 8}.]
+
+The second-positive units congruent to $1$ modulo $\delta\OO_K$ are $\langle\epsilon\rangle$, also for $S,\delta S$. Indeed $|\Nm(y-1)|=y+y^{-1}-2<N$ for $1<y<\epsilon$ totally positive of norm one, whereas divisibility by $\delta$ forces $N\mid\Nm(y-1)$. A mixed-sign ray unit reduced to $1<|y|<\epsilon$ would square to $\epsilon$, giving $|\Nm(y-1)|=\sqrt N$. If $r=1$ a second-negative ray unit would likewise give $\sqrt N$ or $2+\sqrt{N+4}$, both less than $N$ for $N\ge7$. The endpoint $-1$ would force $N\mid4$. Thus $r$ is a nontrivial involution.
+
+\para{Coset multiplicities.}
+Take $x'>0$ by choosing a lift. Let $U_x^{++}$ and $U_x^{2+}$ be the totally positive and the second-positive stabilizing units. Set $r_x=[U_x^{++}:\langle\epsilon\rangle]$ and $w_x=[U_x^{2+}:U_x^{++}]$. The imprimitive order-ray class is $A_x=[(x)\mathfrak a]$ with its second-positive representative. Its opposite uses residue $-x$ \emph{and a second-positive lift}, giving $rA_x$. For $Z(s)=\zeta(s,A_x)-\zeta(s,rA_x)$, counting generator orbits gives
+\[
+ \Delta\xi_{\mathfrak a}(s,x)=r_xw_x\,\Nm(\mathfrak a)^s Z(s).
+\]
+Explicitly, each ideal has one orbit under $U_x^{2+}$ and hence $r_xw_x$ orbits under $\langle\epsilon\rangle$. To use Kopp's Prop.~6.5 with integral $\mathfrak b$, replace $\mathfrak a^{-1},x$ by $M\mathfrak a^{-1},Mx$ for a positive denominator-clearing $M\equiv1\bmod cN$. The factors $M^{-2s}$ cancel. The two choices for the first sign are identified precisely by a mixed-sign unit in $U_x^{2+}$, so the fiber size is $2/w_x$. Both signs can be realized in the residue class by weak approximation. The exponent in Kopp's theorem is therefore $w_x$.
+
+\para{Comparison on the positive-generator branch.}
+Write $x/\alpha=t\beta+s_0$, take $\gamma=\left(\begin{smallmatrix}a&b\\c_0&d\end{smallmatrix}\right)$ for multiplication by $\eta_x$, and put $u=(d-1)t-c_0s_0$, $v=(a-1)s_0-bt$. These are integers because $(\eta_x^{-1}-1)x\in I$. For $z=t\tau+s_0$ one has $t\gamma\tau+s_0=z/(c_0\tau+d)-u\gamma\tau-v$. Thus the inverse Pochhammer ratio is $\Phi_{\gamma,0,-u}$, equal at the fixed point to $\Phi_{\gamma,u,0}$ by the simultaneous index shift. A zero canceled factor would put $x$ in $I$. The eta and theta multipliers have absolute value one. Taking absolute values and using the period power $\epsilon=\eta_x^{r_x}$ gives $\log W_{\mathfrak a}(x)=-r_x w_x Z'(0)$. [\href{https://arxiv.org/html/2411.06763v3#S1.SS4}{Kopp, Thm.\ 1.1}, \href{https://arxiv.org/abs/2609.21892v2}{RW I, eqs.\ (1), (16)}.]
+
+\pg{3. Character detection at a conductor prime}
+\para{Unfolding.}
+For a character $\chi$ of $\Gamma$, integrate $1_{x+\delta\widehat S}(y)\chi_f(y)|y|_f^s$ over the finite ideles with multiplicative measure normalized by $\vol(\OO_p^\times)=1$. Representatives $a_f$ may be chosen to be $1$ at $p\mid cN$ and integral elsewhere. In the coset $a_f yU$, $y'>0$ runs modulo $\langle\epsilon\rangle$. At bad primes the condition is $y\in x+\delta S_p$, and away from them it is $y\in\mathfrak a_p^{-1}$. The norm contributes $\Nm(\mathfrak a)^{-s}|\Nm(y)|^{-s}$. Subtract the expression for $-x$. The even contributions vanish. For an odd character we get
+\[
+ \sum_{\mathfrak a}\chi(\mathfrak a)\Nm(\mathfrak a)^{-s}
+ \Delta\xi_{\mathfrak a}(s,x)=\frac{2}{\vol U}\,L(s,\chi)\prod_{p\mid cN}R_p(s).
+\]
+Here $R_p=Z_p/L_p$ is the local Mellin integral divided by the primitive Euler factor. A compact locally constant test function decomposes into nonzero balls and a ball at zero. Its only possible Euler denominator is canceled by $L_p$ (use rectangles at split places). The parity $(0,1)$ gives exactly one gamma pole, and the functional equation and $L(1,\bar\chi)\ne0$ give a simple zero at zero. Fourier inversion therefore gives $\Delta\xi_{\mathfrak a}(0,x)=0$ separately, so differentiating the norm prefactor contributes zero. With pp.~1--2 the odd Fourier coefficient of $\log W_{\mathfrak a}(x)$ is $-2L'(0,\chi)\prod R_p(0)/\vol U$.
+
+\para{Level primes.}
+If $K_p$ is a field, take the unit coset for a nontrivial local character (nonzero integral and finite $L_p(0)$), and the zero coset for a trivial one (the small ball cancels its pole). At a split prime write $S_p=\{(a,b):a\equiv b\bmod p^e\}$ and $v_p(\delta_i)=k\ge e$, with $k\ge1$. If both component characters are nontrivial take $1$. Two trivial characters give a double pole on the small product ball for $x=0$. If $\chi_1\ne1,\chi_2=1$, choose $(p^e,0)$. For $y_2\in p^{k+e}\Z_p$ the allowed $y_1$ form $p^e(1+p^k\Z_p)$. All other second-coordinate shells are finite in number and their first factors are regular at zero. Projection of $1+\delta S_p$ forces $\chi_1$ to be trivial on $1+p^k\Z_p$. The normalized value is $\chi_1(p)^e\vol(1+p^k\Z_p)/L_1(0)\ne0$. Reverse the coordinates for the other case. At $N=25,c=5$ this argument uses $k=e=1$ even though $S_5$ is a proper suborder at the level prime.
+
+\para{Away from the level.}
+For $S_e=\Z_p+p^e\OO_p$, split its Mellin integral into $p^j S_{e-j}^\times$ for $j<e$ and $p^e\OO_p$. A character nontrivial on $\OO_p^\times$ gives a nonzero multiple of $\sum_{j=0}^{e-e_\chi}(pz)^j$ at zero, where $|z|=1$ and $e_\chi$ is the least unit level killing it. In a split algebra both components then ramify by triviality on diagonal units. For unramified characters the inert and ramified polynomials of Lemma 6.2 have leading coefficient $p^e$ greater than the lower coefficient bounds $p^{e-1}$ and $2(p^e-1)/(p-1)$, respectively. In the split case multiplying the index-scaled factor by $1-pz$, $z=\alpha\beta$, gives $(1-\alpha)(1-\beta)-(pz)^e(p\alpha-1)(p\beta-1)/p$. The second term dominates by $|p\alpha-1|^2=p|1-\alpha|^2+(p-1)^2$. At $21,c=5$ the unramified factor is $[(1-\alpha)(1-\beta)+4\alpha\beta]/4$. Equality of the two term magnitudes would require $\alpha=\beta=-1$, when they add. The ramified factor is $1/4$.
+
+CRT gives a detecting $x\ne0$ for every odd $\chi$ because some $p\mid N$ has $\chi_p(-1)\ne1$. A common fixer annihilates every detected character since $\Gamma$ is abelian. Their common kernel is trivial (each even character is a ratio of two odd ones). This proves Theorem 6.4 including all ideal translates.
+
+\pg{4. From marked values to lattice classes}
+\para{Local similarities.}
+At $p\mid N$ put $k=v_p(f),\,e=v_p(c),\,d=v_p(D_K),\,n=k-e,\,h=2e+d$. With $\rho=p^e\sqrt{D_K}$, $\rho^2=p^h u$ for a $p$-adic unit $u$. The quotient of $\delta$ by $p^n\rho$ is $f/(2p^k)+(N/(2p^kD_K))\sqrt{D_K}$, a unit of $S_p$ since $v_p(N)=2k+d$. Thus the additive ring quotient has basis $1,\rho$ of orders $p^{n+h},p^n$. In this basis its quadratic form is a unit multiple of $(x^2-up^h y^2)/p^{n+h}$. Indeed multiplication by $a$ scales the alternating pairing of RW I, \S4.3, by its determinant $\Nm(a)$ and commutes with $\epsilon$. On an odd group the homogeneous quadratic form is determined by polarization. Evaluation on $1$ gives the norm formula. A nonunit coefficient would make $p^{n+h-1}1$ radical.
+
+If $A$ is a similarity, $b=A(1)$ has unit norm and is a ring unit. Divide $A$ by multiplication by $b$. The resulting isometry fixes $1$, hence its orthogonal complement $\langle\rho\rangle$. On this cyclic complement it acts by $t$ with $t^2=1\bmod p^n$, so by $+1$ or $-1$. For $n=0$ the complement vanishes. This proves the claimed scalar-times-conjugation form for unequal as well as equal invariant factors.
+
+\para{Excluding a nontrivial conjugation.}
+If $A=M_bD$ intertwines $W$ with an Artin action, commute it with $M_z$ for each unit $z$. Theorem 6.4 forces $\pi(z)=\pi(Dz)$. On a conjugated component the ratios $z/\bar z$, extended by one elsewhere, therefore lift to second-positive global units. Their local norm is one, so reduction at an odd level prime rules out global norm $-1$. Their group $C_p$ lies in the cyclic image of totally positive units, of order $t=[S^{\times,++}:\langle\epsilon\rangle]$. Write $\epsilon=\eta^t$. Since $\epsilon$ has order three in $(S/2S)^\times=\F_4^\times$, $3\nmid t$.
+
+For $h=0$, $|C_p|=s=(p-(D_K/p))p^{n-1}$ by counting units and fixed units. It contains $-1$ by taking a trace-zero unit. Thus $\eta^{t/2}=a_0$ gives $-1$ exactly on this component and $1$ elsewhere. The factors $a_0\pm1$ of $\delta$ are coprime in $\OO_K$ (the norm product is odd). Consequently $\tr(a_0)+2=p^{2n}$ and $|\Nm(a_0-1)|=\tr(a_0)-2$. If $s>2$, $1<\eta^{t/s}<a_0$ and $\eta^{t/s}-1$ is divisible by the full prime-to-$p$ part of $\delta$, of norm $\tr(a_0)-2$, contradicting its strictly smaller absolute norm. For $s=2$, $p=3$ is split, $n=1$ and $\tr(a_0)=7$, which gives $K=\Q(\sqrt5)$ where $3$ is inert.
+
+For $h>0,n>0$ the fixed residues are scalars, and $|C_p|=p^n$ by counting units. All ratios are $1$ modulo $\rho$. Thus $\xi=\eta^{t/p}$ is $1$ on all other components and $1$ modulo each prime over $p$. Here $p\ge5$. In $\Phi_p(\xi)=p+\binom p2(\xi-1)+\cdots+(\xi-1)^{p-1}$ the constant term uniquely has least valuation at every prime above $p$ (ramification index at most two). Elsewhere $\xi-1$ already accounts for the full divisor of $\delta=\xi^p-1$. Hence $\Nm\Phi_p(\xi)=p^2$, contradicting $(\sum_{j=0}^{p-1}\xi^{j-(p-1)/2})^2>p^2$. This proves scalar rigidity on every translate.
+
+\pg{5. Recovering the order and a shorter proof at 21 and 25}\label{small}
+\para{General reconstruction.}
+The two local additive exponents $a\le b$ at $p\mid N$ give $v_p(c)=(b-a-v_p(D_K))/2$. At a candidate conductor prime $p\nmid N$, the kernel of $\OO_p^\times\to\Gamma$ is $S_p^\times$. To see this, a correcting global element for a unit idele supported at $p$ is an $\OO_K$-unit, second-positive and congruent to one modulo $\delta\OO_K$. Hence it is $\epsilon^j$, already in $S_p^\times$. The indices for $e>0$ are $(p-1)p^{e-1},(p+1)p^{e-1},p^e$ in the split, inert, ramified cases. The index at $e=0$ is one. They strictly distinguish the levels for odd $p$. Thus the group and the embedded field $H_S$ determine $S$.
+
+For a common $S$ the marked metrics are $q^{\Nm(\mathfrak a_i)}$ by index scaling of the alternating pairing. The marked values are $\Art(\mathfrak a_i)W$. A relabelling is a similarity, hence scalar by p.~4. Faithfulness and principal reciprocity then identify the two ideal classes up to a principal ideal. If $I_2=\alpha I_1$ with $\alpha>0>\alpha'$, composing with that homothety produces an anti-isometry $T=M_b$ of $I_1$ with $W(Tx)=W(x)^{-1}=rW(x)$. Thus $\pi(-b)=1$. Choose a second-positive unit $v$ lifting $-b$. Its determinant scales the metric by $\Nm(v)$, so the anti-isometry forces $\Nm(v)=-1$ (reduce at any odd level prime). Then $\alpha(-v)$ is totally positive. This identifies the narrow classes and proves Theorem 6.8.
+
+\para{A direct specialization.}
+Minkowski's bound $\sqrt{D_K}/2<3$ and inertness of $2$ give $h(\OO_K)=1$ for both $D_K=21,29$. For $21$ the least positive unit $>1$ is $\eta=(5+\sqrt{21})/2$ of norm $+1$, and norm $-1$ is impossible modulo $3$. For $29$ the least is $\eta_0=(5+\sqrt{29})/2$ of norm $-1$. Minimality follows from $a^2-D_Kb^2=\pm4$ for $b\ge1$, since $b\ge2$ already gives a larger unit. Their squares give the respective $\epsilon$. Five splits in both fields, and either unit has nonscalar image modulo $5$ with scalar square. The conductor exact sequence thus gives $h(S_5)=4/2=2$ and $S_5^\times=\{\pm\epsilon^j\}$. For either multiplier order the ray degree is
+\[
+ [H_S:K]=h(S)\frac{2\,|(S/\delta S)^\times|}{[S^\times:\langle\epsilon\rangle]},
+\]
+from the residue-and-second-sign exact sequence. The factor two counts the second sign, and the simultaneous unit kernel is the ray-unit group on p.~2.
+\begin{center}\small
+\begin{tabular}{rrrrlrrr}\toprule
+$N$&$c$&$h(S)$&$h^+(S)$&$G$&$|G^\times|^{*}$&unit index&$[H_S:K]$\\\midrule
+21&1&1&2&$\Z/21$&12&4&6\\
+21&5&2&4&$\Z/21$&12&2&24\\
+25&1&1&1&$(\Z/5)^2$&16&4&8\\
+25&5&2&4&$\Z/25$&20&2&40\\\bottomrule
+\end{tabular}\\[2pt]
+{\footnotesize $^{*}$Units of the quotient ring. At $25,c=1$ this ring is $\F_5\times\F_5$.}
+\end{center}
+The accompanying PARI/GP check obtains these degrees as quotients of maximal-order ray groups. At $21,c=5$ the cover at $5\delta\OO_K$ has degree $48$ and the diagonal units at five have image of order two. At $25,c=5$ the cover at $25\OO_K$ has degree $40$ and the extra local subgroup is generated modulo $25$ by the global unit $\epsilon$.
+
+At 21 the field degrees separate the two orders. At 25 the additive groups already do so. On each cyclic group a unital quotient ring with cyclic additive group is $\Z/N$ (the characteristic equals its additive exponent). Every relabelling is scalar, so the preceding ordinary-to-narrow argument applies directly. The elementary group at 25 has only one narrow lattice class. This specialization uses neither the exclusion of partial conjugations nor the general conductor-reconstruction lemma.
+
+\pg{6. Completeness and the independent finite check}
+Fix a marking and write $U=E/\sqrt N$. At the positive arithmetic zero root, Theorem 6.4 and the specialization on p.~\pageref{small} distinguish six lattices on $\Z/21$, four on $\Z/25$, and one on $(\Z/5)^2$. An automorphism exchanging the roots of $U_0^2-U_0=1/N$ gives the same numbers at the other root, allowing it to act on the metric as well. Its discriminant $(N+4)/N$ has square class $D_K$, so the two algebraic roots are conjugate. The roots stay distinct in characteristic two.
+
+\para{Enumeration.}
+The accompanying independent Python implementation reconstructs the mod-two search space from the defining identities. For $m=\exp G$, every coordinate lies in $\F_{4^{\operatorname{ord}_m(2)}}$. On a doubling cycle of length $\ell$, choose an arbitrary seed in $\F_{4^\ell}$ and propagate by fourth powers. The first $2\ell$ powers starting at exponent zero of a primitive subfield element give a binary basis. The program takes the three possibilities for $\tau$ ($\sum q^{-1}=1$ by pairing $t$ with $-t$) and the two zero roots. It row-reduces the binary Fourier equations together with the specified zero coordinate and enumerates every affine solution. It tests reflection and the original normalized pentagon, computing $D=\sum_x U_x$ directly. Symmetry in the two arguments suffices to test the triangular half of the pentagon equations. Finally it enumerates all metric isometries. The archived point lists enter only in a final equality test after each search.
+\begin{center}\small
+\begin{tabular}{llrrl}\toprule
+Group&metric parameter&candidates&labelled points&orbit sizes (both roots)\\\midrule
+$\Z/21$&$1,2,5,10$ (each)&43,008&10&$2,4,4$\\
+$\Z/25$&$1,2$ (each)&196,608&8&$2,2,2,2$\\
+$(\Z/5)^2$&$\mathrm{diag}(1,1)$&196,608&16&$8,8$\\
+$(\Z/5)^2$&$\mathrm{diag}(1,2)$&196,608&0&none\\\bottomrule
+\end{tabular}
+\end{center}
+The cyclic parameters exhaust the unit square classes. Over $\F_5$ dimension two has the two displayed discriminant classes. All 48 sectors completed (958,464 candidate vectors). The 72 labelled solutions agree coordinate by coordinate with the October lists. At 21, metrics $1,5$ have all three orbits on one root and $2,10$ on the other. At cyclic 25 each metric has two orbits per root. The split elementary metric has one per root.
+
+\para{Lifting and scope.}
+Over a splitting unramified dyadic DVR the quartic envelope is a product of DVRs, by the finite \'{e}tale argument in the October note, \S1. Its geometric generic points have distinct reductions, also modulo a finite group of relabellings. An isometry matching reductions matches their unique lifts in the envelope. The arithmetic and conjugate classes meet the full upper bound on both roots. Relabelling their lifts covers every labelled residual point. In each split factor the full-pentagon ideal is therefore either zero or the unit ideal. A nonzero proper ideal would give a residual point without a generic lift. Descent gives finite \'{e}taleness of the unsaturated quotient here. This proves normalized weak completeness at 21 and 25 and bijectivity on the positive arithmetic classes. The reverse component inequality at arbitrary odd $N$ remains open.
+
+\para{Provenance.}
+The analytic inputs are the deposited \href{https://hexagonmath.org/2610.00186v1}{reciprocity preprint}, \href{https://arxiv.org/abs/2609.21892v2}{RW I}, and \href{https://arxiv.org/abs/2411.06763v3}{Kopp v3}, including Prop.~3.13 on invertibility over the multiplier order. The \href{https://arxiv.org/abs/2212.09177}{Kopp--Lagarias} order-ray exact sequence gives the class-field conventions. The companion source patch applies to the recovered manuscript. The program \texttt{check\_census.py} reproduces the sector table and compares every point.
+\end{document}
